@@ -1,0 +1,1 @@
+Static rehearsal only. Use HTTPS. Serve the live folder without editing JSON or changing line endings. The Webflow origin needs cross-origin read access. Do not add the private repository here.
