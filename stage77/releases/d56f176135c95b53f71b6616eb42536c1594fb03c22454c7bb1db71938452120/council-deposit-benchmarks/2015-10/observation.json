@@ -1,0 +1,29 @@
+{
+  "methodology_note": "Illustrative 5%, 10% and 20% shares of observed monthly sale prices, rounded to cents. The chart uses 20%. These are not historical lending rules, minimum deposits or deposits actually paid. Sale mix changes and suppressed prices are omitted. Qualifying single-property freehold market sales of residential apartments, houses and flats; reported after settlement with a three-month lag. Historical observations are revised. Price quartiles suppressed for fewer than 50 non-zero sales. Workbook instructs users to consult the published dashboard for publication; preview only.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/council-deposit-benchmarks/2015-10/index.html",
+  "period": "2015-10",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "residential_sales",
+    "lower_quartile_sale_price",
+    "median_sale_price",
+    "upper_quartile_sale_price"
+  ],
+  "source_file": "source-intake/evidence/81653a07c1b31423/Property-and-Sales-data-download-August-2026-f01ed25fd036.xlsx",
+  "source_sha256": "f01ed25fd036ea91b940203be9502f13e8e31fcadc5eeb76645e78552924af81",
+  "sources": [
+    {
+      "file": "source-intake/evidence/81653a07c1b31423/Property-and-Sales-data-download-August-2026-f01ed25fd036.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:55.802756+00:00",
+      "sha256": "f01ed25fd036ea91b940203be9502f13e8e31fcadc5eeb76645e78552924af81",
+      "url": "https://www.hud.govt.nz/assets/Property-and-Sales-data-download-August-2026.xlsx?m=ee5f328a82e7f3685c7529df3ece6b42bf93d462"
+    }
+  ],
+  "statement": "Illustrative 20% deposit at the Wellington City territorial authority median sale price: $100,400 (October 2015).",
+  "status": "primary_metric_only",
+  "ticker": "council-deposit-benchmarks",
+  "unit": "NZD",
+  "value": 100400.0
+}

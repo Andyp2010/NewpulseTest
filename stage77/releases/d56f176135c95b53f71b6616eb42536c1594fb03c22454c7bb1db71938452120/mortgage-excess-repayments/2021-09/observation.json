@@ -1,0 +1,26 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/mortgage-excess-repayments/2021-09/index.html",
+  "period": "2021-09",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "LVRP.QME35.A"
+  ],
+  "source_file": "hc35.xlsx",
+  "source_sha256": "7bdcf4892e73bd836f9f3379dd3d5aab7356f9bb30381dedd0d57f5fd5c288f0",
+  "sources": [
+    {
+      "file": "hc35.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "7bdcf4892e73bd836f9f3379dd3d5aab7356f9bb30381dedd0d57f5fd5c288f0",
+      "url": "https://www.rbnz.govt.nz/statistics/series/lending-and-monetary/residential-mortgage-loan-reconciliation"
+    }
+  ],
+  "statement": "Quarterly other excess repayments, excluding repayment in full: $4.232 billion (September 2021).",
+  "status": "primary_metric_only",
+  "ticker": "mortgage-excess-repayments",
+  "unit": "NZD million",
+  "value": 4232
+}

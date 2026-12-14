@@ -1,0 +1,27 @@
+{
+  "methodology_note": "Housing lending divided by total lending for each reporting entity. ANZ is the chart series. Group and subsidiary rows can overlap and must not be added together.",
+  "path": "releases/f6e949a28de3914fe193276621ce8cde75bd8c003b91fc4997d0fa6247ae7394/bank-mortgage-share-of-total-lending/2024-06/index.html",
+  "period": "2024-06",
+  "publication_date": null,
+  "release_id": "f6e949a28de3914fe193276621ce8cde75bd8c003b91fc4997d0fa6247ae7394",
+  "series_ids": [
+    "DBB.QIC20.P1",
+    "DBB.QIC20"
+  ],
+  "source_file": "Bank-Financial-Strength-Dashboard-Data.xlsx",
+  "source_sha256": "b826d9eb4839714d061388a8f7f7158d70958fe3470af173f9defaf099a51606",
+  "sources": [
+    {
+      "file": "Bank-Financial-Strength-Dashboard-Data.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "b826d9eb4839714d061388a8f7f7158d70958fe3470af173f9defaf099a51606",
+      "url": "https://bankdashboard.rbnz.govt.nz/summary"
+    }
+  ],
+  "statement": "Housing share of ANZ lending, with bank breakdown: 71.25% (June 2024).",
+  "status": "primary_metric_only",
+  "ticker": "bank-mortgage-share-of-total-lending",
+  "unit": "percent",
+  "value": 71.24573446290465
+}

@@ -1,0 +1,524 @@
+{
+  "failures": {},
+  "holds": {},
+  "pending": [
+    "insurance-claims-trends",
+    "insurer-loss-ratios",
+    "regional-net-worth-benchmarks",
+    "sales-composition-by-value-quartile"
+  ],
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "rendered_on": "2026-12-13",
+  "validation": {
+    "acc-earners-levy-cap": {
+      "status": "accepted"
+    },
+    "all-groups-cpi-inflation": {
+      "status": "accepted"
+    },
+    "back-book-vs-new-settled-mortgage-rate": {
+      "status": "accepted"
+    },
+    "bank-mortgage-market-share-timeline": {
+      "status": "accepted"
+    },
+    "bank-mortgage-share-of-total-lending": {
+      "status": "accepted"
+    },
+    "borrower-income": {
+      "status": "accepted"
+    },
+    "bridging-and-other-purpose-lending": {
+      "status": "accepted"
+    },
+    "build-cost-inflation": {
+      "status": "accepted"
+    },
+    "building-insurance-inflation": {
+      "status": "accepted"
+    },
+    "business-backed-residential-mortgages": {
+      "status": "accepted"
+    },
+    "consent-value-per-square-metre": {
+      "status": "accepted"
+    },
+    "consented-floor-area-per-dwelling": {
+      "status": "accepted"
+    },
+    "consumer-loan-stress-npl": {
+      "status": "accepted"
+    },
+    "consumer-personal-lending-stock": {
+      "status": "accepted"
+    },
+    "contents-insurance-inflation": {
+      "status": "accepted"
+    },
+    "council-deposit-benchmarks": {
+      "status": "accepted"
+    },
+    "credit-card-balances-interest-share": {
+      "status": "accepted"
+    },
+    "credit-card-limits-servicing-impact": {
+      "status": "accepted"
+    },
+    "deposit-to-household-income": {
+      "status": "accepted"
+    },
+    "dti-headroom": {
+      "status": "accepted"
+    },
+    "equity-topup-demand": {
+      "status": "accepted"
+    },
+    "equivalised-household-income-family-size": {
+      "status": "accepted"
+    },
+    "existing-mortgage-stock-lvr-refix": {
+      "status": "accepted"
+    },
+    "fhb-20-deposit-club": {
+      "status": "accepted"
+    },
+    "fhb-annual-milestone": {
+      "status": "accepted"
+    },
+    "fhb-average-loan-size": {
+      "status": "accepted"
+    },
+    "fhb-bank-lvr-priority": {
+      "status": "accepted"
+    },
+    "fhb-income-by-dti-band": {
+      "status": "accepted"
+    },
+    "fhb-loan-size-gap": {
+      "status": "accepted"
+    },
+    "fhb-low-deposit": {
+      "status": "accepted"
+    },
+    "fhb-monthly-lending-volume": {
+      "status": "accepted"
+    },
+    "fhb-regional-kiwisaver": {
+      "status": "accepted"
+    },
+    "fhb-share": {
+      "status": "accepted"
+    },
+    "fhb-typical-dti": {
+      "status": "accepted"
+    },
+    "fhb-typical-income": {
+      "status": "accepted"
+    },
+    "fhb-vs-investors": {
+      "status": "accepted"
+    },
+    "fixed-vs-floating-rate-mix": {
+      "status": "accepted"
+    },
+    "gross-rental-yield-by-council": {
+      "status": "accepted"
+    },
+    "health-insurance-inflation": {
+      "status": "accepted"
+    },
+    "hlf-average-1-year-rate": {
+      "status": "accepted"
+    },
+    "hlf-average-18-month-rate": {
+      "status": "accepted"
+    },
+    "hlf-average-2-year-rate": {
+      "status": "accepted"
+    },
+    "hlf-average-3-year-rate": {
+      "status": "accepted"
+    },
+    "hlf-average-4-year-rate": {
+      "status": "accepted"
+    },
+    "hlf-average-5-year-rate": {
+      "status": "accepted"
+    },
+    "hlf-average-6-month-rate": {
+      "status": "accepted"
+    },
+    "hlf-average-floating-rate": {
+      "status": "accepted"
+    },
+    "hlpi-household-living-costs-interest": {
+      "status": "accepted"
+    },
+    "house-price-vs-wage-growth": {
+      "status": "accepted"
+    },
+    "household-debt-servicing-burden": {
+      "status": "accepted"
+    },
+    "household-housing-cost-burden": {
+      "status": "accepted"
+    },
+    "household-housing-cost-over-30-percent": {
+      "status": "accepted"
+    },
+    "household-living-costs-by-income": {
+      "status": "accepted"
+    },
+    "household-median-gross-income": {
+      "status": "accepted"
+    },
+    "household-net-worth-mean": {
+      "status": "accepted"
+    },
+    "hpi-low-vs-high-value-tiers": {
+      "status": "accepted"
+    },
+    "individual-income-by-source-benchmarks": {
+      "status": "accepted"
+    },
+    "interest-only": {
+      "status": "accepted"
+    },
+    "investor-average-loan-size": {
+      "status": "accepted"
+    },
+    "investor-equity-tiers": {
+      "status": "accepted"
+    },
+    "investor-high-dti-share": {
+      "status": "accepted"
+    },
+    "investor-low-deposit": {
+      "status": "accepted"
+    },
+    "investor-new-build-lvr": {
+      "status": "accepted"
+    },
+    "investors": {
+      "status": "accepted"
+    },
+    "ird-family-trusts-rental-income": {
+      "status": "accepted"
+    },
+    "ird-individual-taxable-income-percentiles": {
+      "status": "accepted"
+    },
+    "ird-overdue-tax-debt-stress": {
+      "status": "accepted"
+    },
+    "ird-paye-wage-vs-self-employed-income": {
+      "status": "accepted"
+    },
+    "kainga-ora-first-home-loan-approvals": {
+      "status": "accepted"
+    },
+    "kainga-ora-first-home-loan-regional": {
+      "status": "accepted"
+    },
+    "kainga-ora-second-chance-kiwisaver-approvals": {
+      "status": "accepted"
+    },
+    "kainga-ora-underwritten-loan-book": {
+      "status": "accepted"
+    },
+    "kiwisaver-contribution-rate-mix": {
+      "status": "accepted"
+    },
+    "kiwisaver-contributions-10yr": {
+      "status": "accepted"
+    },
+    "kiwisaver-default-vs-active": {
+      "status": "accepted"
+    },
+    "kiwisaver-first-home": {
+      "status": "accepted"
+    },
+    "kiwisaver-first-home-mean": {
+      "status": "accepted"
+    },
+    "kiwisaver-first-home-quarterly-trend": {
+      "status": "accepted"
+    },
+    "kiwisaver-hardship-by-region": {
+      "status": "accepted"
+    },
+    "kiwisaver-hardship-mean": {
+      "status": "accepted"
+    },
+    "kiwisaver-hardship-withdrawals": {
+      "status": "accepted"
+    },
+    "kiwisaver-member-demographics-age-income": {
+      "status": "accepted"
+    },
+    "kiwisaver-overseas-asset-share": {
+      "status": "accepted"
+    },
+    "kiwisaver-savings-suspensions": {
+      "status": "accepted"
+    },
+    "kiwisaver-switches": {
+      "status": "accepted"
+    },
+    "kiwisaver-total-fum-balance": {
+      "status": "accepted"
+    },
+    "life-insurance-inflation": {
+      "status": "accepted"
+    },
+    "low-equity-margin-penalty-spread": {
+      "status": "accepted"
+    },
+    "lower-quartile-deposit-benchmarks": {
+      "status": "accepted"
+    },
+    "lower-quartile-deposit-history-rank": {
+      "status": "accepted"
+    },
+    "lower-quartile-deposit-weeks-of-pay": {
+      "status": "accepted"
+    },
+    "mcert-house-price-index-yoy": {
+      "status": "accepted"
+    },
+    "median-lower-quartile-price-gap": {
+      "status": "accepted"
+    },
+    "median-price-to-household-income": {
+      "status": "accepted"
+    },
+    "mortgage-excess-repayments": {
+      "status": "accepted"
+    },
+    "mortgage-market-share-timeline": {
+      "status": "accepted"
+    },
+    "mortgage-non-performing-arrears": {
+      "status": "accepted"
+    },
+    "mortgage-revolving-credit-balances": {
+      "status": "accepted"
+    },
+    "mover-average-loan-size": {
+      "status": "accepted"
+    },
+    "mover-low-equity": {
+      "status": "accepted"
+    },
+    "msd-housing-register": {
+      "status": "accepted"
+    },
+    "multi-unit-consent-share": {
+      "status": "accepted"
+    },
+    "natural-hazard-claims": {
+      "status": "accepted"
+    },
+    "net-worth-by-age-and-tenure": {
+      "status": "accepted"
+    },
+    "new-build-consent-cost-by-type": {
+      "status": "accepted"
+    },
+    "new-build-lvr-exemption-flow": {
+      "status": "accepted"
+    },
+    "new-builds-annual": {
+      "status": "accepted"
+    },
+    "new-dwelling-consent-value": {
+      "status": "accepted"
+    },
+    "new-dwelling-consents-monthly": {
+      "status": "accepted"
+    },
+    "new-rent-to-weekly-pay": {
+      "status": "accepted"
+    },
+    "nz-deposit-affordability-change": {
+      "status": "accepted"
+    },
+    "nz-deposit-benchmarks": {
+      "status": "accepted"
+    },
+    "nz-employed-people": {
+      "status": "accepted"
+    },
+    "nz-employment-and-wage-growth": {
+      "status": "accepted"
+    },
+    "nz-median-house-price-quartiles": {
+      "status": "accepted"
+    },
+    "nz-monthly-property-sales-volume": {
+      "status": "accepted"
+    },
+    "nz-mortgage-affordability-change": {
+      "status": "accepted"
+    },
+    "nz-owned-vs-big4-mortgage-share": {
+      "status": "accepted"
+    },
+    "nz-rent-affordability-change": {
+      "status": "accepted"
+    },
+    "nz-rental-bonds-lodged": {
+      "status": "accepted"
+    },
+    "nz-underutilisation-rate": {
+      "status": "accepted"
+    },
+    "nz-unemployment-rate": {
+      "status": "accepted"
+    },
+    "owner-equity-buffer": {
+      "status": "accepted"
+    },
+    "property-purchase-share-of-lending": {
+      "status": "accepted"
+    },
+    "property-rates-and-services-inflation": {
+      "status": "accepted"
+    },
+    "real-gross-household-income": {
+      "status": "accepted"
+    },
+    "real-house-price-growth": {
+      "status": "accepted"
+    },
+    "real-house-price-index": {
+      "status": "accepted"
+    },
+    "real-household-net-worth": {
+      "status": "accepted"
+    },
+    "real-median-house-price": {
+      "status": "accepted"
+    },
+    "real-wage-rate-growth": {
+      "status": "accepted"
+    },
+    "refinance": {
+      "status": "accepted"
+    },
+    "refixing-rate-sensitivity": {
+      "status": "accepted"
+    },
+    "regional-building-consents": {
+      "status": "accepted"
+    },
+    "regional-deposit-benchmarks": {
+      "status": "accepted"
+    },
+    "regional-deposit-weeks-of-household-income": {
+      "status": "accepted"
+    },
+    "regional-household-net-worth": {
+      "status": "accepted"
+    },
+    "regional-median-house-prices": {
+      "status": "accepted"
+    },
+    "rent-long-term-growth": {
+      "status": "accepted"
+    },
+    "rent-quartile-spread": {
+      "status": "accepted"
+    },
+    "rent-vs-mortgage-interest-outgoings": {
+      "status": "accepted"
+    },
+    "rent-yield-pulse": {
+      "status": "accepted"
+    },
+    "rental-bonds-supply": {
+      "status": "accepted"
+    },
+    "rental-turnover-net-stock": {
+      "status": "accepted"
+    },
+    "repayment-vs-new-rent": {
+      "status": "accepted"
+    },
+    "settled-rates": {
+      "status": "accepted"
+    },
+    "standalone-vs-retirement-apartments": {
+      "status": "accepted"
+    },
+    "student-loan-servicing": {
+      "status": "accepted"
+    },
+    "taxable-income-by-age": {
+      "status": "accepted"
+    },
+    "taxable-income-mean": {
+      "status": "accepted"
+    },
+    "taxable-income-over-100k": {
+      "status": "accepted"
+    },
+    "taxable-income-p90-band": {
+      "status": "accepted"
+    },
+    "tla-council-house-price-benchmarks": {
+      "status": "accepted"
+    },
+    "tla-council-rent-benchmarks": {
+      "status": "accepted"
+    },
+    "top-ups": {
+      "status": "accepted"
+    },
+    "total-housing-debt-stock": {
+      "status": "accepted"
+    },
+    "townhouse-share": {
+      "status": "accepted"
+    },
+    "trust-residential-rental-income": {
+      "status": "accepted"
+    },
+    "upper-lower-quartile-price-ratio": {
+      "status": "accepted"
+    },
+    "vehicle-insurance-inflation": {
+      "status": "accepted"
+    },
+    "wage-adjusted-house-price-index": {
+      "status": "accepted"
+    },
+    "wage-income-mean": {
+      "status": "accepted"
+    },
+    "wage-income-median-band": {
+      "status": "accepted"
+    },
+    "wage-income-over-100k": {
+      "status": "accepted"
+    },
+    "wage-income-p90-band": {
+      "status": "accepted"
+    },
+    "wellington-deposit-affordability-change": {
+      "status": "accepted"
+    },
+    "wellington-mortgage-affordability-change": {
+      "status": "accepted"
+    },
+    "wellington-rent-affordability-change": {
+      "status": "accepted"
+    },
+    "wellington-rental-bonds-lodged": {
+      "status": "accepted"
+    },
+    "working-for-families-income-support": {
+      "status": "accepted"
+    }
+  }
+}

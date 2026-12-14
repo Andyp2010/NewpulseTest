@@ -1,0 +1,26 @@
+{
+  "methodology_note": "Reported net income, not gross rent or property count; earlier years unavailable.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/trust-residential-rental-income/2021-03/index.html",
+  "period": "2021-03",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Table - Trust and estates / Total Net Residential Rental Income"
+  ],
+  "source_file": "pulse-source-evidence-v2.zip",
+  "source_sha256": "7f4b5f6079b8c3faae5de850658a5fa738794858964d5cd771d49ad9b9d66936",
+  "sources": [
+    {
+      "file": "340b59cea7a585a34d0c7aefadd2a34a8dc016f48dd2c535270eaa632a2414f3.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T04:12:49.083237+00:00",
+      "sha256": "340b59cea7a585a34d0c7aefadd2a34a8dc016f48dd2c535270eaa632a2414f3",
+      "url": "https://www.ird.govt.nz/-/media/project/ir/home/documents/about-us/tax-statistics---current/revenue-and-refunds/trusts-and-estates-statistics/trusts-and-estates-statistics/trusts-and-estates-statistics-spreadsheet.xlsx"
+    }
+  ],
+  "statement": "Net residential rental income reported by trusts and estates: $715.7 million (March 2021).",
+  "status": "primary_metric_only",
+  "ticker": "trust-residential-rental-income",
+  "unit": "NZD million",
+  "value": 715.7
+}

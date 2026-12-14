@@ -1,0 +1,45 @@
+{
+  "methodology_note": "We use the last advertised 6-month fixed rate recorded for each of ANZ, ASB, BNZ, Kiwibank and Westpac by the comparison date in New Zealand. Each bank counts once. We leave out dates if a rate is missing or over 45 days old. The chart shows each month end and the latest recorded date in the current month.",
+  "observation_date": "2026-11-30",
+  "panel": {
+    "date": "2026-11-30",
+    "mean": 4.81,
+    "rates_bp": {
+      "ANZ": 479,
+      "ASB": 479,
+      "BNZ": 479,
+      "Kiwibank": 479,
+      "Westpac": 489
+    },
+    "recorded": {
+      "ANZ": "2026-11-16",
+      "ASB": "2026-11-30",
+      "BNZ": "2026-11-24",
+      "Kiwibank": "2026-11-30",
+      "Westpac": "2026-11-30"
+    }
+  },
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/hlf-average-6-month-rate/2026-11/index.html",
+  "period": "2026-11",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Historical_Rates / 6 Month"
+  ],
+  "source_file": "hlf-historical-rates.csv",
+  "source_sha256": "b9737ed088ded57220cdc278c186d0ccd850bb9e95a0ffc6f28123d6e80818aa",
+  "sources": [
+    {
+      "file": "hlf-historical-rates.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-13T01:03:53.686055+00:00",
+      "sha256": "b9737ed088ded57220cdc278c186d0ccd850bb9e95a0ffc6f28123d6e80818aa",
+      "url": "https://docs.google.com/spreadsheets/d/16u_NXejRn13nY8v7r52Yvtzy4j-AK8z5WtAVI4NdteY/edit?gid=2021537636#gid=2021537636"
+    }
+  ],
+  "statement": "Mean advertised 6-month fixed mortgage rate across 5 banks: 4.81% (30 November 2026).",
+  "status": "primary_metric_only",
+  "ticker": "hlf-average-6-month-rate",
+  "unit": "percent",
+  "value": 4.81
+}

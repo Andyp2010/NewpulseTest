@@ -1,0 +1,34 @@
+{
+  "methodology_note": "Simple average of three monthly national HPI levels for each complete quarter. Ordinary time LCI measures wage rates, not household income. A positive gap means house prices grew faster or fell less.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/house-price-vs-wage-growth/2023-06/index.html",
+  "period": "2023-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "house_price_index_all_quartiles",
+    "LCIQ.SG51Z9"
+  ],
+  "source_file": "source-intake/evidence/81653a07c1b31423/Property-and-Sales-data-download-August-2026-f01ed25fd036.xlsx",
+  "source_sha256": "f01ed25fd036ea91b940203be9502f13e8e31fcadc5eeb76645e78552924af81",
+  "sources": [
+    {
+      "file": "source-intake/evidence/81653a07c1b31423/Property-and-Sales-data-download-August-2026-f01ed25fd036.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:55.802756+00:00",
+      "sha256": "f01ed25fd036ea91b940203be9502f13e8e31fcadc5eeb76645e78552924af81",
+      "url": "https://www.hud.govt.nz/assets/Property-and-Sales-data-download-August-2026.xlsx?m=ee5f328a82e7f3685c7529df3ece6b42bf93d462"
+    },
+    {
+      "file": "97abb87d829a463fc3cc04dc5f7a001d690cd4564430c816fa52fa3e1b73cb6b.zip",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T04:12:44.011714+00:00",
+      "sha256": "97abb87d829a463fc3cc04dc5f7a001d690cd4564430c816fa52fa3e1b73cb6b",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Labour-market-statistics/Labour-market-statistics-September-2026-quarter/Download-data/labour-market-statistics-september-2026-quarter.zip"
+    }
+  ],
+  "statement": "Annual house price growth minus annual wage rate growth: -13.49 percentage points (June 2023).",
+  "status": "primary_metric_only",
+  "ticker": "house-price-vs-wage-growth",
+  "unit": "percentage points",
+  "value": -13.490981204907136
+}

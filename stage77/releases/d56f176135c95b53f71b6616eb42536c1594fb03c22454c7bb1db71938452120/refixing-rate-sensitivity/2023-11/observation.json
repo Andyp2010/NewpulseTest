@@ -1,0 +1,43 @@
+{
+  "methodology_note": "We apply the change in the one-year fixed rate on new lending from a year earlier (RBNZ B30) to all fixed balances due to reprice within 12 months (S33). This hypothetical holds the balance constant for one year and assumes an immediate, simultaneous reset.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/refixing-rate-sensitivity/2023-11/index.html",
+  "period": "2023-11",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "BSRA.MAM1A4.MY",
+    "BSRA.MAM5A4.M3",
+    "BSRA.MAM5A4.M6",
+    "BSRA.MAM5A4.Y1",
+    "BSRA.MAM6A4.M3",
+    "BSRA.MAM6A4.M6",
+    "BSRA.MAM6A4.Y1",
+    "BSRA.MAM7A4.M3",
+    "BSRA.MAM7A4.M6",
+    "BSRA.MAM7A4.Y1",
+    "NCFA.MAM1PR.D1"
+  ],
+  "source_file": "hs33.xlsx",
+  "source_sha256": "ab51f9ed28efcf9e677f233dda6ac62540a652a6c0fce8d4d2ed25777d77dd0d",
+  "sources": [
+    {
+      "file": "hs33.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "ab51f9ed28efcf9e677f233dda6ac62540a652a6c0fce8d4d2ed25777d77dd0d",
+      "url": "https://www.rbnz.govt.nz/statistics/series/registered-banks/banks-assets-loans-fully-secured-by-residential-mortgage"
+    },
+    {
+      "file": "hb30 (1).xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "f239b0a0df44adaeb992e1d34ee94e9e4c1f5751a247833b971bc9ae9de9b1be",
+      "url": "https://www.rbnz.govt.nz/statistics/series/exchange-and-interest-rates/new-residential-mortgage-weighted-average-interest-rates"
+    }
+  ],
+  "statement": "Annualised interest difference at two observed one-year rates, NZD million: $3.229 billion (November 2023).",
+  "status": "primary_metric_only",
+  "ticker": "refixing-rate-sensitivity",
+  "unit": "NZD million",
+  "value": 3228.8850000000007
+}

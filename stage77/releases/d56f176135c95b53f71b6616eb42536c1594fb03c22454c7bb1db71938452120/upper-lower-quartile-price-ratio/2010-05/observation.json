@@ -1,0 +1,28 @@
+{
+  "methodology_note": "Cross-sectional sale prices reflect the mix of homes sold. Qualifying single-property freehold market sales of residential apartments, houses and flats; reported after settlement with a three-month lag. Historical observations are revised. Price quartiles suppressed for fewer than 50 non-zero sales. Workbook instructs users to consult the published dashboard for publication; preview only.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/upper-lower-quartile-price-ratio/2010-05/index.html",
+  "period": "2010-05",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "lower_quartile_sale_price",
+    "median_sale_price",
+    "upper_quartile_sale_price"
+  ],
+  "source_file": "source-intake/evidence/81653a07c1b31423/Property-and-Sales-data-download-August-2026-f01ed25fd036.xlsx",
+  "source_sha256": "f01ed25fd036ea91b940203be9502f13e8e31fcadc5eeb76645e78552924af81",
+  "sources": [
+    {
+      "file": "source-intake/evidence/81653a07c1b31423/Property-and-Sales-data-download-August-2026-f01ed25fd036.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:55.802756+00:00",
+      "sha256": "f01ed25fd036ea91b940203be9502f13e8e31fcadc5eeb76645e78552924af81",
+      "url": "https://www.hud.govt.nz/assets/Property-and-Sales-data-download-August-2026.xlsx?m=ee5f328a82e7f3685c7529df3ece6b42bf93d462"
+    }
+  ],
+  "statement": "Upper to lower quartile sale price ratio: 1.88 (May 2010).",
+  "status": "primary_metric_only",
+  "ticker": "upper-lower-quartile-price-ratio",
+  "unit": "ratio",
+  "value": 1.8764940239043826
+}

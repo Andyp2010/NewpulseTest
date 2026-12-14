@@ -1,0 +1,33 @@
+{
+  "methodology_note": "We use the Lodged Bonds column for the published national ALL row in MBIE’s monthly private rental data. We compare the same month a year earlier to allow for seasonal patterns.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/nz-rental-bonds-lodged/2000-12/index.html",
+  "period": "2000-12",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Lodged Bonds / ALL"
+  ],
+  "source_file": "tenancy/region.csv",
+  "source_sha256": "0e1c08b199acd4421fa1990584967d6ae8af38060a293581d332d9a4734f9801",
+  "sources": [
+    {
+      "file": "tenancy/region.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T22:08:22.186608+00:00",
+      "sha256": "0e1c08b199acd4421fa1990584967d6ae8af38060a293581d332d9a4734f9801",
+      "url": "https://www.tenancy.govt.nz/about-tenancy-services/data-and-statistics/rental-bond-data/"
+    },
+    {
+      "file": "tenancy/tla.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T22:08:22.182608+00:00",
+      "sha256": "789bb20da1fd3378b5b2cbe68fe8e9cf376c8270d39068f3fba12dfb986e843f",
+      "url": "https://www.tenancy.govt.nz/about-tenancy-services/data-and-statistics/rental-bond-data/"
+    }
+  ],
+  "statement": "Private rental bonds lodged in New Zealand: 11,937 (December 2000).",
+  "status": "primary_metric_only",
+  "ticker": "nz-rental-bonds-lodged",
+  "unit": "count",
+  "value": 11937
+}

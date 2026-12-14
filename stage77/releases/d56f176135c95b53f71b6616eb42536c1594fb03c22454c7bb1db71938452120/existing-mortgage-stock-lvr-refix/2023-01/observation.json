@@ -1,0 +1,35 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/existing-mortgage-stock-lvr-refix/2023-01/index.html",
+  "period": "2023-01",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "BSRA.MAM1A4.MY",
+    "BSRA.MAM5A4.M3",
+    "BSRA.MAM5A4.M6",
+    "BSRA.MAM5A4.Y1",
+    "BSRA.MAM6A4.M3",
+    "BSRA.MAM6A4.M6",
+    "BSRA.MAM6A4.Y1",
+    "BSRA.MAM7A4.M3",
+    "BSRA.MAM7A4.M6",
+    "BSRA.MAM7A4.Y1"
+  ],
+  "source_file": "hs33.xlsx",
+  "source_sha256": "ab51f9ed28efcf9e677f233dda6ac62540a652a6c0fce8d4d2ed25777d77dd0d",
+  "sources": [
+    {
+      "file": "hs33.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "ab51f9ed28efcf9e677f233dda6ac62540a652a6c0fce8d4d2ed25777d77dd0d",
+      "url": "https://www.rbnz.govt.nz/statistics/series/registered-banks/banks-assets-loans-fully-secured-by-residential-mortgage"
+    }
+  ],
+  "statement": "Fixed residentially secured lending repricing within 12 months: 55.12% (January 2023).",
+  "status": "primary_metric_only",
+  "ticker": "existing-mortgage-stock-lvr-refix",
+  "unit": "percent",
+  "value": 55.12345758520312
+}

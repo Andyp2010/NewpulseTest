@@ -1,0 +1,26 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/settled-rates/2025-10/index.html",
+  "period": "2025-10",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "NCFA.MAM1PR.D1"
+  ],
+  "source_file": "hb30 (1).xlsx",
+  "source_sha256": "f239b0a0df44adaeb992e1d34ee94e9e4c1f5751a247833b971bc9ae9de9b1be",
+  "sources": [
+    {
+      "file": "hb30 (1).xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "f239b0a0df44adaeb992e1d34ee94e9e4c1f5751a247833b971bc9ae9de9b1be",
+      "url": "https://www.rbnz.govt.nz/statistics/series/exchange-and-interest-rates/new-residential-mortgage-weighted-average-interest-rates"
+    }
+  ],
+  "statement": "One-year new mortgage rate, B30: 4.49% (October 2025).",
+  "status": "primary_metric_only",
+  "ticker": "settled-rates",
+  "unit": "percent",
+  "value": 4.49
+}

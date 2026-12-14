@@ -1,0 +1,34 @@
+{
+  "methodology_note": "Before 2018-03 the RBNZ long-run series is used. The early ratios are published to one decimal place. Later ratios use reported balances. Non-performing loans are not a count of households in hardship.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/consumer-loan-stress-npl/2009-03/index.html",
+  "period": "2009-03",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "BSAQS.MPR1A4.P2",
+    "BSAQS.MPA6A4.P2"
+  ],
+  "source_file": "hs50.xlsx",
+  "source_sha256": "9daa1aaa1df69a9052b507d5bf0e549d6f31562b1d586abfdbef15e67fe2ce1c",
+  "sources": [
+    {
+      "file": "hs50.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "9daa1aaa1df69a9052b507d5bf0e549d6f31562b1d586abfdbef15e67fe2ce1c",
+      "url": "https://www.rbnz.govt.nz/statistics/series/registered-banks/banks-assets-loans-by-asset-quality"
+    },
+    {
+      "file": "hs50-long-run (1).xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "8b95b30e29dbac4081a2d50f314db5e81d5bf89b13db59aef428fcd22f4afc42",
+      "url": "https://www.rbnz.govt.nz/statistics/series/registered-banks/banks-assets-loans-by-asset-quality"
+    }
+  ],
+  "statement": "Consumer non-performing loan share by value: 2.00% (March 2009).",
+  "status": "primary_metric_only",
+  "ticker": "consumer-loan-stress-npl",
+  "unit": "percent",
+  "value": 2.0
+}

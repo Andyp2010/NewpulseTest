@@ -1,0 +1,40 @@
+{
+  "methodology_note": "MSD counts eligible applicants waiting to be matched to public housing at quarter end. We take the national total in the Summary worksheet, using the newest of the three workbooks for each overlapping quarter. Later files apply independent random rounding to base three.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/msd-housing-register/2023-03/index.html",
+  "period": "2023-03",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "MSD Housing Register / Summary"
+  ],
+  "source_file": "housing-register-september-2026.xlsx",
+  "source_sha256": "4383b0889983129092207cdbf947f5741db8c7c37b6d3fe4507adcc654bbd235",
+  "sources": [
+    {
+      "file": "housing-register-september-2026.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "4383b0889983129092207cdbf947f5741db8c7c37b6d3fe4507adcc654bbd235",
+      "url": "https://www.msd.govt.nz/documents/about-msd-and-our-work/publications-resources/statistics/housing/2026/housing-register-september-2026.xlsx"
+    },
+    {
+      "file": "housing-register-september-2021.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "5861437a16ee87b47a8bef0b89c4db3625897f57568e34d098c23e8676d9b666",
+      "url": "https://www.msd.govt.nz/documents/about-msd-and-our-work/publications-resources/statistics/housing/2021/housing-register-september-2021.xlsx"
+    },
+    {
+      "file": "housing-register-march-2019.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "242982da5e1676e3803cd0391264b86f778abd669b95a819eac73942a49bb470",
+      "url": "https://www.msd.govt.nz/documents/about-msd-and-our-work/publications-resources/statistics/housing/housing-register-march-2019.xlsx"
+    }
+  ],
+  "statement": "Applicants on the national Housing Register at quarter end: 24,081 (March 2023).",
+  "status": "primary_metric_only",
+  "ticker": "msd-housing-register",
+  "unit": "count",
+  "value": 24081
+}

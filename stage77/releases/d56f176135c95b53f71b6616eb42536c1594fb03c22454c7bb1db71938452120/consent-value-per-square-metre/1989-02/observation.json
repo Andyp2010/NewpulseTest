@@ -1,0 +1,27 @@
+{
+  "methodology_note": "Actual new dwelling consents. Planned work can change. Values are nominal estimates, not final bills or sale prices. The mix of homes changes each month. Rolling totals require 12 consecutive months.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/consent-value-per-square-metre/1989-02/index.html",
+  "period": "1989-02",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "BLDM.SFTZ1100A2A",
+    "BLDM.SFTZ1100A3A"
+  ],
+  "source_file": "pulse-source-evidence-v2.zip",
+  "source_sha256": "7f4b5f6079b8c3faae5de850658a5fa738794858964d5cd771d49ad9b9d66936",
+  "sources": [
+    {
+      "file": "5e00b28beb784b1dd24a74e343a09ba0e190086da807988f4393b1841ed999d2.zip",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T04:12:40.899035+00:00",
+      "sha256": "5e00b28beb784b1dd24a74e343a09ba0e190086da807988f4393b1841ed999d2",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Building-consents-issued/Building-consents-issued-October-2026/Download-data/building-consents-issued-october-2026.zip"
+    }
+  ],
+  "statement": "New dwelling consent value per square metre: $665 (February 1989).",
+  "status": "primary_metric_only",
+  "ticker": "consent-value-per-square-metre",
+  "unit": "NZD",
+  "value": 664.627643394588
+}

@@ -1,0 +1,26 @@
+{
+  "methodology_note": "Most recent payday during each June year. Excludes members without PAYE contributions. The combined share spans a change in the default rate and does not measure annual contributions.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-contribution-rate-mix/2024-06/index.html",
+  "period": "2024-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Contribution rate / latest payday"
+  ],
+  "source_file": "source-intake/evidence/26d614ede73e8638/scheme-providers-payments-3c8b8c38c62a.html",
+  "source_sha256": "3c8b8c38c62a2f071167412dc932dc53299acd6895d1e1145e656db275c30f28",
+  "sources": [
+    {
+      "file": "source-intake/evidence/26d614ede73e8638/scheme-providers-payments-3c8b8c38c62a.html",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:57.569909+00:00",
+      "sha256": "3c8b8c38c62a2f071167412dc932dc53299acd6895d1e1145e656db275c30f28",
+      "url": "https://www.ird.govt.nz/about-us/tax-statistics/kiwisaver/contributions/scheme-providers-payments"
+    }
+  ],
+  "statement": "Share of KiwiSaver PAYE contributors at 3% or 3.5%: 66.13% (June 2024).",
+  "status": "primary_metric_only",
+  "ticker": "kiwisaver-contribution-rate-mix",
+  "unit": "percent",
+  "value": 66.13155082628458
+}

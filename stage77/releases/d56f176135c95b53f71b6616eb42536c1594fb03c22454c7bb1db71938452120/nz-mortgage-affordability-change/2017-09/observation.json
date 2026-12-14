@@ -1,0 +1,28 @@
+{
+  "methodology_note": "MCERT compares median household income after tax with the interest cost of buying a home. We use the percentage change in its mortgage affordability index from the same quarter a year earlier. A positive number means income bought more relative to that cost.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/nz-mortgage-affordability-change/2017-09/index.html",
+  "period": "2017-09",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "CHAI / NZ / 0 / New Zealand / Mortgage affordability index",
+    "Income index",
+    "Interest price index"
+  ],
+  "source_file": "mcert-chai.xlsx",
+  "source_sha256": "91e1ba4b21db986b60284a3ecbaeb789270d53191e018d410fed2e51c1e5d4b8",
+  "sources": [
+    {
+      "file": "mcert-chai.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-13T01:03:53.695462+00:00",
+      "sha256": "91e1ba4b21db986b60284a3ecbaeb789270d53191e018d410fed2e51c1e5d4b8",
+      "url": "https://www.hud.govt.nz/stats-and-insights/change-in-housing-affordability-indicators/about-the-indicators"
+    }
+  ],
+  "statement": "Annual change in mortgage serviceability in New Zealand: -0.22% (September 2017).",
+  "status": "primary_metric_only",
+  "ticker": "nz-mortgage-affordability-change",
+  "unit": "annual percent change",
+  "value": -0.2236
+}

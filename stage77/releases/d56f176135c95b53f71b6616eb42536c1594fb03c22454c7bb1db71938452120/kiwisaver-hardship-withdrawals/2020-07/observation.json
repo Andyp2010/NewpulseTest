@@ -1,0 +1,27 @@
+{
+  "methodology_note": "Provider-reported amounts may be incomplete; monthly distinct member counts rounded to nearest ten. Do not sum monthly counts as unique annual members.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-hardship-withdrawals/2020-07/index.html",
+  "period": "2020-07",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Amount Withdrawn / Financial Hardship",
+    "Number of Withdrawals / Financial Hardship"
+  ],
+  "source_file": "source-intake/evidence/9ba842b659d80c1b/monthly-kiwisaver-data-6d931cccc84d.xlsx",
+  "source_sha256": "6d931cccc84d0f6f9fce367021b5410fe6e9e4075aaac6c9ea97e7540c350538",
+  "sources": [
+    {
+      "file": "source-intake/evidence/9ba842b659d80c1b/monthly-kiwisaver-data-6d931cccc84d.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:58.146798+00:00",
+      "sha256": "6d931cccc84d0f6f9fce367021b5410fe6e9e4075aaac6c9ea97e7540c350538",
+      "url": "https://www.ird.govt.nz/-/media/project/ir/home/documents/about-us/tax-statistics---current/kiwisaver-statistics/monthly-kiwisaver-data/monthly-kiwisaver-data.xlsx?modified=20261122190757"
+    }
+  ],
+  "statement": "Reported KiwiSaver financial hardship withdrawal amounts: $15.0 million (July 2020).",
+  "status": "primary_metric_only",
+  "ticker": "kiwisaver-hardship-withdrawals",
+  "unit": "NZD million",
+  "value": 14.975498
+}

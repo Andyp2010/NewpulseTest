@@ -1,0 +1,26 @@
+{
+  "methodology_note": "Tax years ended March. Two years quoted in IRD commentary. An average across recipients cannot predict a family’s entitlement.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/working-for-families-income-support/2024-03/index.html",
+  "period": "2024-03",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Annual WFF paid per family"
+  ],
+  "source_file": "source-intake/evidence/0ed7be80e81920fd/total-entitlements-paid-for-working-for-families-tax-credits-9dea2bc39ea9.html",
+  "source_sha256": "9dea2bc39ea9ca799ee2b6a0e442b55427ed4063e511122f9cfef3da33db159e",
+  "sources": [
+    {
+      "file": "source-intake/evidence/0ed7be80e81920fd/total-entitlements-paid-for-working-for-families-tax-credits-9dea2bc39ea9.html",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:59.757498+00:00",
+      "sha256": "9dea2bc39ea9ca799ee2b6a0e442b55427ed4063e511122f9cfef3da33db159e",
+      "url": "https://www.ird.govt.nz/about-us/tax-statistics/working-for-families-statistics/total-entitlements-paid-for-working-for-families-tax-credits"
+    }
+  ],
+  "statement": "Average annual Working for Families payment per recipient family: $9,259 (March 2024).",
+  "status": "primary_metric_only",
+  "ticker": "working-for-families-income-support",
+  "unit": "NZD",
+  "value": 9259
+}

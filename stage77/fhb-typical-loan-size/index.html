@@ -1,0 +1,10 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>fhb-typical-loan-size | HLF Pulse preview</title><link rel="stylesheet" href="../style.css"><link rel="canonical" href="https://pulse-data.homeloanfactory.co.nz/fhb-average-loan-size/"></head><body><header><a href="../index.html"><img class="hlf-logo" width="150" height="27" src="../hlf-logo.webp" alt="Home Loan Factory"><span class="pulse-name">Pulse</span></a></header><main><p class="notice">Development preview · Not for publication or financial decisions. Statistical review is incomplete.</p><h1>Legacy dataset identifier</h1><div class="tools"><code>fhb-typical-loan-size</code><button type="button" data-copy="fhb-typical-loan-size">Copy ticker</button></div><p><a href="../fhb-average-loan-size/index.html">View the corresponding dataset</a></p></main><footer>Home Loan Factory · New Zealand housing and household finance data</footer><div id="copied" role="status" aria-live="polite"></div><script>
+document.addEventListener('click',async ev=>{
+const b=ev.target.closest('[data-copy]');if(!b)return;
+const text=b.dataset.copy, s=document.getElementById('copied');
+try{await navigator.clipboard.writeText(text)}catch(err){
+const t=document.createElement('textarea');t.value=text;document.body.append(t);t.select();
+let ok=false;try{ok=document.execCommand('copy')}catch(err){}t.remove();b.focus();
+if(!ok){window.prompt('Select and copy',text);return}}
+s.textContent=b.textContent.replace('Copy ','Copied ');clearTimeout(window.copyTimer);window.copyTimer=setTimeout(()=>s.textContent='',2300)
+})</script></body></html>

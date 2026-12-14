@@ -1,0 +1,26 @@
+{
+  "methodology_note": "Survey estimates for households including zero net worth. Regional estimates have considerable sampling uncertainty. See relative sampling errors in the download. Differences may not be statistically significant.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/regional-household-net-worth/2015-06/index.html",
+  "period": "2015-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Table5.01 / Median by region ($000s)"
+  ],
+  "source_file": "pulse-source-evidence-v2.zip",
+  "source_sha256": "7f4b5f6079b8c3faae5de850658a5fa738794858964d5cd771d49ad9b9d66936",
+  "sources": [
+    {
+      "file": "2fb942322e5131824a15007e7b0742c4f8220822c7e8f9adee83bae154913f9e.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T04:12:37.656663+00:00",
+      "sha256": "2fb942322e5131824a15007e7b0742c4f8220822c7e8f9adee83bae154913f9e",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Household-net-worth-statistics/Household-net-worth-statistics-Year-ended-June-2024/Download-data/household-net-worth-statistics-year-ended-june-2024.xlsx"
+    }
+  ],
+  "statement": "Median household net worth in Wellington: $261,000 (June 2015).",
+  "status": "primary_metric_only",
+  "ticker": "regional-household-net-worth",
+  "unit": "NZD",
+  "value": 261000
+}

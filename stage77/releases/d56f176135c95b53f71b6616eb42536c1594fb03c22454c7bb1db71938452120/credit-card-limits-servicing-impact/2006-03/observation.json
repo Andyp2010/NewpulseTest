@@ -1,0 +1,27 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/credit-card-limits-servicing-impact/2006-03/index.html",
+  "period": "2006-03",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "CRCD.MOA40",
+    "CRCD.MOA02"
+  ],
+  "source_file": "hc12-month-end (1).xlsx",
+  "source_sha256": "626f44d68a4031fdd3672a15e2dc9d9470e25bee86ea2c38ebef44eaa13b84ff",
+  "sources": [
+    {
+      "file": "hc12-month-end (1).xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "626f44d68a4031fdd3672a15e2dc9d9470e25bee86ea2c38ebef44eaa13b84ff",
+      "url": "https://www.rbnz.govt.nz/statistics/series/lending-and-monetary/credit-card-balances"
+    }
+  ],
+  "statement": "Unused month-end credit limits: $10.833 billion (March 2006).",
+  "status": "primary_metric_only",
+  "ticker": "credit-card-limits-servicing-impact",
+  "unit": "NZD million",
+  "value": 10833.0
+}

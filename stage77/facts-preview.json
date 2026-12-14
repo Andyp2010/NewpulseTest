@@ -1,0 +1,1547 @@
+{
+  "facts": [
+    {
+      "citation": "From April 2026, the ACC earners’ levy applies to the first $156,641 of annual earnings. That was 2.5% above the $152,790 recorded a year earlier. Source: Inland Revenue. Home Loan Factory, HLF Pulse, ACC earnings cap (acc-earners-levy-cap), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/acc-earners-levy-cap/2026-04/",
+      "period": "2026-04",
+      "statement": "From April 2026, the ACC earners’ levy applies to the first $156,641 of annual earnings. That was 2.5% above the $152,790 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "acc-earners-levy-cap",
+      "unit": "NZD",
+      "value": 156641
+    },
+    {
+      "citation": "New Zealand consumer prices rose by 3.71% in the year to the September 2026 quarter. The annual rate a year earlier was 3.05%. Source: Stats NZ. Home Loan Factory, HLF Pulse, How much have prices risen in New Zealand? (all-groups-cpi-inflation), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/all-groups-cpi-inflation/2026-09/",
+      "period": "2026-09",
+      "statement": "New Zealand consumer prices rose by 3.71% in the year to the September 2026 quarter. The annual rate a year earlier was 3.05%.",
+      "status": "primary_metric_only",
+      "ticker": "all-groups-cpi-inflation",
+      "unit": "annual percent change",
+      "value": 3.7149355572403397
+    },
+    {
+      "citation": "In October 2026, the yield on existing residential mortgage loans was 4.83%. That was 0.03 percentage points below the 4.86% reported for new one-year mortgages. The existing loans cover a mix of terms. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Existing mortgage yields and new one-year rates (back-book-vs-new-settled-mortgage-rate), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/back-book-vs-new-settled-mortgage-rate/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, the yield on existing residential mortgage loans was 4.83%. That was 0.03 percentage points below the 4.86% reported for new one-year mortgages. The existing loans cover a mix of terms.",
+      "status": "primary_metric_only",
+      "ticker": "back-book-vs-new-settled-mortgage-rate",
+      "unit": "percentage points",
+      "value": -0.03
+    },
+    {
+      "citation": "At the end of September 2026, ANZ held $118.56 billion in housing loans, or 29.7% of the $399.32 billion recorded across the 15 banks tracked by HLF. A year earlier the ANZ share was 30.0%. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Mortgage market share by bank (bank-mortgage-market-share-timeline), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/bank-mortgage-market-share-timeline/2026-09/",
+      "period": "2026-09",
+      "statement": "At the end of September 2026, ANZ held $118.56 billion in housing loans, or 29.7% of the $399.32 billion recorded across the 15 banks tracked by HLF. A year earlier the ANZ share was 30.0%.",
+      "status": "primary_metric_only",
+      "ticker": "bank-mortgage-market-share-timeline",
+      "unit": "percent",
+      "value": 29.690158833509678
+    },
+    {
+      "citation": "At the end of September 2026, housing loans accounted for 66.5% of lending across the 15 banks tracked by HLF. That was $399.32 billion out of $600.89 billion in loans. A year earlier the housing share was 66.3%. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How much bank lending is for housing? (bank-mortgage-share-of-total-lending), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/bank-mortgage-share-of-total-lending/2026-09/",
+      "period": "2026-09",
+      "statement": "At the end of September 2026, housing loans accounted for 66.5% of lending across the 15 banks tracked by HLF. That was $399.32 billion out of $600.89 billion in loans. A year earlier the housing share was 66.3%.",
+      "status": "primary_metric_only",
+      "ticker": "bank-mortgage-share-of-total-lending",
+      "unit": "percent",
+      "value": 66.45411048006788
+    },
+    {
+      "citation": "In October 2026, New Zealand banks counted about $147,000 a year in combined gross income on the average first-home buyer mortgage application. A year earlier the estimated average was $144,000. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Typical first-home buyer income (borrower-income), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/borrower-income/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, New Zealand banks counted about $147,000 a year in combined gross income on the average first-home buyer mortgage application. A year earlier the estimated average was $144,000.",
+      "status": "primary_metric_only",
+      "ticker": "borrower-income",
+      "unit": "NZD",
+      "value": {
+        "estimate": 147146.31441793524,
+        "lower": 144665.4531371025,
+        "upper": 149667.95136504903
+      }
+    },
+    {
+      "citation": "In October 2026, banks classified 810 new mortgage commitments worth $390 million as other purposes. That was 5.44% of total lending by value. The category does not identify bridging loans separately. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Mortgages for other purposes (bridging-and-other-purpose-lending), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/bridging-and-other-purpose-lending/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, banks classified 810 new mortgage commitments worth $390 million as other purposes. That was 5.44% of total lending by value. The category does not identify bridging loans separately.",
+      "status": "primary_metric_only",
+      "ticker": "bridging-and-other-purpose-lending",
+      "unit": "percent",
+      "value": 5.443126308443825
+    },
+    {
+      "citation": "In the year to the September 2026 quarter, prices in Stats NZ’s purchase of housing category rose by 3.18%. Overall consumer prices changed by 3.71% over the same period. Source: Stats NZ. Home Loan Factory, HLF Pulse, How much have new home prices changed? (build-cost-inflation), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/build-cost-inflation/2026-09/",
+      "period": "2026-09",
+      "statement": "In the year to the September 2026 quarter, prices in Stats NZ’s purchase of housing category rose by 3.18%. Overall consumer prices changed by 3.71% over the same period.",
+      "status": "primary_metric_only",
+      "ticker": "build-cost-inflation",
+      "unit": "annual percent change",
+      "value": 3.1766200762388896
+    },
+    {
+      "citation": "In the year to the September 2026 quarter, house insurance prices rose by 0.10% across New Zealand. Overall consumer prices changed by 3.71% over the same period. Source: Stats NZ. Home Loan Factory, HLF Pulse, House insurance costs (building-insurance-inflation), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/building-insurance-inflation/2026-09/",
+      "period": "2026-09",
+      "statement": "In the year to the September 2026 quarter, house insurance prices rose by 0.10% across New Zealand. Overall consumer prices changed by 3.71% over the same period.",
+      "status": "primary_metric_only",
+      "ticker": "building-insurance-inflation",
+      "unit": "annual percent change",
+      "value": 0.095011876484552
+    },
+    {
+      "citation": "In October 2026, banks committed $96 million in residential mortgage lending for business purposes. That was 18.6% below the $118 million recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Home loans used for business (business-backed-residential-mortgages), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/business-backed-residential-mortgages/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, banks committed $96 million in residential mortgage lending for business purposes. That was 18.6% below the $118 million recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "business-backed-residential-mortgages",
+      "unit": "NZD million",
+      "value": 96
+    },
+    {
+      "citation": "In October 2026, the estimated value of work on new homes averaged $3,378 per square metre of consented floor area. That was 4.6% above the $3,229 recorded a year earlier. Source: Stats NZ. Home Loan Factory, HLF Pulse, New home consent value per square metre (consent-value-per-square-metre), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/consent-value-per-square-metre/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, the estimated value of work on new homes averaged $3,378 per square metre of consented floor area. That was 4.6% above the $3,229 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "consent-value-per-square-metre",
+      "unit": "NZD",
+      "value": 3377.976702949398
+    },
+    {
+      "citation": "New homes consented in October 2026 averaged 137.82 m² of floor space. That was 0.8% below the 138.87 m² recorded a year earlier. Source: Stats NZ. Home Loan Factory, HLF Pulse, Average size of a new home (consented-floor-area-per-dwelling), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/consented-floor-area-per-dwelling/2026-10/",
+      "period": "2026-10",
+      "statement": "New homes consented in October 2026 averaged 137.82 m² of floor space. That was 0.8% below the 138.87 m² recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "consented-floor-area-per-dwelling",
+      "unit": "square metres",
+      "value": 137.82114593225705
+    },
+    {
+      "citation": "In October 2026, banks classified 0.90% of their personal consumer lending by value as non-performing. That was 0.18 percentage points lower than the 1.07% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Personal loans in financial difficulty (consumer-loan-stress-npl), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/consumer-loan-stress-npl/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, banks classified 0.90% of their personal consumer lending by value as non-performing. That was 0.18 percentage points lower than the 1.07% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "consumer-loan-stress-npl",
+      "unit": "percent",
+      "value": 0.8957654723127035
+    },
+    {
+      "citation": "At the end of October 2026, personal consumer lending by banks and non-bank lenders totalled $14.75 billion. That was 2.7% above the $14.36 billion recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How much personal debt do New Zealanders have? (consumer-personal-lending-stock), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/consumer-personal-lending-stock/2026-10/",
+      "period": "2026-10",
+      "statement": "At the end of October 2026, personal consumer lending by banks and non-bank lenders totalled $14.75 billion. That was 2.7% above the $14.36 billion recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "consumer-personal-lending-stock",
+      "unit": "NZD million",
+      "value": 14752.0
+    },
+    {
+      "citation": "In the year to the September 2026 quarter, contents insurance prices fell by 6.81%. Overall consumer prices changed by 3.71% over the same period. Source: Stats NZ. Home Loan Factory, HLF Pulse, Contents insurance costs (contents-insurance-inflation), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/contents-insurance-inflation/2026-09/",
+      "period": "2026-09",
+      "statement": "In the year to the September 2026 quarter, contents insurance prices fell by 6.81%. Overall consumer prices changed by 3.71% over the same period.",
+      "status": "primary_metric_only",
+      "ticker": "contents-insurance-inflation",
+      "unit": "annual percent change",
+      "value": -6.808731808731805
+    },
+    {
+      "citation": "In August 2026, a 20% deposit on a home at Wellington City’s median sale price came to $158,600. At the same price, 10% would be $79,300 and 5% would be $39,650. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT). Home Loan Factory, HLF Pulse, A 20% deposit in Wellington City (council-deposit-benchmarks), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/council-deposit-benchmarks/2026-08/",
+      "period": "2026-08",
+      "statement": "In August 2026, a 20% deposit on a home at Wellington City’s median sale price came to $158,600. At the same price, 10% would be $79,300 and 5% would be $39,650.",
+      "status": "primary_metric_only",
+      "ticker": "council-deposit-benchmarks",
+      "unit": "NZD",
+      "value": 158600.0
+    },
+    {
+      "citation": "In September 2026, personal credit card balances averaged $5.41 billion a day. Of that, $2.77 billion (51.2%) attracted interest at a weighted average rate of 20.0% a year. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How much personal credit card debt attracts interest? (credit-card-balances-interest-share), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/credit-card-balances-interest-share/2026-09/",
+      "period": "2026-09",
+      "statement": "In September 2026, personal credit card balances averaged $5.41 billion a day. Of that, $2.77 billion (51.2%) attracted interest at a weighted average rate of 20.0% a year.",
+      "status": "primary_metric_only",
+      "ticker": "credit-card-balances-interest-share",
+      "unit": "percent",
+      "value": 51.165371809101
+    },
+    {
+      "citation": "At the end of October 2026, $6.01 billion was drawn against $20.76 billion in reported credit card limits. That left $14.74 billion unused, with 29.0% of available limits drawn. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Credit card limits and unused credit (credit-card-limits-servicing-impact), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/credit-card-limits-servicing-impact/2026-10/",
+      "period": "2026-10",
+      "statement": "At the end of October 2026, $6.01 billion was drawn against $20.76 billion in reported credit card limits. That left $14.74 billion unused, with 29.0% of available limits drawn.",
+      "status": "primary_metric_only",
+      "ticker": "credit-card-limits-servicing-impact",
+      "unit": "NZD million",
+      "value": 14743.0
+    },
+    {
+      "citation": "In June 2025, a 20% deposit at the national median sale price came to 135.46% of a household’s median annual income before tax. That was 4.6% below the 141.97% recorded a year earlier. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT) and Stats NZ. Home Loan Factory, HLF Pulse, A deposit compared with a year’s income (deposit-to-household-income), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/deposit-to-household-income/2025-06/",
+      "period": "2025-06",
+      "statement": "In June 2025, a 20% deposit at the national median sale price came to 135.46% of a household’s median annual income before tax. That was 4.6% below the 141.97% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "deposit-to-household-income",
+      "unit": "percent of income",
+      "value": 135.45583993574064
+    },
+    {
+      "citation": "In October 2026, 7.02% of first-home buyer lending by value was recorded above six times gross income. That was 1.55 percentage points lower than the 8.57% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, First-home buyers borrowing above six times income (dti-headroom), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/dti-headroom/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, 7.02% of first-home buyer lending by value was recorded above six times gross income. That was 1.55 percentage points lower than the 8.57% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "dti-headroom",
+      "unit": "percent",
+      "value": 7.021131561008862
+    },
+    {
+      "citation": "Banks committed $887 million in mortgage top-ups in October 2026. That was 11.9% below the $1.01 billion recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How much are homeowners topping up? (equity-topup-demand), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/equity-topup-demand/2026-10/",
+      "period": "2026-10",
+      "statement": "Banks committed $887 million in mortgage top-ups in October 2026. That was 11.9% below the $1.01 billion recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "equity-topup-demand",
+      "unit": "NZD million",
+      "value": 887
+    },
+    {
+      "citation": "In the year to June 2025, median household income after tax, adjusted for household size and composition, was $53,513 before housing costs and $39,553 after housing costs. Source: Stats NZ. Home Loan Factory, HLF Pulse, Household income before and after housing costs (equivalised-household-income-family-size), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/equivalised-household-income-family-size/2025-06/",
+      "period": "2025-06",
+      "statement": "In the year to June 2025, median household income after tax, adjusted for household size and composition, was $53,513 before housing costs and $39,553 after housing costs.",
+      "status": "primary_metric_only",
+      "ticker": "equivalised-household-income-family-size",
+      "unit": "NZD",
+      "value": 53513
+    },
+    {
+      "citation": "At the end of October 2026, $223.59 billion (60.6%) of the $368.69 billion in fixed loans secured by residential mortgages was due to reprice within a year. That included $113.97 billion within six months. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How much fixed mortgage debt is due to reprice? (existing-mortgage-stock-lvr-refix), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/existing-mortgage-stock-lvr-refix/2026-10/",
+      "period": "2026-10",
+      "statement": "At the end of October 2026, $223.59 billion (60.6%) of the $368.69 billion in fixed loans secured by residential mortgages was due to reprice within a year. That included $113.97 billion within six months.",
+      "status": "primary_metric_only",
+      "ticker": "existing-mortgage-stock-lvr-refix",
+      "unit": "percent",
+      "value": 60.64591549448582
+    },
+    {
+      "citation": "In October 2026, 49.92% of first-home buyer mortgage commitments had a loan-to-value ratio of 80% or less. That was 5.46 percentage points lower than the 55.38% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, First-home buyers with at least 20% equity (fhb-20-deposit-club), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-20-deposit-club/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, 49.92% of first-home buyer mortgage commitments had a loan-to-value ratio of 80% or less. That was 5.46 percentage points lower than the 55.38% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "fhb-20-deposit-club",
+      "unit": "percent",
+      "value": 49.921135646687695
+    },
+    {
+      "citation": "Banks made 33,036 first-home buyer mortgage commitments in the 12 months to October 2026. That was 3.9% above the 31,809 recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, First-home buyer loans over the past year (fhb-annual-milestone), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-annual-milestone/2026-10/",
+      "period": "2026-10",
+      "statement": "Banks made 33,036 first-home buyer mortgage commitments in the 12 months to October 2026. That was 3.9% above the 31,809 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "fhb-annual-milestone",
+      "unit": "count",
+      "value": 33036.0
+    },
+    {
+      "citation": "In October 2026, New Zealand banks committed an average of $580,047 per first-home buyer mortgage. That was 0.6% below the $583,585 recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Average first-home buyer loan (fhb-average-loan-size), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-average-loan-size/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, New Zealand banks committed an average of $580,047 per first-home buyer mortgage. That was 0.6% below the $583,585 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "fhb-average-loan-size",
+      "unit": "NZD",
+      "value": 580047.3186119874
+    },
+    {
+      "citation": "In October 2026, first-home buyers accounted for 65.91% of mortgage lending above 80% LVR by value. That was 8.55 percentage points lower than the 74.46% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Who gets low-equity mortgages? (fhb-bank-lvr-priority), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-bank-lvr-priority/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, first-home buyers accounted for 65.91% of mortgage lending above 80% LVR by value. That was 8.55 percentage points lower than the 74.46% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "fhb-bank-lvr-priority",
+      "unit": "percent",
+      "value": 65.90538336052202
+    },
+    {
+      "citation": "In October 2026, New Zealand banks counted about $147,000 a year in combined gross income on the average first-home buyer mortgage application. A year earlier the estimated average was $144,000. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, First-home buyer income by debt level (fhb-income-by-dti-band), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-income-by-dti-band/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, New Zealand banks counted about $147,000 a year in combined gross income on the average first-home buyer mortgage application. A year earlier the estimated average was $144,000.",
+      "status": "primary_metric_only",
+      "ticker": "fhb-income-by-dti-band",
+      "unit": "NZD",
+      "value": {
+        "estimate": 147146.31441793524,
+        "lower": 144665.4531371025,
+        "upper": 149667.95136504903
+      }
+    },
+    {
+      "citation": "In October 2026, first-home buyers borrowing above 80% LVR borrowed $113,314 more on average than those at or below 80%. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How loan sizes differ by deposit (fhb-loan-size-gap), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-loan-size-gap/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, first-home buyers borrowing above 80% LVR borrowed $113,314 more on average than those at or below 80%.",
+      "status": "primary_metric_only",
+      "ticker": "fhb-loan-size-gap",
+      "unit": "NZD",
+      "value": 113313.67939197173
+    },
+    {
+      "citation": "In October 2026, 50.1% of first-home buyer mortgage commitments at New Zealand banks (1,270 of 2,536, worth $808 million) were for more than 80% of the property’s value, typically meaning a deposit below 20%. A year earlier, the share by number was 44.6%. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How many first-home buyers have less than a 20% deposit? (fhb-low-deposit), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-low-deposit/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, 50.1% of first-home buyer mortgage commitments at New Zealand banks (1,270 of 2,536, worth $808 million) were for more than 80% of the property’s value, typically meaning a deposit below 20%. A year earlier, the share by number was 44.6%.",
+      "status": "primary_metric_only",
+      "ticker": "fhb-low-deposit",
+      "unit": "percent",
+      "value": 50.078864353312305
+    },
+    {
+      "citation": "Banks committed $1.47 billion to New Zealand first-home buyers in October 2026. That was 15.6% below the $1.74 billion recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How much are first-home buyers borrowing? (fhb-monthly-lending-volume), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-monthly-lending-volume/2026-10/",
+      "period": "2026-10",
+      "statement": "Banks committed $1.47 billion to New Zealand first-home buyers in October 2026. That was 15.6% below the $1.74 billion recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "fhb-monthly-lending-volume",
+      "unit": "NZD million",
+      "value": 1471
+    },
+    {
+      "citation": "In the year to June 2026, KiwiSaver members across New Zealand’s 16 regions withdrew $2.27 billion for a first home. Across an estimated 50,330 withdrawing members, the average per member was $45,005, with $50,364 in Wellington region, $47,630 in Auckland region and $39,916 in Southland region. Source: Inland Revenue. Home Loan Factory, HLF Pulse, KiwiSaver withdrawals for a first home by region (fhb-regional-kiwisaver), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-regional-kiwisaver/2026-06/",
+      "period": "2026-06",
+      "statement": "In the year to June 2026, KiwiSaver members across New Zealand’s 16 regions withdrew $2.27 billion for a first home. Across an estimated 50,330 withdrawing members, the average per member was $45,005, with $50,364 in Wellington region, $47,630 in Auckland region and $39,916 in Southland region.",
+      "status": "primary_metric_only",
+      "ticker": "fhb-regional-kiwisaver",
+      "unit": "count",
+      "value": 50470
+    },
+    {
+      "citation": "In October 2026, first-home buyers accounted for 20.53% of the money banks committed to new residential mortgages. That was 0.30 percentage points lower than the 20.83% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, First-home buyers’ share of new lending (fhb-share), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-share/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, first-home buyers accounted for 20.53% of the money banks committed to new residential mortgages. That was 0.30 percentage points lower than the 20.83% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "fhb-share",
+      "unit": "percent",
+      "value": 20.530355896720167
+    },
+    {
+      "citation": "In October 2026, the average first-home buyer mortgage was 3.94 times the estimated average annual income on an application. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, First-home buyer loans compared with income (fhb-typical-dti), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-typical-dti/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, the average first-home buyer mortgage was 3.94 times the estimated average annual income on an application.",
+      "status": "primary_metric_only",
+      "ticker": "fhb-typical-dti",
+      "unit": "ratio",
+      "value": 3.941976534760473
+    },
+    {
+      "citation": "In October 2026, New Zealand banks counted about $147,000 a year in combined gross income on the average first-home buyer mortgage application. A year earlier the estimated average was $144,000. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Average income banks count for first-home buyers (fhb-typical-income), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-typical-income/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, New Zealand banks counted about $147,000 a year in combined gross income on the average first-home buyer mortgage application. A year earlier the estimated average was $144,000.",
+      "status": "primary_metric_only",
+      "ticker": "fhb-typical-income",
+      "unit": "NZD",
+      "value": {
+        "estimate": 147146.31441793524,
+        "lower": 144665.4531371025,
+        "upper": 149667.95136504903
+      }
+    },
+    {
+      "citation": "In October 2026, banks committed $186 million more to first-home buyers than to property investors. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, First-home buyers compared with investors (fhb-vs-investors), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-vs-investors/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, banks committed $186 million more to first-home buyers than to property investors.",
+      "status": "primary_metric_only",
+      "ticker": "fhb-vs-investors",
+      "unit": "NZD million",
+      "value": 186.0
+    },
+    {
+      "citation": "At the end of October 2026, 90.54% of lending fully secured by residential mortgages was on fixed rates. That was 3.88 percentage points higher than the 86.66% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How much mortgage debt is fixed? (fixed-vs-floating-rate-mix), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fixed-vs-floating-rate-mix/2026-10/",
+      "period": "2026-10",
+      "statement": "At the end of October 2026, 90.54% of lending fully secured by residential mortgages was on fixed rates. That was 3.88 percentage points higher than the 86.66% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "fixed-vs-floating-rate-mix",
+      "unit": "percent",
+      "value": 90.5377463668109
+    },
+    {
+      "citation": "In August 2026, Auckland’s median weekly rent of $650 worked out to 3.75% of its $902,391 median sale price over 52 weeks, before costs and vacancies. Source: Tenancy Services (MBIE) and MCERT. Home Loan Factory, HLF Pulse, Rent compared with sale prices by council (gross-rental-yield-by-council), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/gross-rental-yield-by-council/2026-08/",
+      "period": "2026-08",
+      "statement": "In August 2026, Auckland’s median weekly rent of $650 worked out to 3.75% of its $902,391 median sale price over 52 weeks, before costs and vacancies.",
+      "status": "primary_metric_only",
+      "ticker": "gross-rental-yield-by-council",
+      "unit": "percent",
+      "value": 3.7456047323167008
+    },
+    {
+      "citation": "In the year to the September 2026 quarter, health insurance prices rose by 17.55%. Overall consumer prices changed by 3.71% over the same period. Source: Stats NZ. Home Loan Factory, HLF Pulse, Health insurance costs (health-insurance-inflation), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/health-insurance-inflation/2026-09/",
+      "period": "2026-09",
+      "statement": "In the year to the September 2026 quarter, health insurance prices rose by 17.55%. Overall consumer prices changed by 3.71% over the same period.",
+      "status": "primary_metric_only",
+      "ticker": "health-insurance-inflation",
+      "unit": "annual percent change",
+      "value": 17.546583850931686
+    },
+    {
+      "citation": "On 11 December 2026, the average advertised 1-year fixed mortgage rate across the five NZ banks in HLF’s comparison was 4.99%. That was down 3.2 basis points from 5.02% on 11 November 2026. Source: HLF rate tracker (Home Loan Factory). Home Loan Factory, HLF Pulse, What’s the average advertised 1-year fixed mortgage rate? (hlf-average-1-year-rate), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/hlf-average-1-year-rate/2026-12/",
+      "period": "2026-12",
+      "statement": "On 11 December 2026, the average advertised 1-year fixed mortgage rate across the five NZ banks in HLF’s comparison was 4.99%. That was down 3.2 basis points from 5.02% on 11 November 2026.",
+      "status": "primary_metric_only",
+      "ticker": "hlf-average-1-year-rate",
+      "unit": "percent",
+      "value": 4.99
+    },
+    {
+      "citation": "On 11 December 2026, the average advertised 18-month fixed mortgage rate across the four NZ banks in HLF’s comparison was 5.27%. That was unchanged from 11 November 2026. Source: HLF rate tracker (Home Loan Factory). Home Loan Factory, HLF Pulse, What’s the average advertised 18-month fixed mortgage rate? (hlf-average-18-month-rate), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/hlf-average-18-month-rate/2026-12/",
+      "period": "2026-12",
+      "statement": "On 11 December 2026, the average advertised 18-month fixed mortgage rate across the four NZ banks in HLF’s comparison was 5.27%. That was unchanged from 11 November 2026.",
+      "status": "primary_metric_only",
+      "ticker": "hlf-average-18-month-rate",
+      "unit": "percent",
+      "value": 5.27
+    },
+    {
+      "citation": "On 11 December 2026, the average advertised 2-year fixed mortgage rate across the five NZ banks in HLF’s comparison was 5.36%. That was down 0.8 basis points from 5.37% on 11 November 2026. Source: HLF rate tracker (Home Loan Factory). Home Loan Factory, HLF Pulse, What’s the average advertised 2-year fixed mortgage rate? (hlf-average-2-year-rate), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/hlf-average-2-year-rate/2026-12/",
+      "period": "2026-12",
+      "statement": "On 11 December 2026, the average advertised 2-year fixed mortgage rate across the five NZ banks in HLF’s comparison was 5.36%. That was down 0.8 basis points from 5.37% on 11 November 2026.",
+      "status": "primary_metric_only",
+      "ticker": "hlf-average-2-year-rate",
+      "unit": "percent",
+      "value": 5.36
+    },
+    {
+      "citation": "On 11 December 2026, the average advertised 3-year fixed mortgage rate across the five NZ banks in HLF’s comparison was 5.56%. That was down 0.8 basis points from 5.57% on 11 November 2026. Source: HLF rate tracker (Home Loan Factory). Home Loan Factory, HLF Pulse, What’s the average advertised 3-year fixed mortgage rate? (hlf-average-3-year-rate), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/hlf-average-3-year-rate/2026-12/",
+      "period": "2026-12",
+      "statement": "On 11 December 2026, the average advertised 3-year fixed mortgage rate across the five NZ banks in HLF’s comparison was 5.56%. That was down 0.8 basis points from 5.57% on 11 November 2026.",
+      "status": "primary_metric_only",
+      "ticker": "hlf-average-3-year-rate",
+      "unit": "percent",
+      "value": 5.56
+    },
+    {
+      "citation": "On 11 December 2026, the average advertised 4-year fixed mortgage rate across the four NZ banks in HLF’s comparison was 5.65%. That was down 1 basis point from 5.66% on 11 November 2026. Source: HLF rate tracker (Home Loan Factory). Home Loan Factory, HLF Pulse, What’s the average advertised 4-year fixed mortgage rate? (hlf-average-4-year-rate), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/hlf-average-4-year-rate/2026-12/",
+      "period": "2026-12",
+      "statement": "On 11 December 2026, the average advertised 4-year fixed mortgage rate across the four NZ banks in HLF’s comparison was 5.65%. That was down 1 basis point from 5.66% on 11 November 2026.",
+      "status": "primary_metric_only",
+      "ticker": "hlf-average-4-year-rate",
+      "unit": "percent",
+      "value": 5.65
+    },
+    {
+      "citation": "On 11 December 2026, the average advertised 5-year fixed mortgage rate across the four NZ banks in HLF’s comparison was 5.74%. That was down 1 basis point from 5.75% on 11 November 2026. Source: HLF rate tracker (Home Loan Factory). Home Loan Factory, HLF Pulse, What’s the average advertised 5-year fixed mortgage rate? (hlf-average-5-year-rate), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/hlf-average-5-year-rate/2026-12/",
+      "period": "2026-12",
+      "statement": "On 11 December 2026, the average advertised 5-year fixed mortgage rate across the four NZ banks in HLF’s comparison was 5.74%. That was down 1 basis point from 5.75% on 11 November 2026.",
+      "status": "primary_metric_only",
+      "ticker": "hlf-average-5-year-rate",
+      "unit": "percent",
+      "value": 5.74
+    },
+    {
+      "citation": "On 11 December 2026, the average advertised 6-month fixed mortgage rate across the five NZ banks in HLF’s comparison was 4.81%. That was down 1.2 basis points from 4.82% on 11 November 2026. Source: HLF rate tracker (Home Loan Factory). Home Loan Factory, HLF Pulse, What’s the average advertised 6-month fixed mortgage rate? (hlf-average-6-month-rate), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/hlf-average-6-month-rate/2026-12/",
+      "period": "2026-12",
+      "statement": "On 11 December 2026, the average advertised 6-month fixed mortgage rate across the five NZ banks in HLF’s comparison was 4.81%. That was down 1.2 basis points from 4.82% on 11 November 2026.",
+      "status": "primary_metric_only",
+      "ticker": "hlf-average-6-month-rate",
+      "unit": "percent",
+      "value": 4.81
+    },
+    {
+      "citation": "On 11 December 2026, the average advertised floating mortgage rate across the four NZ banks in HLF’s comparison was 6.38%. That was up 6.25 basis points from 6.32% on 11 November 2026. Source: HLF rate tracker (Home Loan Factory). Home Loan Factory, HLF Pulse, What’s the average advertised floating mortgage rate? (hlf-average-floating-rate), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/hlf-average-floating-rate/2026-12/",
+      "period": "2026-12",
+      "statement": "On 11 December 2026, the average advertised floating mortgage rate across the four NZ banks in HLF’s comparison was 6.38%. That was up 6.25 basis points from 6.32% on 11 November 2026.",
+      "status": "primary_metric_only",
+      "ticker": "hlf-average-floating-rate",
+      "unit": "percent",
+      "value": 6.38
+    },
+    {
+      "citation": "In the year to the September 2026 quarter, household living costs rose 3.00% overall. Within that basket, interest payments fell 10.30%. Source: Stats NZ. Home Loan Factory, HLF Pulse, Living costs and household interest payments (hlpi-household-living-costs-interest), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/hlpi-household-living-costs-interest/2026-09/",
+      "period": "2026-09",
+      "statement": "In the year to the September 2026 quarter, household living costs rose 3.00% overall. Within that basket, interest payments fell 10.30%.",
+      "status": "primary_metric_only",
+      "ticker": "hlpi-household-living-costs-interest",
+      "unit": "annual percent change",
+      "value": -10.3
+    },
+    {
+      "citation": "In the year to the June 2026 quarter, the house price index fell 0.65% and ordinary-time wage rates rose 2.03%. The gap was 2.68 percentage points. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT) and Stats NZ. Home Loan Factory, HLF Pulse, Are house prices rising faster than wages? (house-price-vs-wage-growth), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/house-price-vs-wage-growth/2026-06/",
+      "period": "2026-06",
+      "statement": "In the year to the June 2026 quarter, the house price index fell 0.65% and ordinary-time wage rates rose 2.03%. The gap was 2.68 percentage points.",
+      "status": "primary_metric_only",
+      "ticker": "house-price-vs-wage-growth",
+      "unit": "percentage points",
+      "value": -2.677931965882907
+    },
+    {
+      "citation": "Banks charged $4.84 billion in mortgage interest in the September 2026 quarter. That was 7.2% below the $5.22 billion recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How much mortgage interest are borrowers paying? (household-debt-servicing-burden), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/household-debt-servicing-burden/2026-09/",
+      "period": "2026-09",
+      "statement": "Banks charged $4.84 billion in mortgage interest in the September 2026 quarter. That was 7.2% below the $5.22 billion recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "household-debt-servicing-burden",
+      "unit": "NZD million",
+      "value": 4842.0
+    },
+    {
+      "citation": "In the year to June 2025, average housing costs came to 22.30% of average disposable household income. That was 0.20 percentage points lower than the 22.50% recorded a year earlier. Source: Stats NZ. Home Loan Factory, HLF Pulse, How much household income goes on housing? (household-housing-cost-burden), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/household-housing-cost-burden/2025-06/",
+      "period": "2025-06",
+      "statement": "In the year to June 2025, average housing costs came to 22.30% of average disposable household income. That was 0.20 percentage points lower than the 22.50% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "household-housing-cost-burden",
+      "unit": "percent",
+      "value": 22.3
+    },
+    {
+      "citation": "In the year to June 2025, 34.70% of households spent at least 30% of their disposable income on housing. That was 0.70 percentage points higher than the 34.00% recorded a year earlier. Source: Stats NZ. Home Loan Factory, HLF Pulse, Households spending at least 30% on housing (household-housing-cost-over-30-percent), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/household-housing-cost-over-30-percent/2025-06/",
+      "period": "2025-06",
+      "statement": "In the year to June 2025, 34.70% of households spent at least 30% of their disposable income on housing. That was 0.70 percentage points higher than the 34.00% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "household-housing-cost-over-30-percent",
+      "unit": "percent",
+      "value": 34.7
+    },
+    {
+      "citation": "In the year to the September 2026 quarter, living costs across all households rose by 3.00%. The annual rate a year earlier was 2.40%. Source: Stats NZ. Home Loan Factory, HLF Pulse, Living costs by income group (household-living-costs-by-income), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/household-living-costs-by-income/2026-09/",
+      "period": "2026-09",
+      "statement": "In the year to the September 2026 quarter, living costs across all households rose by 3.00%. The annual rate a year earlier was 2.40%.",
+      "status": "primary_metric_only",
+      "ticker": "household-living-costs-by-income",
+      "unit": "annual percent change",
+      "value": 3.0
+    },
+    {
+      "citation": "In the year to June 2025, the median New Zealand household earned $109,556 before tax. That was 5.8% above the $103,542 recorded a year earlier. Source: Stats NZ. Home Loan Factory, HLF Pulse, Typical household income before tax (household-median-gross-income), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/household-median-gross-income/2025-06/",
+      "period": "2025-06",
+      "statement": "In the year to June 2025, the median New Zealand household earned $109,556 before tax. That was 5.8% above the $103,542 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "household-median-gross-income",
+      "unit": "NZD",
+      "value": 109556
+    },
+    {
+      "citation": "In the year to June 2024, New Zealand households had an average net worth of $1,037,000. Source: Stats NZ. Home Loan Factory, HLF Pulse, Average household wealth (household-net-worth-mean), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/household-net-worth-mean/2024-06/",
+      "period": "2024-06",
+      "statement": "In the year to June 2024, New Zealand households had an average net worth of $1,037,000.",
+      "status": "primary_metric_only",
+      "ticker": "household-net-worth-mean",
+      "unit": "NZD",
+      "value": 1037000
+    },
+    {
+      "citation": "In the year to August 2026, New Zealand house prices fell 1.58% for the lowest-valued 25% of homes and fell 1.87% for the highest-valued 25%. Across all valuation groups, prices fell 1.13%. Source: Ministry for Cities, Environment, Regions, and Transport (MCERT). Home Loan Factory, HLF Pulse, Lower-value and higher-value house price growth (hpi-low-vs-high-value-tiers), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/hpi-low-vs-high-value-tiers/2026-08/",
+      "period": "2026-08",
+      "statement": "In the year to August 2026, New Zealand house prices fell 1.58% for the lowest-valued 25% of homes and fell 1.87% for the highest-valued 25%. Across all valuation groups, prices fell 1.13%.",
+      "status": "primary_metric_only",
+      "ticker": "hpi-low-vs-high-value-tiers",
+      "unit": "percentage points",
+      "value": 0.2946809084533708
+    },
+    {
+      "citation": "In the June 2026 quarter, median weekly pay before tax was $1,419 for wage and salary earners. Across everyone surveyed, including people with no income, the median from all sources was $962. Source: Stats NZ. Home Loan Factory, HLF Pulse, Typical weekly earnings (individual-income-by-source-benchmarks), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/individual-income-by-source-benchmarks/2026-06/",
+      "period": "2026-06",
+      "statement": "In the June 2026 quarter, median weekly pay before tax was $1,419 for wage and salary earners. Across everyone surveyed, including people with no income, the median from all sources was $962.",
+      "status": "primary_metric_only",
+      "ticker": "individual-income-by-source-benchmarks",
+      "unit": "NZD",
+      "value": 1419
+    },
+    {
+      "citation": "In October 2026, 26.46% of new investor mortgage lending by value was interest-only. That was 7.63 percentage points lower than the 34.09% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Interest-only loans for investors (interest-only), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/interest-only/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, 26.46% of new investor mortgage lending by value was interest-only. That was 7.63 percentage points lower than the 34.09% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "interest-only",
+      "unit": "percent",
+      "value": 26.459143968871594
+    },
+    {
+      "citation": "In October 2026, banks committed an average of $522,783 per investor mortgage. That was 5.7% below the $554,534 recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Average investment property loan (investor-average-loan-size), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/investor-average-loan-size/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, banks committed an average of $522,783 per investor mortgage. That was 5.7% below the $554,534 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "investor-average-loan-size",
+      "unit": "NZD",
+      "value": 522782.75020341744
+    },
+    {
+      "citation": "In October 2026, 44.79% of investor mortgage commitments had a loan-to-value ratio of 60% or less. That was 1.41 percentage points lower than the 46.20% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Investors with at least 40% equity (investor-equity-tiers), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/investor-equity-tiers/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, 44.79% of investor mortgage commitments had a loan-to-value ratio of 60% or less. That was 1.41 percentage points lower than the 46.20% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "investor-equity-tiers",
+      "unit": "percent",
+      "value": 44.792514239218875
+    },
+    {
+      "citation": "In October 2026, 13.90% of investor lending by value was recorded above seven times gross income. That was 0.89 percentage points higher than the 13.01% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Investors borrowing above seven times income (investor-high-dti-share), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/investor-high-dti-share/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, 13.90% of investor lending by value was recorded above seven times gross income. That was 0.89 percentage points higher than the 13.01% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "investor-high-dti-share",
+      "unit": "percent",
+      "value": 13.902053712480253
+    },
+    {
+      "citation": "In October 2026, banks made 41 investor mortgage commitments above 80% loan-to-value. That was 17.1% above the 35 recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Investor mortgages above 80% LVR (investor-low-deposit), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/investor-low-deposit/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, banks made 41 investor mortgage commitments above 80% loan-to-value. That was 17.1% above the 35 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "investor-low-deposit",
+      "unit": "count",
+      "value": 41.0
+    },
+    {
+      "citation": "In October 2026, 481 of 2,458 investor mortgage commitments exceeded 70% of the property value. That was 19.6% by number, representing $318 million. These figures cover both new and existing homes. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Investor mortgages above 70% LVR (investor-new-build-lvr), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/investor-new-build-lvr/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, 481 of 2,458 investor mortgage commitments exceeded 70% of the property value. That was 19.6% by number, representing $318 million. These figures cover both new and existing homes.",
+      "status": "primary_metric_only",
+      "ticker": "investor-new-build-lvr",
+      "unit": "percent",
+      "value": 19.568755085435313
+    },
+    {
+      "citation": "In October 2026, investors accounted for 17.93% of new residential mortgage lending by value. That was 3.71 percentage points lower than the 21.64% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Investors’ share of new lending (investors), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/investors/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, investors accounted for 17.93% of new residential mortgage lending by value. That was 3.71 percentage points lower than the 21.64% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "investors",
+      "unit": "percent",
+      "value": 17.93440334961619
+    },
+    {
+      "citation": "For the tax year to March 2025, Inland Revenue recorded 233,000 trust and estate returns, compared with 241,200 a year earlier. The total includes estates and trusts without rental income. Source: Inland Revenue. Home Loan Factory, HLF Pulse, Trust and estate tax returns (ird-family-trusts-rental-income), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/ird-family-trusts-rental-income/2025-03/",
+      "period": "2025-03",
+      "statement": "For the tax year to March 2025, Inland Revenue recorded 233,000 trust and estate returns, compared with 241,200 a year earlier. The total includes estates and trusts without rental income.",
+      "status": "primary_metric_only",
+      "ticker": "ird-family-trusts-rental-income",
+      "unit": "count",
+      "value": 233000
+    },
+    {
+      "citation": "In the tax year to March 2025, taxable income averaged $58,571 across 4,750,300 individuals, including 56,940 with no taxable income. The median was $41,298 and the threshold for the top 10% was $123,669. Source: Inland Revenue. Home Loan Factory, HLF Pulse, How much taxable income does the middle person have? (ird-individual-taxable-income-percentiles), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/ird-individual-taxable-income-percentiles/2025-03/",
+      "period": "2025-03",
+      "statement": "In the tax year to March 2025, taxable income averaged $58,571 across 4,750,300 individuals, including 56,940 with no taxable income. The median was $41,298 and the threshold for the top 10% was $123,669.",
+      "status": "primary_metric_only",
+      "ticker": "ird-individual-taxable-income-percentiles",
+      "unit": "NZD",
+      "value": 42000.0
+    },
+    {
+      "citation": "At the end of June 2026, Inland Revenue reported $9.66 billion in tax and entitlement debt. That was 4.0% above the $9.29 billion recorded a year earlier. Source: Inland Revenue. Home Loan Factory, HLF Pulse, How much overdue tax is owed? (ird-overdue-tax-debt-stress), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/ird-overdue-tax-debt-stress/2026-06/",
+      "period": "2026-06",
+      "statement": "At the end of June 2026, Inland Revenue reported $9.66 billion in tax and entitlement debt. That was 4.0% above the $9.29 billion recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "ird-overdue-tax-debt-stress",
+      "unit": "NZD million",
+      "value": 9661
+    },
+    {
+      "citation": "In the tax year to March 2026, 2,840,300 people received wages or salaries averaging $70,306, including part-year earners. The median was $61,958 and the threshold for the top 10% was $134,568. Source: Inland Revenue. Home Loan Factory, HLF Pulse, How many people earn wages or salaries? (ird-paye-wage-vs-self-employed-income), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/ird-paye-wage-vs-self-employed-income/2026-03/",
+      "period": "2026-03",
+      "statement": "In the tax year to March 2026, 2,840,300 people received wages or salaries averaging $70,306, including part-year earners. The median was $61,958 and the threshold for the top 10% was $134,568.",
+      "status": "primary_metric_only",
+      "ticker": "ird-paye-wage-vs-self-employed-income",
+      "unit": "count",
+      "value": 2840300
+    },
+    {
+      "citation": "In the three months to June 2026, Kāinga Ora recorded 2,444 First Home Loan approvals and 1,016 settlements. A year earlier there were 1,980 approvals and 873 settlements. Source: Kāinga Ora – Homes and Communities. Home Loan Factory, HLF Pulse, How many First Home Loans were approved? (kainga-ora-first-home-loan-approvals), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kainga-ora-first-home-loan-approvals/2026-06/",
+      "period": "2026-06",
+      "statement": "In the three months to June 2026, Kāinga Ora recorded 2,444 First Home Loan approvals and 1,016 settlements. A year earlier there were 1,980 approvals and 873 settlements.",
+      "status": "primary_metric_only",
+      "ticker": "kainga-ora-first-home-loan-approvals",
+      "unit": "count",
+      "value": 2444
+    },
+    {
+      "citation": "In the three months to June 2026, Auckland City recorded 657 First Home Loan approvals and Christchurch City 399. Together they accounted for 43.2% of New Zealand’s 2,444 approvals. The eight Wellington councils recorded 165. Source: Kāinga Ora – Homes and Communities. Home Loan Factory, HLF Pulse, First Home Loans by council area (kainga-ora-first-home-loan-regional), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kainga-ora-first-home-loan-regional/2026-06/",
+      "period": "2026-06",
+      "statement": "In the three months to June 2026, Auckland City recorded 657 First Home Loan approvals and Christchurch City 399. Together they accounted for 43.2% of New Zealand’s 2,444 approvals. The eight Wellington councils recorded 165.",
+      "status": "primary_metric_only",
+      "ticker": "kainga-ora-first-home-loan-regional",
+      "unit": "count",
+      "value": 657
+    },
+    {
+      "citation": "In the quarter ending June 2026, Kāinga Ora’s chart shows 1,001 approvals for previous homeowners seeking a KiwiSaver first-home withdrawal. It also records 1,230 applications received. We used the quarter labels because the chart caption shows an earlier period. Source: Kāinga Ora – Homes and Communities. Home Loan Factory, HLF Pulse, KiwiSaver approvals for previous homeowners (kainga-ora-second-chance-kiwisaver-approvals), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kainga-ora-second-chance-kiwisaver-approvals/2026-06/",
+      "period": "2026-06",
+      "statement": "In the quarter ending June 2026, Kāinga Ora’s chart shows 1,001 approvals for previous homeowners seeking a KiwiSaver first-home withdrawal. It also records 1,230 applications received. We used the quarter labels because the chart caption shows an earlier period.",
+      "status": "primary_metric_only",
+      "ticker": "kainga-ora-second-chance-kiwisaver-approvals",
+      "unit": "count",
+      "value": 1001
+    },
+    {
+      "citation": "In the year to June 2026, 4,049 First Home Loans settled through participating lenders. Kāinga Ora recorded 9,556 approvals during the same year. The two counts can include different applications. Source: Kāinga Ora – Homes and Communities. Home Loan Factory, HLF Pulse, How many First Home Loans settled over the past year? (kainga-ora-underwritten-loan-book), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kainga-ora-underwritten-loan-book/2026-06/",
+      "period": "2026-06",
+      "statement": "In the year to June 2026, 4,049 First Home Loans settled through participating lenders. Kāinga Ora recorded 9,556 approvals during the same year. The two counts can include different applications.",
+      "status": "primary_metric_only",
+      "ticker": "kainga-ora-underwritten-loan-book",
+      "unit": "count",
+      "value": 4049
+    },
+    {
+      "citation": "In the year to June 2026, 741,816 of 2,107,929 contributing KiwiSaver members (35.2%) had a payroll rate of 4%, 6%, 8% or 10% on their latest payday. The remaining 1,366,113 contributed at 3% or 3.5%. Source: Inland Revenue. Home Loan Factory, HLF Pulse, KiwiSaver payroll contribution rates (kiwisaver-contribution-rate-mix), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-contribution-rate-mix/2026-06/",
+      "period": "2026-06",
+      "statement": "In the year to June 2026, 741,816 of 2,107,929 contributing KiwiSaver members (35.2%) had a payroll rate of 4%, 6%, 8% or 10% on their latest payday. The remaining 1,366,113 contributed at 3% or 3.5%.",
+      "status": "primary_metric_only",
+      "ticker": "kiwisaver-contribution-rate-mix",
+      "unit": "percent",
+      "value": 64.80830236692033
+    },
+    {
+      "citation": "In the year to June 2026, Inland Revenue passed $11.42 billion on to KiwiSaver providers. That was 6.0% above the $10.78 billion recorded a year earlier. Source: Inland Revenue. Home Loan Factory, HLF Pulse, Money going into KiwiSaver (kiwisaver-contributions-10yr), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-contributions-10yr/2026-06/",
+      "period": "2026-06",
+      "statement": "In the year to June 2026, Inland Revenue passed $11.42 billion on to KiwiSaver providers. That was 6.0% above the $10.78 billion recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "kiwisaver-contributions-10yr",
+      "unit": "NZD million",
+      "value": 11421.6
+    },
+    {
+      "citation": "In June 2026, 24.42% of reported KiwiSaver members were in the default allocation or employer-nominated categories. That was 0.95 percentage points lower than the 25.37% recorded a year earlier. Source: Inland Revenue. Home Loan Factory, HLF Pulse, KiwiSaver members allocated to a scheme (kiwisaver-default-vs-active), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-default-vs-active/2026-06/",
+      "period": "2026-06",
+      "statement": "In June 2026, 24.42% of reported KiwiSaver members were in the default allocation or employer-nominated categories. That was 0.95 percentage points lower than the 25.37% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "kiwisaver-default-vs-active",
+      "unit": "percent",
+      "value": 24.41972191051672
+    },
+    {
+      "citation": "In October 2026, KiwiSaver members withdrew $203.41 million to buy their first homes. That works out to about $46,654 per withdrawing member. Source: Inland Revenue. Home Loan Factory, HLF Pulse, KiwiSaver used for first homes (kiwisaver-first-home), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-first-home/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, KiwiSaver members withdrew $203.41 million to buy their first homes. That works out to about $46,654 per withdrawing member.",
+      "status": "primary_metric_only",
+      "ticker": "kiwisaver-first-home",
+      "unit": "NZD million",
+      "value": 203.40969011
+    },
+    {
+      "citation": "In October 2026, KiwiSaver first-home withdrawals averaged about $46,654 per reported member. That was 4.6% above the $44,598 recorded a year earlier. Source: HLF calculation using Inland Revenue. Home Loan Factory, HLF Pulse, Average KiwiSaver first-home withdrawal (kiwisaver-first-home-mean), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-first-home-mean/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, KiwiSaver first-home withdrawals averaged about $46,654 per reported member. That was 4.6% above the $44,598 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "kiwisaver-first-home-mean",
+      "unit": "NZD",
+      "value": 46653.598649082574
+    },
+    {
+      "citation": "In the three months to September 2026, KiwiSaver members made 12,990 first-home withdrawals worth $597.17 million. Across the full year to September 2026, 51,660 withdrawals totalled $2.35 billion. Source: HLF calculation using Inland Revenue. Home Loan Factory, HLF Pulse, KiwiSaver first-home withdrawals by quarter (kiwisaver-first-home-quarterly-trend), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-first-home-quarterly-trend/2026-09/",
+      "period": "2026-09",
+      "statement": "In the three months to September 2026, KiwiSaver members made 12,990 first-home withdrawals worth $597.17 million. Across the full year to September 2026, 51,660 withdrawals totalled $2.35 billion.",
+      "status": "primary_metric_only",
+      "ticker": "kiwisaver-first-home-quarterly-trend",
+      "unit": "NZD million",
+      "value": 597.1735491100001
+    },
+    {
+      "citation": "In the year to June 2026, KiwiSaver members across New Zealand’s 16 regions withdrew $531.38 million because of significant financial hardship. Across an estimated 51,770 withdrawing members, the average per member was $10,264, with $11,207 in Wellington region, $10,396 in Auckland region and $9,252 in Southland region. Source: Inland Revenue. Home Loan Factory, HLF Pulse, KiwiSaver hardship withdrawals by region (kiwisaver-hardship-by-region), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-hardship-by-region/2026-06/",
+      "period": "2026-06",
+      "statement": "In the year to June 2026, KiwiSaver members across New Zealand’s 16 regions withdrew $531.38 million because of significant financial hardship. Across an estimated 51,770 withdrawing members, the average per member was $10,264, with $11,207 in Wellington region, $10,396 in Auckland region and $9,252 in Southland region.",
+      "status": "primary_metric_only",
+      "ticker": "kiwisaver-hardship-by-region",
+      "unit": "count",
+      "value": 52330
+    },
+    {
+      "citation": "In October 2026, hardship withdrawals averaged about $8,684 per reported KiwiSaver member making a withdrawal. That was 3.0% below the $8,952 recorded a year earlier. Source: HLF calculation using Inland Revenue. Home Loan Factory, HLF Pulse, Average KiwiSaver hardship withdrawal (kiwisaver-hardship-mean), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-hardship-mean/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, hardship withdrawals averaged about $8,684 per reported KiwiSaver member making a withdrawal. That was 3.0% below the $8,952 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "kiwisaver-hardship-mean",
+      "unit": "NZD",
+      "value": 8683.806451923076
+    },
+    {
+      "citation": "In October 2026, members withdrew $45.16 million from KiwiSaver because of significant financial hardship. That works out to about $8,684 per withdrawing member. Source: Inland Revenue. Home Loan Factory, HLF Pulse, KiwiSaver used for financial hardship (kiwisaver-hardship-withdrawals), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-hardship-withdrawals/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, members withdrew $45.16 million from KiwiSaver because of significant financial hardship. That works out to about $8,684 per withdrawing member.",
+      "status": "primary_metric_only",
+      "ticker": "kiwisaver-hardship-withdrawals",
+      "unit": "NZD million",
+      "value": 45.15579355
+    },
+    {
+      "citation": "At 30 June 2026, Inland Revenue recorded 3,468,257 KiwiSaver members. Of these, 732,908 were aged 25 to 34 and 770,158 were aged 35 to 44. Source: Inland Revenue. Home Loan Factory, HLF Pulse, How many people are KiwiSaver members? (kiwisaver-member-demographics-age-income), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-member-demographics-age-income/2026-06/",
+      "period": "2026-06",
+      "statement": "At 30 June 2026, Inland Revenue recorded 3,468,257 KiwiSaver members. Of these, 732,908 were aged 25 to 34 and 770,158 were aged 35 to 44.",
+      "status": "primary_metric_only",
+      "ticker": "kiwisaver-member-demographics-age-income",
+      "unit": "count",
+      "value": 3468257
+    },
+    {
+      "citation": "At the end of the September 2026 quarter, 62.43% of reported KiwiSaver assets were held overseas. That was 1.20 percentage points higher than the 61.23% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How much KiwiSaver is invested overseas? (kiwisaver-overseas-asset-share), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-overseas-asset-share/2026-09/",
+      "period": "2026-09",
+      "statement": "At the end of the September 2026 quarter, 62.43% of reported KiwiSaver assets were held overseas. That was 1.20 percentage points higher than the 61.23% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "kiwisaver-overseas-asset-share",
+      "unit": "percent",
+      "value": 62.42582223080389
+    },
+    {
+      "citation": "In October 2026, Inland Revenue recorded 84,579 KiwiSaver savings suspensions. That was 1.9% above the 82,991 recorded a year earlier. Source: Inland Revenue. Home Loan Factory, HLF Pulse, KiwiSaver savings suspensions (kiwisaver-savings-suspensions), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-savings-suspensions/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, Inland Revenue recorded 84,579 KiwiSaver savings suspensions. That was 1.9% above the 82,991 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "kiwisaver-savings-suspensions",
+      "unit": "count",
+      "value": 84579
+    },
+    {
+      "citation": "In the year to June 2026, Inland Revenue recorded 198,897 transfers between KiwiSaver providers. That was 20.6% above the 164,929 recorded a year earlier. Source: Inland Revenue. Home Loan Factory, HLF Pulse, Switching KiwiSaver providers (kiwisaver-switches), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-switches/2026-06/",
+      "period": "2026-06",
+      "statement": "In the year to June 2026, Inland Revenue recorded 198,897 transfers between KiwiSaver providers. That was 20.6% above the 164,929 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "kiwisaver-switches",
+      "unit": "count",
+      "value": 198897
+    },
+    {
+      "citation": "At the end of the September 2026 quarter, reported KiwiSaver assets totalled $155.37 billion. That was 10.4% above the $140.70 billion recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How much is invested in KiwiSaver? (kiwisaver-total-fum-balance), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-total-fum-balance/2026-09/",
+      "period": "2026-09",
+      "statement": "At the end of the September 2026 quarter, reported KiwiSaver assets totalled $155.37 billion. That was 10.4% above the $140.70 billion recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "kiwisaver-total-fum-balance",
+      "unit": "NZD million",
+      "value": 155370
+    },
+    {
+      "citation": "In the year to the September 2026 quarter, life insurance prices fell by 1.12%. Overall consumer prices changed by 3.71% over the same period. Source: Stats NZ. Home Loan Factory, HLF Pulse, Life insurance costs (life-insurance-inflation), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/life-insurance-inflation/2026-09/",
+      "period": "2026-09",
+      "statement": "In the year to the September 2026 quarter, life insurance prices fell by 1.12%. Overall consumer prices changed by 3.71% over the same period.",
+      "status": "primary_metric_only",
+      "ticker": "life-insurance-inflation",
+      "unit": "annual percent change",
+      "value": -1.1225444340505097
+    },
+    {
+      "citation": "In November 2026, the advertised one-year standard mortgage rate was 5.48%, compared with 4.88% for the special rate. The standard rate was 60 basis points higher. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Standard and special mortgage rates (low-equity-margin-penalty-spread), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/low-equity-margin-penalty-spread/2026-11/",
+      "period": "2026-11",
+      "statement": "In November 2026, the advertised one-year standard mortgage rate was 5.48%, compared with 4.88% for the special rate. The standard rate was 60 basis points higher.",
+      "status": "primary_metric_only",
+      "ticker": "low-equity-margin-penalty-spread",
+      "unit": "percentage points",
+      "value": 0.6
+    },
+    {
+      "citation": "In August 2026, a 20% deposit at New Zealand’s lower-quartile sale price came to $113,200. At the same price, 10% would be $56,600 and 5% would be $28,300. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT). Home Loan Factory, HLF Pulse, A deposit on a lower-priced home (lower-quartile-deposit-benchmarks), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/lower-quartile-deposit-benchmarks/2026-08/",
+      "period": "2026-08",
+      "statement": "In August 2026, a 20% deposit at New Zealand’s lower-quartile sale price came to $113,200. At the same price, 10% would be $56,600 and 5% would be $28,300.",
+      "status": "primary_metric_only",
+      "ticker": "lower-quartile-deposit-benchmarks",
+      "unit": "NZD",
+      "value": 113200.0
+    },
+    {
+      "citation": "In June 2026, a 20% deposit at the lower quartile sale price equalled 80.6 weeks of median gross pay. The same benchmark took fewer weeks of pay in 22 of the 28 earlier Junes in the series. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT), Stats NZ. Home Loan Factory, HLF Pulse, Where does a lower-priced deposit sit in its history? (lower-quartile-deposit-history-rank), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/lower-quartile-deposit-history-rank/2026-06/",
+      "period": "2026-06",
+      "statement": "In June 2026, a 20% deposit at the lower quartile sale price equalled 80.6 weeks of median gross pay. The same benchmark took fewer weeks of pay in 22 of the 28 earlier Junes in the series.",
+      "status": "primary_metric_only",
+      "ticker": "lower-quartile-deposit-history-rank",
+      "unit": "percent",
+      "value": 78.57142857142857
+    },
+    {
+      "citation": "In June 2026, a 20% deposit on a home at New Zealand’s lower quartile sale price came to $114,400. That equalled 80.6 weeks of one earner’s gross pay at the June quarter median, compared with 83.6 weeks a year earlier. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT), Stats NZ. Home Loan Factory, HLF Pulse, How many weeks of pay equal a lower-priced home deposit? (lower-quartile-deposit-weeks-of-pay), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/lower-quartile-deposit-weeks-of-pay/2026-06/",
+      "period": "2026-06",
+      "statement": "In June 2026, a 20% deposit on a home at New Zealand’s lower quartile sale price came to $114,400. That equalled 80.6 weeks of one earner’s gross pay at the June quarter median, compared with 83.6 weeks a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "lower-quartile-deposit-weeks-of-pay",
+      "unit": "weeks",
+      "value": 80.62015503875969
+    },
+    {
+      "citation": "New Zealand’s house price index fell by 1.13% in the year to August 2026. The annual rate a year earlier was -0.45%. Source: Ministry for Cities, Environment, Regions, and Transport (MCERT). Home Loan Factory, HLF Pulse, How New Zealand house prices are changing (mcert-house-price-index-yoy), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/mcert-house-price-index-yoy/2026-08/",
+      "period": "2026-08",
+      "statement": "New Zealand’s house price index fell by 1.13% in the year to August 2026. The annual rate a year earlier was -0.45%.",
+      "status": "primary_metric_only",
+      "ticker": "mcert-house-price-index-yoy",
+      "unit": "annual percent change",
+      "value": -1.1278195488721776
+    },
+    {
+      "citation": "In August 2026, the national median sale price was $165,500 above the lower quartile. That was 5.4% below the $175,000 recorded a year earlier. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT). Home Loan Factory, HLF Pulse, The gap between lower-priced and mid-priced homes (median-lower-quartile-price-gap), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/median-lower-quartile-price-gap/2026-08/",
+      "period": "2026-08",
+      "statement": "In August 2026, the national median sale price was $165,500 above the lower quartile. That was 5.4% below the $175,000 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "median-lower-quartile-price-gap",
+      "unit": "NZD",
+      "value": 165500
+    },
+    {
+      "citation": "In June 2025, the median home sold for 6.77 times the median household’s annual income before tax. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT) and Stats NZ. Home Loan Factory, HLF Pulse, House prices compared with household income (median-price-to-household-income), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/median-price-to-household-income/2025-06/",
+      "period": "2025-06",
+      "statement": "In June 2025, the median home sold for 6.77 times the median household’s annual income before tax.",
+      "status": "primary_metric_only",
+      "ticker": "median-price-to-household-income",
+      "unit": "ratio",
+      "value": 6.772791996787031
+    },
+    {
+      "citation": "In the September 2026 quarter, borrowers made $4.30 billion in extra mortgage repayments excluding loans repaid in full. That was 3.0% below the $4.43 billion recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Extra mortgage repayments (mortgage-excess-repayments), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/mortgage-excess-repayments/2026-09/",
+      "period": "2026-09",
+      "statement": "In the September 2026 quarter, borrowers made $4.30 billion in extra mortgage repayments excluding loans repaid in full. That was 3.0% below the $4.43 billion recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "mortgage-excess-repayments",
+      "unit": "NZD million",
+      "value": 4297
+    },
+    {
+      "citation": "In October 2026, first-home buyers accounted for 20.5% of new mortgage commitments by value. Looking at the same month by loan purpose, 22.0% of lending went to refinancing across all borrower groups. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Who borrowed and what was the mortgage for? (mortgage-market-share-timeline), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/mortgage-market-share-timeline/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, first-home buyers accounted for 20.5% of new mortgage commitments by value. Looking at the same month by loan purpose, 22.0% of lending went to refinancing across all borrower groups.",
+      "status": "primary_metric_only",
+      "ticker": "mortgage-market-share-timeline",
+      "unit": "percent",
+      "value": 20.530355896720167
+    },
+    {
+      "citation": "In October 2026, banks classified 0.53% of housing loans by value as non-performing. That was 0.06 percentage points lower than the 0.59% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Mortgages in financial difficulty (mortgage-non-performing-arrears), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/mortgage-non-performing-arrears/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, banks classified 0.53% of housing loans by value as non-performing. That was 0.06 percentage points lower than the 0.59% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "mortgage-non-performing-arrears",
+      "unit": "percent",
+      "value": 0.5263302242201661
+    },
+    {
+      "citation": "At the end of October 2026, homeowners and investors owed $7.01 billion on revolving credit mortgages. That was 5.1% below the $7.39 billion recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Revolving credit in use (mortgage-revolving-credit-balances), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/mortgage-revolving-credit-balances/2026-10/",
+      "period": "2026-10",
+      "statement": "At the end of October 2026, homeowners and investors owed $7.01 billion on revolving credit mortgages. That was 5.1% below the $7.39 billion recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "mortgage-revolving-credit-balances",
+      "unit": "NZD million",
+      "value": 7012
+    },
+    {
+      "citation": "In October 2026, owner-occupiers other than first-home buyers borrowed an average of $301,678 per new mortgage commitment. That was 5.4% below the $318,932 recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Average loan for existing homeowners (mover-average-loan-size), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/mover-average-loan-size/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, owner-occupiers other than first-home buyers borrowed an average of $301,678 per new mortgage commitment. That was 5.4% below the $318,932 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "mover-average-loan-size",
+      "unit": "NZD",
+      "value": 301678.3216783217
+    },
+    {
+      "citation": "In October 2026, 5.12% of mortgage commitments to other owner-occupiers were above 80% LVR. That was 1.67 percentage points higher than the 3.45% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Low-equity loans for existing homeowners (mover-low-equity), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/mover-low-equity/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, 5.12% of mortgage commitments to other owner-occupiers were above 80% LVR. That was 1.67 percentage points higher than the 3.45% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "mover-low-equity",
+      "unit": "percent",
+      "value": 5.118881118881119
+    },
+    {
+      "citation": "At the end of September 2026, 18,837 applicants were waiting to be matched to public housing on New Zealand’s Housing Register. That was 594 fewer than a year earlier. Source: Ministry of Social Development. Home Loan Factory, HLF Pulse, How many applicants are on the Housing Register? (msd-housing-register), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/msd-housing-register/2026-09/",
+      "period": "2026-09",
+      "statement": "At the end of September 2026, 18,837 applicants were waiting to be matched to public housing on New Zealand’s Housing Register. That was 594 fewer than a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "msd-housing-register",
+      "unit": "count",
+      "value": 18837
+    },
+    {
+      "citation": "In October 2026, multi-unit homes made up 49.19% of new dwellings consented in New Zealand. That was 6.26 percentage points lower than the 55.45% recorded a year earlier. Source: Stats NZ. Home Loan Factory, HLF Pulse, How many new homes are multi-unit? (multi-unit-consent-share), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/multi-unit-consent-share/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, multi-unit homes made up 49.19% of new dwellings consented in New Zealand. That was 6.26 percentage points lower than the 55.45% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "multi-unit-consent-share",
+      "unit": "percent",
+      "value": 49.192782526115856
+    },
+    {
+      "citation": "Under the natural hazards rules introduced in July 2024, the standard maximum building cover was $300,000 plus GST per eligible dwelling per event. At that cap the annual levy was $552 including GST. Individual cover can be lower. Source: Natural Hazards Commission Toka Tū Ake. Home Loan Factory, HLF Pulse, Natural hazards cover and the annual levy (natural-hazard-claims), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/natural-hazard-claims/2024-07/",
+      "period": "2024-07",
+      "statement": "Under the natural hazards rules introduced in July 2024, the standard maximum building cover was $300,000 plus GST per eligible dwelling per event. At that cap the annual levy was $552 including GST. Individual cover can be lower.",
+      "status": "primary_metric_only",
+      "ticker": "natural-hazard-claims",
+      "unit": "NZD",
+      "value": 300000
+    },
+    {
+      "citation": "For the year to June 2024, the median New Zealand household had a net worth of $525,000. Source: Stats NZ. Home Loan Factory, HLF Pulse, Typical household wealth (net-worth-by-age-and-tenure), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/net-worth-by-age-and-tenure/2024-06/",
+      "period": "2024-06",
+      "statement": "For the year to June 2024, the median New Zealand household had a net worth of $525,000.",
+      "status": "primary_metric_only",
+      "ticker": "net-worth-by-age-and-tenure",
+      "unit": "NZD",
+      "value": 525000
+    },
+    {
+      "citation": "In October 2026, the average value of consented work on a stand-alone house was $598,011. That was 2.9% above the $580,884 recorded a year earlier. Source: Stats NZ. Home Loan Factory, HLF Pulse, What does a new house cost to build? (new-build-consent-cost-by-type), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/new-build-consent-cost-by-type/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, the average value of consented work on a stand-alone house was $598,011. That was 2.9% above the $580,884 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "new-build-consent-cost-by-type",
+      "unit": "NZD",
+      "value": 598010.9345794392
+    },
+    {
+      "citation": "In October 2026, banks committed $714 million across 1,213 higher-LVR mortgages outside the first-home buyer group. That included $396 million for other owner-occupiers above 80% LVR and $318 million for investors above 70% LVR. The figures do not identify new builds. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, High-LVR lending to homeowners and investors (new-build-lvr-exemption-flow), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/new-build-lvr-exemption-flow/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, banks committed $714 million across 1,213 higher-LVR mortgages outside the first-home buyer group. That included $396 million for other owner-occupiers above 80% LVR and $318 million for investors above 70% LVR. The figures do not identify new builds.",
+      "status": "primary_metric_only",
+      "ticker": "new-build-lvr-exemption-flow",
+      "unit": "NZD million",
+      "value": 714
+    },
+    {
+      "citation": "Councils consented 40,730 new homes in the 12 months to October 2026. That was 14.6% above the 35,552 recorded a year earlier. Source: Stats NZ. Home Loan Factory, HLF Pulse, New homes consented over the past year (new-builds-annual), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/new-builds-annual/2026-10/",
+      "period": "2026-10",
+      "statement": "Councils consented 40,730 new homes in the 12 months to October 2026. That was 14.6% above the 35,552 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "new-builds-annual",
+      "unit": "count",
+      "value": 40730
+    },
+    {
+      "citation": "New dwelling consents in October 2026 covered an estimated $1.47 billion in building work. That was 6.8% below the $1.58 billion recorded a year earlier. Source: Stats NZ. Home Loan Factory, HLF Pulse, Value of new homes consented (new-dwelling-consent-value), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/new-dwelling-consent-value/2026-10/",
+      "period": "2026-10",
+      "statement": "New dwelling consents in October 2026 covered an estimated $1.47 billion in building work. That was 6.8% below the $1.58 billion recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "new-dwelling-consent-value",
+      "unit": "NZD million",
+      "value": 1470.693363
+    },
+    {
+      "citation": "Councils consented 3,159 new homes in October 2026. That was 10.3% below the 3,520 recorded a year earlier. Source: Stats NZ. Home Loan Factory, HLF Pulse, New homes consented this month (new-dwelling-consents-monthly), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/new-dwelling-consents-monthly/2026-10/",
+      "period": "2026-10",
+      "statement": "Councils consented 3,159 new homes in October 2026. That was 10.3% below the 3,520 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "new-dwelling-consents-monthly",
+      "unit": "count",
+      "value": 3159
+    },
+    {
+      "citation": "In June 2026, the national median rent on new private tenancies was $595 a week. That equalled 41.9% of one wage or salary earner’s median gross weekly pay of $1,419 for the June quarter, compared with 43.1% a year earlier. Source: HLF calculation using Tenancy Services (MBIE), Stats NZ. Home Loan Factory, HLF Pulse, How does a new tenancy’s rent compare with one weekly pay packet? (new-rent-to-weekly-pay), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/new-rent-to-weekly-pay/2026-06/",
+      "period": "2026-06",
+      "statement": "In June 2026, the national median rent on new private tenancies was $595 a week. That equalled 41.9% of one wage or salary earner’s median gross weekly pay of $1,419 for the June quarter, compared with 43.1% a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "new-rent-to-weekly-pay",
+      "unit": "percent of income",
+      "value": 41.93093727977449
+    },
+    {
+      "citation": "In the year to the June 2026 quarter, deposit affordability in New Zealand improved by 4.02% on MCERT’s measure. Median household income after tax rose 3.32%, while the index for house sale prices fell 0.67%. Source: MCERT (Change in Housing Affordability Indicators). Home Loan Factory, HLF Pulse, How has deposit affordability changed in New Zealand? (nz-deposit-affordability-change), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/nz-deposit-affordability-change/2026-06/",
+      "period": "2026-06",
+      "statement": "In the year to the June 2026 quarter, deposit affordability in New Zealand improved by 4.02% on MCERT’s measure. Median household income after tax rose 3.32%, while the index for house sale prices fell 0.67%.",
+      "status": "primary_metric_only",
+      "ticker": "nz-deposit-affordability-change",
+      "unit": "annual percent change",
+      "value": 4.0182
+    },
+    {
+      "citation": "In August 2026, a 20% deposit at New Zealand’s median sale price came to $146,300. At the same price, 10% would be $73,150 and 5% would be $36,575. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT). Home Loan Factory, HLF Pulse, How much is a 20% deposit in New Zealand? (nz-deposit-benchmarks), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/nz-deposit-benchmarks/2026-08/",
+      "period": "2026-08",
+      "statement": "In August 2026, a 20% deposit at New Zealand’s median sale price came to $146,300. At the same price, 10% would be $73,150 and 5% would be $36,575.",
+      "status": "primary_metric_only",
+      "ticker": "nz-deposit-benchmarks",
+      "unit": "NZD",
+      "value": 146300.0
+    },
+    {
+      "citation": "An estimated 2,891,000 people were employed in the September 2026 quarter after seasonal adjustment. That was 0.7% above the 2,872,000 recorded a year earlier. Source: Stats NZ. Home Loan Factory, HLF Pulse, How many people are employed? (nz-employed-people), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/nz-employed-people/2026-09/",
+      "period": "2026-09",
+      "statement": "An estimated 2,891,000 people were employed in the September 2026 quarter after seasonal adjustment. That was 0.7% above the 2,872,000 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "nz-employed-people",
+      "unit": "count",
+      "value": 2891000.0
+    },
+    {
+      "citation": "Ordinary-time wage and salary rates rose by 2.02% in the year to the September 2026 quarter. The annual rate a year earlier was 2.21%. Source: Stats NZ. Home Loan Factory, HLF Pulse, How fast are wages growing? (nz-employment-and-wage-growth), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/nz-employment-and-wage-growth/2026-09/",
+      "period": "2026-09",
+      "statement": "Ordinary-time wage and salary rates rose by 2.02% in the year to the September 2026 quarter. The annual rate a year earlier was 2.21%.",
+      "status": "primary_metric_only",
+      "ticker": "nz-employment-and-wage-growth",
+      "unit": "annual percent change",
+      "value": 2.0194986072423315
+    },
+    {
+      "citation": "The median price of a New Zealand home sold in August 2026 was $731,500. That was 0.7% below the $737,000 recorded a year earlier. Source: Ministry for Cities, Environment, Regions, and Transport (MCERT). Home Loan Factory, HLF Pulse, Typical house sale price in New Zealand (nz-median-house-price-quartiles), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/nz-median-house-price-quartiles/2026-08/",
+      "period": "2026-08",
+      "statement": "The median price of a New Zealand home sold in August 2026 was $731,500. That was 0.7% below the $737,000 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "nz-median-house-price-quartiles",
+      "unit": "NZD",
+      "value": 731500
+    },
+    {
+      "citation": "The national sales series recorded 5,412 qualifying residential sales in August 2026. That was 17.1% below the 6,529 recorded a year earlier. Source: Ministry for Cities, Environment, Regions, and Transport (MCERT). Home Loan Factory, HLF Pulse, How many homes sold in New Zealand? (nz-monthly-property-sales-volume), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/nz-monthly-property-sales-volume/2026-08/",
+      "period": "2026-08",
+      "statement": "The national sales series recorded 5,412 qualifying residential sales in August 2026. That was 17.1% below the 6,529 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "nz-monthly-property-sales-volume",
+      "unit": "count",
+      "value": 5412
+    },
+    {
+      "citation": "In the year to the June 2026 quarter, mortgage serviceability in New Zealand improved by 2.18% on MCERT’s measure. Median household income after tax rose 3.32%, while the index for the interest cost of buying a home rose 1.12%. Source: MCERT (Change in Housing Affordability Indicators). Home Loan Factory, HLF Pulse, How has mortgage serviceability changed in New Zealand? (nz-mortgage-affordability-change), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/nz-mortgage-affordability-change/2026-06/",
+      "period": "2026-06",
+      "statement": "In the year to the June 2026 quarter, mortgage serviceability in New Zealand improved by 2.18% on MCERT’s measure. Median household income after tax rose 3.32%, while the index for the interest cost of buying a home rose 1.12%.",
+      "status": "primary_metric_only",
+      "ticker": "nz-mortgage-affordability-change",
+      "unit": "annual percent change",
+      "value": 2.1803
+    },
+    {
+      "citation": "At the end of September 2026, Kiwibank, TSB, SBS, The Co-operative Bank and Heartland NZ together held 12.1% of the housing loans in HLF’s 15-bank comparison. ANZ, ASB, BNZ and Westpac held 86.7%. A year earlier the five banks’ share was 12.1%. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Five smaller banks compared with the four largest (nz-owned-vs-big4-mortgage-share), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/nz-owned-vs-big4-mortgage-share/2026-09/",
+      "period": "2026-09",
+      "statement": "At the end of September 2026, Kiwibank, TSB, SBS, The Co-operative Bank and Heartland NZ together held 12.1% of the housing loans in HLF’s 15-bank comparison. ANZ, ASB, BNZ and Westpac held 86.7%. A year earlier the five banks’ share was 12.1%.",
+      "status": "primary_metric_only",
+      "ticker": "nz-owned-vs-big4-mortgage-share",
+      "unit": "percent",
+      "value": 12.091706474171556
+    },
+    {
+      "citation": "In the year to the June 2026 quarter, rental affordability in New Zealand improved by 3.50% on MCERT’s measure. Median household income after tax rose 3.32%, while the index for rents on new tenancies fell 0.17%. Source: MCERT (Change in Housing Affordability Indicators). Home Loan Factory, HLF Pulse, How has rental affordability changed in New Zealand? (nz-rent-affordability-change), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/nz-rent-affordability-change/2026-06/",
+      "period": "2026-06",
+      "statement": "In the year to the June 2026 quarter, rental affordability in New Zealand improved by 3.50% on MCERT’s measure. Median household income after tax rose 3.32%, while the index for rents on new tenancies fell 0.17%.",
+      "status": "primary_metric_only",
+      "ticker": "nz-rent-affordability-change",
+      "unit": "annual percent change",
+      "value": 3.4979
+    },
+    {
+      "citation": "In October 2026, MBIE recorded 13,503 new private rental bonds in New Zealand, 705 fewer than in the same month a year earlier. Source: Tenancy Services (MBIE). Home Loan Factory, HLF Pulse, How many new rental bonds were lodged in New Zealand? (nz-rental-bonds-lodged), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/nz-rental-bonds-lodged/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, MBIE recorded 13,503 new private rental bonds in New Zealand, 705 fewer than in the same month a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "nz-rental-bonds-lodged",
+      "unit": "count",
+      "value": 13503
+    },
+    {
+      "citation": "In the September 2026 quarter, New Zealand’s seasonally adjusted labour underutilisation rate was 13.80%. That was 0.90 percentage points higher than the 12.90% recorded a year earlier. Source: Stats NZ. Home Loan Factory, HLF Pulse, How many people want more work? (nz-underutilisation-rate), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/nz-underutilisation-rate/2026-09/",
+      "period": "2026-09",
+      "statement": "In the September 2026 quarter, New Zealand’s seasonally adjusted labour underutilisation rate was 13.80%. That was 0.90 percentage points higher than the 12.90% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "nz-underutilisation-rate",
+      "unit": "percent",
+      "value": 13.8
+    },
+    {
+      "citation": "In the September 2026 quarter, 5.70% of New Zealand’s labour force was unemployed after seasonal adjustment. That was 0.40 percentage points higher than the 5.30% recorded a year earlier. Source: Stats NZ. Home Loan Factory, HLF Pulse, New Zealand’s unemployment rate (nz-unemployment-rate), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/nz-unemployment-rate/2026-09/",
+      "period": "2026-09",
+      "statement": "In the September 2026 quarter, 5.70% of New Zealand’s labour force was unemployed after seasonal adjustment. That was 0.40 percentage points higher than the 5.30% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "nz-unemployment-rate",
+      "unit": "percent",
+      "value": 5.7
+    },
+    {
+      "citation": "In October 2026, 94.88% of mortgage commitments for existing owner-occupiers had at least 20% equity in the property securing the loan. That was 1.67 percentage points lower than the 96.55% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, Homeowners with at least 20% equity (owner-equity-buffer), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/owner-equity-buffer/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, 94.88% of mortgage commitments for existing owner-occupiers had at least 20% equity in the property securing the loan. That was 1.67 percentage points lower than the 96.55% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "owner-equity-buffer",
+      "unit": "percent",
+      "value": 94.88111888111888
+    },
+    {
+      "citation": "Property purchases accounted for 60.14% of new residential lending by value in October 2026. That was 0.63 percentage points lower than the 60.77% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How much lending goes towards buying property? (property-purchase-share-of-lending), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/property-purchase-share-of-lending/2026-10/",
+      "period": "2026-10",
+      "statement": "Property purchases accounted for 60.14% of new residential lending by value in October 2026. That was 0.63 percentage points lower than the 60.77% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "property-purchase-share-of-lending",
+      "unit": "percent",
+      "value": 60.13956734124215
+    },
+    {
+      "citation": "Across New Zealand, property rates and related services rose by 6.2% in the year to the September 2026 quarter. The measure includes water and rubbish charges, even when they appear on separate bills. Source: Stats NZ. Home Loan Factory, HLF Pulse, How fast are council rates and related charges rising? (property-rates-and-services-inflation), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/property-rates-and-services-inflation/2026-09/",
+      "period": "2026-09",
+      "statement": "Across New Zealand, property rates and related services rose by 6.2% in the year to the September 2026 quarter. The measure includes water and rubbish charges, even when they appear on separate bills.",
+      "status": "primary_metric_only",
+      "ticker": "property-rates-and-services-inflation",
+      "unit": "annual percent change",
+      "value": 6.186726659167596
+    },
+    {
+      "citation": "In the year to June 2025, median household income before tax was equivalent to $114,757 in September 2026 dollars. Source: HLF calculation using Stats NZ. Home Loan Factory, HLF Pulse, Household income after inflation (real-gross-household-income), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/real-gross-household-income/2025-06/",
+      "period": "2025-06",
+      "statement": "In the year to June 2025, median household income before tax was equivalent to $114,757 in September 2026 dollars.",
+      "status": "primary_metric_only",
+      "ticker": "real-gross-household-income",
+      "unit": "NZD",
+      "value": 114756.97396630934
+    },
+    {
+      "citation": "After adjusting for inflation, New Zealand house prices fell by 4.52% in the year to the June 2026 quarter. The annual rate a year earlier was -3.49%. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT) and Stats NZ. Home Loan Factory, HLF Pulse, House price growth after inflation (real-house-price-growth), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/real-house-price-growth/2026-06/",
+      "period": "2026-06",
+      "statement": "After adjusting for inflation, New Zealand house prices fell by 4.52% in the year to the June 2026 quarter. The annual rate a year earlier was -3.49%.",
+      "status": "primary_metric_only",
+      "ticker": "real-house-price-growth",
+      "unit": "annual percent change",
+      "value": -4.523174586393264
+    },
+    {
+      "citation": "In the June 2026 quarter, house prices after allowing for consumer price inflation were 289.58% higher than in the March 1980 quarter. Over the latest year they fell 4.52%. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT) and Stats NZ. Home Loan Factory, HLF Pulse, House prices after inflation (real-house-price-index), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/real-house-price-index/2026-06/",
+      "period": "2026-06",
+      "statement": "In the June 2026 quarter, house prices after allowing for consumer price inflation were 289.58% higher than in the March 1980 quarter. Over the latest year they fell 4.52%.",
+      "status": "primary_metric_only",
+      "ticker": "real-house-price-index",
+      "unit": "index",
+      "value": 389.58265630265043
+    },
+    {
+      "citation": "Median household wealth in the year to June 2024 was equivalent to $564,623 in September 2026 dollars. Source: HLF calculation using Stats NZ. Home Loan Factory, HLF Pulse, Household wealth after inflation (real-household-net-worth), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/real-household-net-worth/2024-06/",
+      "period": "2024-06",
+      "statement": "Median household wealth in the year to June 2024 was equivalent to $564,623 in September 2026 dollars.",
+      "status": "primary_metric_only",
+      "ticker": "real-household-net-worth",
+      "unit": "NZD",
+      "value": 564622.641509434
+    },
+    {
+      "citation": "The median sale price in June 2026 was equivalent to $751,947 in September 2026 dollars. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT) and Stats NZ. Home Loan Factory, HLF Pulse, What past house prices are worth today (real-median-house-price), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/real-median-house-price/2026-06/",
+      "period": "2026-06",
+      "statement": "The median sale price in June 2026 was equivalent to $751,947 in September 2026 dollars.",
+      "status": "primary_metric_only",
+      "ticker": "real-median-house-price",
+      "unit": "NZD",
+      "value": 751947.0198675497
+    },
+    {
+      "citation": "After inflation, ordinary-time wage rates fell by 1.63% in the year to the September 2026 quarter. The annual rate a year earlier was -0.82%. Source: HLF calculation using Stats NZ. Home Loan Factory, HLF Pulse, Are wages keeping up with inflation? (real-wage-rate-growth), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/real-wage-rate-growth/2026-09/",
+      "period": "2026-09",
+      "statement": "After inflation, ordinary-time wage rates fell by 1.63% in the year to the September 2026 quarter. The annual rate a year earlier was -0.82%.",
+      "status": "primary_metric_only",
+      "ticker": "real-wage-rate-growth",
+      "unit": "annual percent change",
+      "value": -1.6347085797129735
+    },
+    {
+      "citation": "In October 2026, 22.04% of new mortgage lending by value went to borrowers changing lenders. That was 1.40 percentage points lower than the 23.43% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How much mortgage lending is refinancing? (refinance), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/refinance/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, 22.04% of new mortgage lending by value went to borrowers changing lenders. That was 1.40 percentage points lower than the 23.43% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "refinance",
+      "unit": "percent",
+      "value": 22.037683182135382
+    },
+    {
+      "citation": "In October 2026, $223.59 billion of fixed lending secured by homes was due to reprice within 12 months. Applying the new one-year rate of 4.86% to that entire balance for a year gives $827.3 million more in interest than using the rate of 4.49% a year earlier. Actual expiring rates vary. Source: HLF calculation using Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, What would a change in rates mean for mortgages due to refix? (refixing-rate-sensitivity), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/refixing-rate-sensitivity/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, $223.59 billion of fixed lending secured by homes was due to reprice within 12 months. Applying the new one-year rate of 4.86% to that entire balance for a year gives $827.3 million more in interest than using the rate of 4.49% a year earlier. Actual expiring rates vary.",
+      "status": "primary_metric_only",
+      "ticker": "refixing-rate-sensitivity",
+      "unit": "NZD million",
+      "value": 827.2941000000002
+    },
+    {
+      "citation": "In the year to October 2026, councils consented 40,730 new homes across New Zealand, including 16,873 in Auckland, 8,827 in Canterbury and 2,357 in the Wellington region. Source: Stats NZ. Home Loan Factory, HLF Pulse, New homes consented in the Wellington region (regional-building-consents), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/regional-building-consents/2026-10/",
+      "period": "2026-10",
+      "statement": "In the year to October 2026, councils consented 40,730 new homes across New Zealand, including 16,873 in Auckland, 8,827 in Canterbury and 2,357 in the Wellington region.",
+      "status": "primary_metric_only",
+      "ticker": "regional-building-consents",
+      "unit": "count",
+      "value": 2357
+    },
+    {
+      "citation": "In August 2026, a 20% deposit on a home at the Wellington region’s median sale price came to $141,400. At the same price, 10% would be $70,700 and 5% would be $35,350. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT). Home Loan Factory, HLF Pulse, A 20% deposit in the Wellington region (regional-deposit-benchmarks), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/regional-deposit-benchmarks/2026-08/",
+      "period": "2026-08",
+      "statement": "In August 2026, a 20% deposit on a home at the Wellington region’s median sale price came to $141,400. At the same price, 10% would be $70,700 and 5% would be $35,350.",
+      "status": "primary_metric_only",
+      "ticker": "regional-deposit-benchmarks",
+      "unit": "NZD",
+      "value": 141400.0
+    },
+    {
+      "citation": "In June 2026, a 20% deposit at the Wellington region median sale price came to $149,000. That equalled 50.9 weeks of gross income at the regional household median of $2,929 a week in the June quarter. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT) and Stats NZ. Home Loan Factory, HLF Pulse, How many weeks of household income equal a Wellington region deposit? (regional-deposit-weeks-of-household-income), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/regional-deposit-weeks-of-household-income/2026-06/",
+      "period": "2026-06",
+      "statement": "In June 2026, a 20% deposit at the Wellington region median sale price came to $149,000. That equalled 50.9 weeks of gross income at the regional household median of $2,929 a week in the June quarter.",
+      "status": "primary_metric_only",
+      "ticker": "regional-deposit-weeks-of-household-income",
+      "unit": "weeks",
+      "value": 50.87060430180949
+    },
+    {
+      "citation": "In the year to June 2024, estimated median household net worth in the Wellington region was $658,000. The relative sampling error was 31.9%. Source: Stats NZ. Home Loan Factory, HLF Pulse, Typical household wealth in the Wellington region (regional-household-net-worth), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/regional-household-net-worth/2024-06/",
+      "period": "2024-06",
+      "statement": "In the year to June 2024, estimated median household net worth in the Wellington region was $658,000. The relative sampling error was 31.9%.",
+      "status": "primary_metric_only",
+      "ticker": "regional-household-net-worth",
+      "unit": "NZD",
+      "value": 658000
+    },
+    {
+      "citation": "In August 2026, the median sale price was $902,391 in Auckland and $707,000 in the Wellington region. The two medians were $195,391 apart. Source: Ministry for Cities, Environment, Regions, and Transport (MCERT). Home Loan Factory, HLF Pulse, Typical house price in the Wellington region (regional-median-house-prices), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/regional-median-house-prices/2026-08/",
+      "period": "2026-08",
+      "statement": "In August 2026, the median sale price was $902,391 in Auckland and $707,000 in the Wellington region. The two medians were $195,391 apart.",
+      "status": "primary_metric_only",
+      "ticker": "regional-median-house-prices",
+      "unit": "NZD",
+      "value": 707000
+    },
+    {
+      "citation": "New Zealand’s median weekly rent on new private tenancies went from $395 in October 2016 to $600 in October 2026. Over ten years that was a +51.9% change, equivalent to +4.3% a year compounded. Source: Tenancy Services (MBIE). Home Loan Factory, HLF Pulse, How has the median rent changed over a decade? (rent-long-term-growth), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/rent-long-term-growth/2026-10/",
+      "period": "2026-10",
+      "statement": "New Zealand’s median weekly rent on new private tenancies went from $395 in October 2016 to $600 in October 2026. Over ten years that was a +51.9% change, equivalent to +4.3% a year compounded.",
+      "status": "primary_metric_only",
+      "ticker": "rent-long-term-growth",
+      "unit": "percent change",
+      "value": 51.8987341772152
+    },
+    {
+      "citation": "In October 2026, the middle half of weekly rents on new private tenancies in New Zealand ran from $500 to $700. The median was $600 and the two quartiles were $200 apart. Source: Tenancy Services (MBIE). Home Loan Factory, HLF Pulse, How far apart are lower and upper rents? (rent-quartile-spread), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/rent-quartile-spread/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, the middle half of weekly rents on new private tenancies in New Zealand ran from $500 to $700. The median was $600 and the two quartiles were $200 apart.",
+      "status": "primary_metric_only",
+      "ticker": "rent-quartile-spread",
+      "unit": "NZD",
+      "value": 200
+    },
+    {
+      "citation": "In the year to June 2025, households making mortgage payments paid an average of $690.90 a week. Interest averaged $452.10 a week among households paying interest. Renters averaged $505.50 a week in rent payments. Source: Stats NZ. Home Loan Factory, HLF Pulse, Weekly mortgage payments and rent (rent-vs-mortgage-interest-outgoings), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/rent-vs-mortgage-interest-outgoings/2025-06/",
+      "period": "2025-06",
+      "statement": "In the year to June 2025, households making mortgage payments paid an average of $690.90 a week. Interest averaged $452.10 a week among households paying interest. Renters averaged $505.50 a week in rent payments.",
+      "status": "primary_metric_only",
+      "ticker": "rent-vs-mortgage-interest-outgoings",
+      "unit": "NZD",
+      "value": 452.1
+    },
+    {
+      "citation": "In October 2026, the median weekly rent for new private tenancies in New Zealand was $600, $10 higher than a year earlier. Source: Tenancy Services (MBIE). Home Loan Factory, HLF Pulse, Median weekly rent in New Zealand (rent-yield-pulse), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/rent-yield-pulse/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, the median weekly rent for new private tenancies in New Zealand was $600, $10 higher than a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "rent-yield-pulse",
+      "unit": "NZD",
+      "value": 600
+    },
+    {
+      "citation": "Tenancy Services recorded 525,453 active private bonds nationwide in October 2026, compared with 499,812 a year earlier. 13,503 new bonds related to tenancies starting that month. Source: Tenancy Services (MBIE). Home Loan Factory, HLF Pulse, How many private rental bonds are active? (rental-bonds-supply), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/rental-bonds-supply/2026-10/",
+      "period": "2026-10",
+      "statement": "Tenancy Services recorded 525,453 active private bonds nationwide in October 2026, compared with 499,812 a year earlier. 13,503 new bonds related to tenancies starting that month.",
+      "status": "primary_metric_only",
+      "ticker": "rental-bonds-supply",
+      "unit": "count",
+      "value": 525453
+    },
+    {
+      "citation": "In the year to October 2026, the number of active private rental bonds in New Zealand changed by +25,641 to 525,453. In the final month, 13,503 bonds were lodged and 12,684 closed. Source: Tenancy Services (MBIE). Home Loan Factory, HLF Pulse, Annual change in active rental bonds (rental-turnover-net-stock), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/rental-turnover-net-stock/2026-10/",
+      "period": "2026-10",
+      "statement": "In the year to October 2026, the number of active private rental bonds in New Zealand changed by +25,641 to 525,453. In the final month, 13,503 bonds were lodged and 12,684 closed.",
+      "status": "primary_metric_only",
+      "ticker": "rental-turnover-net-stock",
+      "unit": "bonds",
+      "value": 25641
+    },
+    {
+      "citation": "In August 2026, an 80% mortgage on a home at New Zealand’s median sale price would have started at about $700 a week over 30 years at 4.70%. That was $105 above the $595 median weekly rent for new tenancies. The repayment includes principal and excludes other ownership costs. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT), Reserve Bank of New Zealand, Tenancy Services (MBIE). Home Loan Factory, HLF Pulse, How do example mortgage payments compare with new rents? (repayment-vs-new-rent), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/repayment-vs-new-rent/2026-08/",
+      "period": "2026-08",
+      "statement": "In August 2026, an 80% mortgage on a home at New Zealand’s median sale price would have started at about $700 a week over 30 years at 4.70%. That was $105 above the $595 median weekly rent for new tenancies. The repayment includes principal and excludes other ownership costs.",
+      "status": "primary_metric_only",
+      "ticker": "repayment-vs-new-rent",
+      "unit": "NZD",
+      "value": 105.40041403974635
+    },
+    {
+      "citation": "In October 2026, the Reserve Bank reported a one-year rate of 4.86% for new residential mortgages. That was 0.37 percentage points higher than the 4.49% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, One-year rates on new mortgages (settled-rates), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/settled-rates/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, the Reserve Bank reported a one-year rate of 4.86% for new residential mortgages. That was 0.37 percentage points higher than the 4.49% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "settled-rates",
+      "unit": "percent",
+      "value": 4.86
+    },
+    {
+      "citation": "Councils consented 1,605 stand-alone houses in October 2026. That was 2.4% above the 1,568 recorded a year earlier. Source: Stats NZ. Home Loan Factory, HLF Pulse, Stand-alone houses and other new homes (standalone-vs-retirement-apartments), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/standalone-vs-retirement-apartments/2026-10/",
+      "period": "2026-10",
+      "statement": "Councils consented 1,605 stand-alone houses in October 2026. That was 2.4% above the 1,568 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "standalone-vs-retirement-apartments",
+      "unit": "count",
+      "value": 1605
+    },
+    {
+      "citation": "At the end of June 2026, the median outstanding student loan balance was $18,301. That was 4.5% above the $17,516 recorded a year earlier. Source: Inland Revenue. Home Loan Factory, HLF Pulse, Typical student loan balance (student-loan-servicing), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/student-loan-servicing/2026-06/",
+      "period": "2026-06",
+      "statement": "At the end of June 2026, the median outstanding student loan balance was $18,301. That was 4.5% above the $17,516 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "student-loan-servicing",
+      "unit": "NZD",
+      "value": 18301
+    },
+    {
+      "citation": "In the tax year to March 2025, the median taxable income for people aged 30 to 34 fell in the $55,001 to $56,000 band. Source: Inland Revenue. Home Loan Factory, HLF Pulse, Typical taxable income by age (taxable-income-by-age), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/taxable-income-by-age/2025-03/",
+      "period": "2025-03",
+      "statement": "In the tax year to March 2025, the median taxable income for people aged 30 to 34 fell in the $55,001 to $56,000 band.",
+      "status": "primary_metric_only",
+      "ticker": "taxable-income-by-age",
+      "unit": "NZD",
+      "value": 56000.0
+    },
+    {
+      "citation": "In the tax year to March 2025, taxable income averaged $58,571 across 4,750,300 individuals, including 56,940 with no taxable income. The median was $41,298 and the threshold for the top 10% was $123,669. Source: Inland Revenue. Home Loan Factory, HLF Pulse, Average taxable income per individual (taxable-income-mean), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/taxable-income-mean/2025-03/",
+      "period": "2025-03",
+      "statement": "In the tax year to March 2025, taxable income averaged $58,571 across 4,750,300 individuals, including 56,940 with no taxable income. The median was $41,298 and the threshold for the top 10% was $123,669.",
+      "status": "primary_metric_only",
+      "ticker": "taxable-income-mean",
+      "unit": "NZD",
+      "value": 58571.10077258277
+    },
+    {
+      "citation": "In the tax year to March 2025, 16.18% of individuals in Inland Revenue’s distribution had taxable income above $100,000. That was 1.15 percentage points higher than the 15.03% recorded a year earlier. Source: Inland Revenue. Home Loan Factory, HLF Pulse, How many people have taxable income above $100,000? (taxable-income-over-100k), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/taxable-income-over-100k/2025-03/",
+      "period": "2025-03",
+      "statement": "In the tax year to March 2025, 16.18% of individuals in Inland Revenue’s distribution had taxable income above $100,000. That was 1.15 percentage points higher than the 15.03% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "taxable-income-over-100k",
+      "unit": "percent",
+      "value": 16.180451760941413
+    },
+    {
+      "citation": "In the tax year to March 2025, the threshold for the top 10% by taxable income was $123,669. The threshold for the top 1% was $283,563. Source: Inland Revenue. Home Loan Factory, HLF Pulse, What income puts someone in the top 10%? (taxable-income-p90-band), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/taxable-income-p90-band/2025-03/",
+      "period": "2025-03",
+      "statement": "In the tax year to March 2025, the threshold for the top 10% by taxable income was $123,669. The threshold for the top 1% was $283,563.",
+      "status": "primary_metric_only",
+      "ticker": "taxable-income-p90-band",
+      "unit": "NZD",
+      "value": 124000.0
+    },
+    {
+      "citation": "In August 2026, the median sale price was $902,391 in Auckland and $793,000 in Wellington City. The two medians were $109,391 apart. Source: Ministry for Cities, Environment, Regions, and Transport (MCERT). Home Loan Factory, HLF Pulse, House prices by council (tla-council-house-price-benchmarks), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/tla-council-house-price-benchmarks/2026-08/",
+      "period": "2026-08",
+      "statement": "In August 2026, the median sale price was $902,391 in Auckland and $793,000 in Wellington City. The two medians were $109,391 apart.",
+      "status": "primary_metric_only",
+      "ticker": "tla-council-house-price-benchmarks",
+      "unit": "NZD",
+      "value": 793000
+    },
+    {
+      "citation": "In October 2026, the median rent on a new private tenancy was $650 a week in Auckland. Wellington City and the wider Wellington region each recorded $580 a week in their separate tables. Source: Tenancy Services (MBIE). Home Loan Factory, HLF Pulse, Weekly rents by council (tla-council-rent-benchmarks), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/tla-council-rent-benchmarks/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, the median rent on a new private tenancy was $650 a week in Auckland. Wellington City and the wider Wellington region each recorded $580 a week in their separate tables.",
+      "status": "primary_metric_only",
+      "ticker": "tla-council-rent-benchmarks",
+      "unit": "NZD",
+      "value": 650
+    },
+    {
+      "citation": "In October 2026, top-ups made up 46.46% of the mortgage commitments counted in the loan-purpose table. That was 2.23 percentage points higher than the 44.22% recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How common are mortgage top-ups? (top-ups), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/top-ups/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, top-ups made up 46.46% of the mortgage commitments counted in the loan-purpose table. That was 2.23 percentage points higher than the 44.22% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "top-ups",
+      "unit": "percent",
+      "value": 46.455928914309055
+    },
+    {
+      "citation": "At the end of October 2026, housing lending by banks and non-bank lenders totalled $406.21 billion. That was 5.1% above the $386.33 billion recorded a year earlier. Source: Reserve Bank of New Zealand. Home Loan Factory, HLF Pulse, How much housing debt is outstanding? (total-housing-debt-stock), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/total-housing-debt-stock/2026-10/",
+      "period": "2026-10",
+      "statement": "At the end of October 2026, housing lending by banks and non-bank lenders totalled $406.21 billion. That was 5.1% above the $386.33 billion recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "total-housing-debt-stock",
+      "unit": "NZD million",
+      "value": 406213.0
+    },
+    {
+      "citation": "In October 2026, 49.19% of new dwellings consented were multi-unit homes. Townhouses, flats, units and other dwellings accounted for 36.97% of all new dwellings, while apartments and retirement village units together made up 12.22% of the total. Source: Stats NZ. Home Loan Factory, HLF Pulse, Townhouses, flats and units as a share of new homes (townhouse-share), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/townhouse-share/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, 49.19% of new dwellings consented were multi-unit homes. Townhouses, flats, units and other dwellings accounted for 36.97% of all new dwellings, while apartments and retirement village units together made up 12.22% of the total.",
+      "status": "primary_metric_only",
+      "ticker": "townhouse-share",
+      "unit": "percent",
+      "value": 36.97372586261475
+    },
+    {
+      "citation": "In the tax year to March 2025, trusts and estates reported $947.3 million in net residential rental income. That was 16.8% below the $1.14 billion recorded a year earlier. Source: Inland Revenue. Home Loan Factory, HLF Pulse, Rental income reported by trusts and estates (trust-residential-rental-income), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/trust-residential-rental-income/2025-03/",
+      "period": "2025-03",
+      "statement": "In the tax year to March 2025, trusts and estates reported $947.3 million in net residential rental income. That was 16.8% below the $1.14 billion recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "trust-residential-rental-income",
+      "unit": "NZD million",
+      "value": 947.3
+    },
+    {
+      "citation": "In August 2026, the upper-quartile home sale price was 1.67 times the lower-quartile price. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT). Home Loan Factory, HLF Pulse, How far apart are lower and higher house prices? (upper-lower-quartile-price-ratio), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/upper-lower-quartile-price-ratio/2026-08/",
+      "period": "2026-08",
+      "statement": "In August 2026, the upper-quartile home sale price was 1.67 times the lower-quartile price.",
+      "status": "primary_metric_only",
+      "ticker": "upper-lower-quartile-price-ratio",
+      "unit": "ratio",
+      "value": 1.6722614840989398
+    },
+    {
+      "citation": "In the year to the September 2026 quarter, vehicle insurance prices rose by 3.47%. Overall consumer prices changed by 3.71% over the same period. Source: Stats NZ. Home Loan Factory, HLF Pulse, Vehicle insurance costs (vehicle-insurance-inflation), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/vehicle-insurance-inflation/2026-09/",
+      "period": "2026-09",
+      "statement": "In the year to the September 2026 quarter, vehicle insurance prices rose by 3.47%. Overall consumer prices changed by 3.71% over the same period.",
+      "status": "primary_metric_only",
+      "ticker": "vehicle-insurance-inflation",
+      "unit": "annual percent change",
+      "value": 3.472630959387879
+    },
+    {
+      "citation": "In the June 2026 quarter, house prices relative to ordinary-time wage rates were 226.97% higher than in the December 1992 quarter. Over the latest year they fell 2.62%. Source: HLF calculation using Ministry for Cities, Environment, Regions, and Transport (MCERT) and Stats NZ. Home Loan Factory, HLF Pulse, House prices compared with wage rates (wage-adjusted-house-price-index), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/wage-adjusted-house-price-index/2026-06/",
+      "period": "2026-06",
+      "statement": "In the June 2026 quarter, house prices relative to ordinary-time wage rates were 226.97% higher than in the December 1992 quarter. Over the latest year they fell 2.62%.",
+      "status": "primary_metric_only",
+      "ticker": "wage-adjusted-house-price-index",
+      "unit": "index",
+      "value": 326.972605682377
+    },
+    {
+      "citation": "In the tax year to March 2026, 2,840,300 people received wages or salaries averaging $70,306, including part-year earners. The median was $61,958 and the threshold for the top 10% was $134,568. Source: Inland Revenue. Home Loan Factory, HLF Pulse, Average annual wages and salaries per recipient (wage-income-mean), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/wage-income-mean/2026-03/",
+      "period": "2026-03",
+      "statement": "In the tax year to March 2026, 2,840,300 people received wages or salaries averaging $70,306, including part-year earners. The median was $61,958 and the threshold for the top 10% was $134,568.",
+      "status": "primary_metric_only",
+      "ticker": "wage-income-mean",
+      "unit": "NZD",
+      "value": 70306.48737427383
+    },
+    {
+      "citation": "In the tax year to March 2026, the median annual wage and salary income was $61,958. A tenth of recipients earned around $6,880 or less from wages and salaries, including people who worked for only part of the year. Source: Inland Revenue. Home Loan Factory, HLF Pulse, Typical annual wages and salaries (wage-income-median-band), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/wage-income-median-band/2026-03/",
+      "period": "2026-03",
+      "statement": "In the tax year to March 2026, the median annual wage and salary income was $61,958. A tenth of recipients earned around $6,880 or less from wages and salaries, including people who worked for only part of the year.",
+      "status": "primary_metric_only",
+      "ticker": "wage-income-median-band",
+      "unit": "NZD",
+      "value": 62000.0
+    },
+    {
+      "citation": "In the tax year to March 2026, 21.84% of wage and salary recipients earned more than $100,000 from those sources. That was 1.91 percentage points higher than the 19.94% recorded a year earlier. Source: Inland Revenue. Home Loan Factory, HLF Pulse, Who earns more than $100,000 in wages? (wage-income-over-100k), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/wage-income-over-100k/2026-03/",
+      "period": "2026-03",
+      "statement": "In the tax year to March 2026, 21.84% of wage and salary recipients earned more than $100,000 from those sources. That was 1.91 percentage points higher than the 19.94% recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "wage-income-over-100k",
+      "unit": "percent",
+      "value": 21.844875541316057
+    },
+    {
+      "citation": "In the tax year to March 2026, the threshold for the top 10% by wages and salaries was $134,568. The threshold for the top 1% was $289,186. Source: Inland Revenue. Home Loan Factory, HLF Pulse, The top 10% of wage and salary earners (wage-income-p90-band), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/wage-income-p90-band/2026-03/",
+      "period": "2026-03",
+      "statement": "In the tax year to March 2026, the threshold for the top 10% by wages and salaries was $134,568. The threshold for the top 1% was $289,186.",
+      "status": "primary_metric_only",
+      "ticker": "wage-income-p90-band",
+      "unit": "NZD",
+      "value": 135000.0
+    },
+    {
+      "citation": "In the year to the June 2026 quarter, deposit affordability in the Wellington region improved by 5.77% on MCERT’s measure. Median household income after tax rose 2.86%, while the index for house sale prices fell 2.76%. Source: MCERT (Change in Housing Affordability Indicators). Home Loan Factory, HLF Pulse, How has deposit affordability changed in the Wellington region? (wellington-deposit-affordability-change), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/wellington-deposit-affordability-change/2026-06/",
+      "period": "2026-06",
+      "statement": "In the year to the June 2026 quarter, deposit affordability in the Wellington region improved by 5.77% on MCERT’s measure. Median household income after tax rose 2.86%, while the index for house sale prices fell 2.76%.",
+      "status": "primary_metric_only",
+      "ticker": "wellington-deposit-affordability-change",
+      "unit": "annual percent change",
+      "value": 5.7739
+    },
+    {
+      "citation": "In the year to the June 2026 quarter, mortgage serviceability in the Wellington region improved by 3.90% on MCERT’s measure. Median household income after tax rose 2.86%, while the index for the interest cost of buying a home fell 1.01%. Source: MCERT (Change in Housing Affordability Indicators). Home Loan Factory, HLF Pulse, How has mortgage serviceability changed in the Wellington region? (wellington-mortgage-affordability-change), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/wellington-mortgage-affordability-change/2026-06/",
+      "period": "2026-06",
+      "statement": "In the year to the June 2026 quarter, mortgage serviceability in the Wellington region improved by 3.90% on MCERT’s measure. Median household income after tax rose 2.86%, while the index for the interest cost of buying a home fell 1.01%.",
+      "status": "primary_metric_only",
+      "ticker": "wellington-mortgage-affordability-change",
+      "unit": "annual percent change",
+      "value": 3.9046
+    },
+    {
+      "citation": "In the year to the June 2026 quarter, rental affordability in the Wellington region improved by 5.30% on MCERT’s measure. Median household income after tax rose 2.86%, while the index for rents on new tenancies fell 2.32%. Source: MCERT (Change in Housing Affordability Indicators). Home Loan Factory, HLF Pulse, How has rental affordability changed in the Wellington region? (wellington-rent-affordability-change), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/wellington-rent-affordability-change/2026-06/",
+      "period": "2026-06",
+      "statement": "In the year to the June 2026 quarter, rental affordability in the Wellington region improved by 5.30% on MCERT’s measure. Median household income after tax rose 2.86%, while the index for rents on new tenancies fell 2.32%.",
+      "status": "primary_metric_only",
+      "ticker": "wellington-rent-affordability-change",
+      "unit": "annual percent change",
+      "value": 5.2977
+    },
+    {
+      "citation": "In October 2026, MBIE recorded 1,341 new private rental bonds in the Wellington region, 204 fewer than in the same month a year earlier. Source: Tenancy Services (MBIE). Home Loan Factory, HLF Pulse, How many new rental bonds were lodged in the Wellington region? (wellington-rental-bonds-lodged), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/wellington-rental-bonds-lodged/2026-10/",
+      "period": "2026-10",
+      "statement": "In October 2026, MBIE recorded 1,341 new private rental bonds in the Wellington region, 204 fewer than in the same month a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "wellington-rental-bonds-lodged",
+      "unit": "count",
+      "value": 1341
+    },
+    {
+      "citation": "In the tax year to March 2025, families receiving Working for Families got an average of $9,828 for the year. That was 6.1% above the $9,259 recorded a year earlier. Source: Inland Revenue. Home Loan Factory, HLF Pulse, Average Working for Families payment (working-for-families-income-support), development preview. https://pulse-data.homeloanfactory.co.nz/releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/working-for-families-income-support/2025-03/",
+      "period": "2025-03",
+      "statement": "In the tax year to March 2025, families receiving Working for Families got an average of $9,828 for the year. That was 6.1% above the $9,259 recorded a year earlier.",
+      "status": "primary_metric_only",
+      "ticker": "working-for-families-income-support",
+      "unit": "NZD",
+      "value": 9828
+    }
+  ],
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+}

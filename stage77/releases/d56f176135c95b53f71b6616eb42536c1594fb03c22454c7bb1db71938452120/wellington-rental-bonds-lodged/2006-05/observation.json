@@ -1,0 +1,33 @@
+{
+  "methodology_note": "We use the Lodged Bonds column for Wellington Region, location 9 in MBIE’s monthly private rental data. We compare the same month a year earlier to allow for seasonal patterns.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/wellington-rental-bonds-lodged/2006-05/index.html",
+  "period": "2006-05",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Lodged Bonds / Wellington Region"
+  ],
+  "source_file": "tenancy/region.csv",
+  "source_sha256": "0e1c08b199acd4421fa1990584967d6ae8af38060a293581d332d9a4734f9801",
+  "sources": [
+    {
+      "file": "tenancy/region.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T22:08:22.186608+00:00",
+      "sha256": "0e1c08b199acd4421fa1990584967d6ae8af38060a293581d332d9a4734f9801",
+      "url": "https://www.tenancy.govt.nz/about-tenancy-services/data-and-statistics/rental-bond-data/"
+    },
+    {
+      "file": "tenancy/tla.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T22:08:22.182608+00:00",
+      "sha256": "789bb20da1fd3378b5b2cbe68fe8e9cf376c8270d39068f3fba12dfb986e843f",
+      "url": "https://www.tenancy.govt.nz/about-tenancy-services/data-and-statistics/rental-bond-data/"
+    }
+  ],
+  "statement": "Private rental bonds lodged in the Wellington region: 1,512 (May 2006).",
+  "status": "primary_metric_only",
+  "ticker": "wellington-rental-bonds-lodged",
+  "unit": "count",
+  "value": 1512
+}

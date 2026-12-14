@@ -1,0 +1,2424 @@
+{
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "snapshot": "2026-12-12",
+  "tracked_since": "2026-12-13",
+  "catalogue": 174,
+  "active": 170,
+  "article_ready": 165,
+  "observations": 28341,
+  "pending": 4,
+  "retained": 0,
+  "agencies": {
+    "rbnz": 53,
+    "stats": 47,
+    "mcert": 30,
+    "ird": 29,
+    "mbie": 11,
+    "hlf": 8,
+    "ko": 4,
+    "msd": 1,
+    "nhc": 1
+  },
+  "latest_source": "2026-12-08",
+  "dates": {
+    "complete": 97,
+    "unknown": 62,
+    "partial": 11
+  },
+  "datasets": [
+    {
+      "ticker": "rental-turnover-net-stock",
+      "title": "Annual change in active rental bonds",
+      "agencies": [
+        "mbie"
+      ],
+      "observed": "2026-10",
+      "observations": 393,
+      "source_released": "2026-12-08",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a"
+    },
+    {
+      "ticker": "new-rent-to-weekly-pay",
+      "title": "How does a new tenancy’s rent compare with one weekly pay packet?",
+      "agencies": [
+        "mbie",
+        "stats"
+      ],
+      "observed": "2026-06",
+      "observations": 29,
+      "source_released": "2026-12-08",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "f14b7ab3dbb8054a9f383890ca5b685d709e8b4fd5f313e20774ae1442f313d8"
+    },
+    {
+      "ticker": "rent-quartile-spread",
+      "title": "How far apart are lower and upper rents?",
+      "agencies": [
+        "mbie"
+      ],
+      "observed": "2026-10",
+      "observations": 405,
+      "source_released": "2026-12-08",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a"
+    },
+    {
+      "ticker": "rent-long-term-growth",
+      "title": "How has the median rent changed over a decade?",
+      "agencies": [
+        "mbie"
+      ],
+      "observed": "2026-10",
+      "observations": 285,
+      "source_released": "2026-12-08",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a"
+    },
+    {
+      "ticker": "nz-rental-bonds-lodged",
+      "title": "How many new rental bonds were lodged in New Zealand?",
+      "agencies": [
+        "mbie"
+      ],
+      "observed": "2026-10",
+      "observations": 405,
+      "source_released": "2026-12-08",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "wellington-rental-bonds-lodged",
+      "title": "How many new rental bonds were lodged in the Wellington region?",
+      "agencies": [
+        "mbie"
+      ],
+      "observed": "2026-10",
+      "observations": 405,
+      "source_released": "2026-12-08",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "rental-bonds-supply",
+      "title": "How many private rental bonds are active?",
+      "agencies": [
+        "mbie"
+      ],
+      "observed": "2026-10",
+      "observations": 405,
+      "source_released": "2026-12-08",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a"
+    },
+    {
+      "ticker": "rent-yield-pulse",
+      "title": "Median weekly rent in New Zealand",
+      "agencies": [
+        "mbie"
+      ],
+      "observed": "2026-10",
+      "observations": 405,
+      "source_released": "2026-12-08",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a"
+    },
+    {
+      "ticker": "tla-council-rent-benchmarks",
+      "title": "Weekly rents by council",
+      "agencies": [
+        "mbie"
+      ],
+      "observed": "2026-10",
+      "observations": 405,
+      "source_released": "2026-12-08",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a"
+    },
+    {
+      "ticker": "back-book-vs-new-settled-mortgage-rate",
+      "title": "Existing mortgage yields and new one-year rates",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 67,
+      "source_released": "2026-12-07",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "low-equity-margin-penalty-spread",
+      "title": "Standard and special mortgage rates",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-11",
+      "observations": 119,
+      "source_released": "2026-12-07",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "settled-rates",
+      "title": "One-year rates on new mortgages",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 67,
+      "source_released": "2026-12-04",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "refixing-rate-sensitivity",
+      "title": "What would a change in rates mean for mortgages due to refix?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 55,
+      "source_released": "2026-12-04",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4"
+    },
+    {
+      "ticker": "consented-floor-area-per-dwelling",
+      "title": "Average size of a new home",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-10",
+      "observations": 643,
+      "source_released": "2026-12-02",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "multi-unit-consent-share",
+      "title": "How many new homes are multi-unit?",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-10",
+      "observations": 439,
+      "source_released": "2026-12-02",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "consent-value-per-square-metre",
+      "title": "New home consent value per square metre",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-10",
+      "observations": 643,
+      "source_released": "2026-12-02",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "regional-building-consents",
+      "title": "New homes consented in the Wellington region",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-10",
+      "observations": 428,
+      "source_released": "2026-12-02",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "new-builds-annual",
+      "title": "New homes consented over the past year",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-10",
+      "observations": 728,
+      "source_released": "2026-12-02",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "new-dwelling-consents-monthly",
+      "title": "New homes consented this month",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-10",
+      "observations": 739,
+      "source_released": "2026-12-02",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "standalone-vs-retirement-apartments",
+      "title": "Stand-alone houses and other new homes",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-10",
+      "observations": 439,
+      "source_released": "2026-12-02",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "townhouse-share",
+      "title": "Townhouses, flats and units as a share of new homes",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-10",
+      "observations": 439,
+      "source_released": "2026-12-02",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "new-dwelling-consent-value",
+      "title": "Value of new homes consented",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-10",
+      "observations": 645,
+      "source_released": "2026-12-02",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "new-build-consent-cost-by-type",
+      "title": "What does a new house cost to build?",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-10",
+      "observations": 439,
+      "source_released": "2026-12-02",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "existing-mortgage-stock-lvr-refix",
+      "title": "How much fixed mortgage debt is due to reprice?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 119,
+      "source_released": "2026-11-30",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "total-housing-debt-stock",
+      "title": "How much housing debt is outstanding?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 341,
+      "source_released": "2026-11-30",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "fixed-vs-floating-rate-mix",
+      "title": "How much mortgage debt is fixed?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 263,
+      "source_released": "2026-11-30",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "consumer-personal-lending-stock",
+      "title": "How much personal debt do New Zealanders have?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 341,
+      "source_released": "2026-11-30",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "mortgage-non-performing-arrears",
+      "title": "Mortgages in financial difficulty",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 215,
+      "source_released": "2026-11-30",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "consumer-loan-stress-npl",
+      "title": "Personal loans in financial difficulty",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 215,
+      "source_released": "2026-11-30",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "mortgage-revolving-credit-balances",
+      "title": "Revolving credit in use",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 119,
+      "source_released": "2026-11-30",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "nz-owned-vs-big4-mortgage-share",
+      "title": "Five smaller banks compared with the four largest",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-09",
+      "observations": 35,
+      "source_released": "2026-11-26",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a"
+    },
+    {
+      "ticker": "bank-mortgage-share-of-total-lending",
+      "title": "How much bank lending is for housing?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-09",
+      "observations": 35,
+      "source_released": "2026-11-26",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Coverage changed",
+      "change_release": "09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a"
+    },
+    {
+      "ticker": "kiwisaver-total-fum-balance",
+      "title": "How much is invested in KiwiSaver?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-09",
+      "observations": 75,
+      "source_released": "2026-11-26",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "kiwisaver-overseas-asset-share",
+      "title": "How much KiwiSaver is invested overseas?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-09",
+      "observations": 75,
+      "source_released": "2026-11-26",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "bank-mortgage-market-share-timeline",
+      "title": "Mortgage market share by bank",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-09",
+      "observations": 35,
+      "source_released": "2026-11-26",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a"
+    },
+    {
+      "ticker": "fhb-average-loan-size",
+      "title": "Average first-home buyer loan",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "fhb-typical-income",
+      "title": "Average income banks count for first-home buyers",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 113,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "investor-average-loan-size",
+      "title": "Average investment property loan",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "mover-average-loan-size",
+      "title": "Average loan for existing homeowners",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "fhb-income-by-dti-band",
+      "title": "First-home buyer income by debt level",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 113,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "fhb-typical-dti",
+      "title": "First-home buyer loans compared with income",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 113,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "fhb-annual-milestone",
+      "title": "First-home buyer loans over the past year",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 136,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "dti-headroom",
+      "title": "First-home buyers borrowing above six times income",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 97,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "fhb-vs-investors",
+      "title": "First-home buyers compared with investors",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "fhb-20-deposit-club",
+      "title": "First-home buyers with at least 20% equity",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "fhb-share",
+      "title": "First-home buyers’ share of new lending",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "new-build-lvr-exemption-flow",
+      "title": "High-LVR lending to homeowners and investors",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "business-backed-residential-mortgages",
+      "title": "Home loans used for business",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "owner-equity-buffer",
+      "title": "Homeowners with at least 20% equity",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "top-ups",
+      "title": "How common are mortgage top-ups?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 118,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "fhb-loan-size-gap",
+      "title": "How loan sizes differ by deposit",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "fhb-low-deposit",
+      "title": "How many first-home buyers have less than a 20% deposit?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "fhb-monthly-lending-volume",
+      "title": "How much are first-home buyers borrowing?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "equity-topup-demand",
+      "title": "How much are homeowners topping up?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 118,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "property-purchase-share-of-lending",
+      "title": "How much lending goes towards buying property?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 118,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "refinance",
+      "title": "How much mortgage lending is refinancing?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 118,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "interest-only",
+      "title": "Interest-only loans for investors",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 136,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "investor-new-build-lvr",
+      "title": "Investor mortgages above 70% LVR",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "investor-low-deposit",
+      "title": "Investor mortgages above 80% LVR",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "investor-high-dti-share",
+      "title": "Investors borrowing above seven times income",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 97,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "investor-equity-tiers",
+      "title": "Investors with at least 40% equity",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "investors",
+      "title": "Investors’ share of new lending",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "mover-low-equity",
+      "title": "Low-equity loans for existing homeowners",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "bridging-and-other-purpose-lending",
+      "title": "Mortgages for other purposes",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 118,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "borrower-income",
+      "title": "Typical first-home buyer income",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 113,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "mortgage-market-share-timeline",
+      "title": "Who borrowed and what was the mortgage for?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a"
+    },
+    {
+      "ticker": "fhb-bank-lvr-priority",
+      "title": "Who gets low-equity mortgages?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 147,
+      "source_released": "2026-11-25",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "credit-card-limits-servicing-impact",
+      "title": "Credit card limits and unused credit",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-10",
+      "observations": 427,
+      "source_released": "2026-11-20",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "credit-card-balances-interest-share",
+      "title": "How much personal credit card debt attracts interest?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-09",
+      "observations": 315,
+      "source_released": "2026-11-20",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "real-wage-rate-growth",
+      "title": "Are wages keeping up with inflation?",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-09",
+      "observations": 132,
+      "source_released": "2026-11-04",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "nz-employment-and-wage-growth",
+      "title": "How fast are wages growing?",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-09",
+      "observations": 132,
+      "source_released": "2026-11-04",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "nz-employed-people",
+      "title": "How many people are employed?",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-09",
+      "observations": 163,
+      "source_released": "2026-11-04",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "nz-underutilisation-rate",
+      "title": "How many people want more work?",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-09",
+      "observations": 91,
+      "source_released": "2026-11-04",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "nz-unemployment-rate",
+      "title": "New Zealand’s unemployment rate",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-09",
+      "observations": 163,
+      "source_released": "2026-11-04",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "hlpi-household-living-costs-interest",
+      "title": "Living costs and household interest payments",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-09",
+      "observations": 70,
+      "source_released": "2026-10-30",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "household-living-costs-by-income",
+      "title": "Living costs by income group",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-09",
+      "observations": 70,
+      "source_released": "2026-10-30",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "mortgage-excess-repayments",
+      "title": "Extra mortgage repayments",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-09",
+      "observations": 49,
+      "source_released": "2026-10-27",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "household-debt-servicing-burden",
+      "title": "How much mortgage interest are borrowers paying?",
+      "agencies": [
+        "rbnz"
+      ],
+      "observed": "2026-09",
+      "observations": 49,
+      "source_released": "2026-10-27",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "contents-insurance-inflation",
+      "title": "Contents insurance costs",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-09",
+      "observations": 179,
+      "source_released": "2026-10-22",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "health-insurance-inflation",
+      "title": "Health insurance costs",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-09",
+      "observations": 179,
+      "source_released": "2026-10-22",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "building-insurance-inflation",
+      "title": "House insurance costs",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-09",
+      "observations": 179,
+      "source_released": "2026-10-22",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "real-gross-household-income",
+      "title": "Household income after inflation",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2025-06",
+      "observations": 19,
+      "source_released": "2026-10-22",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "real-household-net-worth",
+      "title": "Household wealth after inflation",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2024-06",
+      "observations": 4,
+      "source_released": "2026-10-22",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "property-rates-and-services-inflation",
+      "title": "How fast are council rates and related charges rising?",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-09",
+      "observations": 106,
+      "source_released": "2026-10-22",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4"
+    },
+    {
+      "ticker": "build-cost-inflation",
+      "title": "How much have new home prices changed?",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-09",
+      "observations": 166,
+      "source_released": "2026-10-22",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "all-groups-cpi-inflation",
+      "title": "How much have prices risen in New Zealand?",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-09",
+      "observations": 418,
+      "source_released": "2026-10-22",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "life-insurance-inflation",
+      "title": "Life insurance costs",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-09",
+      "observations": 179,
+      "source_released": "2026-10-22",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "vehicle-insurance-inflation",
+      "title": "Vehicle insurance costs",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-09",
+      "observations": 179,
+      "source_released": "2026-10-22",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "individual-income-by-source-benchmarks",
+      "title": "Typical weekly earnings",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2026-06",
+      "observations": 29,
+      "source_released": "2026-08-26",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "equivalised-household-income-family-size",
+      "title": "Household income before and after housing costs",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2025-06",
+      "observations": 19,
+      "source_released": "2026-02-26",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "household-housing-cost-over-30-percent",
+      "title": "Households spending at least 30% on housing",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2025-06",
+      "observations": 7,
+      "source_released": "2026-02-26",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "household-housing-cost-burden",
+      "title": "How much household income goes on housing?",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2025-06",
+      "observations": 7,
+      "source_released": "2026-02-26",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "household-median-gross-income",
+      "title": "Typical household income before tax",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2025-06",
+      "observations": 19,
+      "source_released": "2026-02-26",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "rent-vs-mortgage-interest-outgoings",
+      "title": "Weekly mortgage payments and rent",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2025-06",
+      "observations": 19,
+      "source_released": "2026-02-26",
+      "source_dates": "complete",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "b40a57587e343d9f074933a11ccb4436357efbf5336b69808cbffb93da3c6ce9"
+    },
+    {
+      "ticker": "household-net-worth-mean",
+      "title": "Average household wealth",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2024-06",
+      "observations": 4,
+      "source_released": "2025-09-26",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "net-worth-by-age-and-tenure",
+      "title": "Typical household wealth",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2024-06",
+      "observations": 4,
+      "source_released": "2025-09-26",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "regional-household-net-worth",
+      "title": "Typical household wealth in the Wellington region",
+      "agencies": [
+        "stats"
+      ],
+      "observed": "2024-06",
+      "observations": 4,
+      "source_released": "2025-09-26",
+      "source_dates": "complete",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "regional-deposit-benchmarks",
+      "title": "A 20% deposit in the Wellington region",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-08",
+      "observations": 554,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "council-deposit-benchmarks",
+      "title": "A 20% deposit in Wellington City",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-08",
+      "observations": 553,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "deposit-to-household-income",
+      "title": "A deposit compared with a year’s income",
+      "agencies": [
+        "stats",
+        "mcert"
+      ],
+      "observed": "2025-06",
+      "observations": 19,
+      "source_released": null,
+      "source_dates": "partial",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "lower-quartile-deposit-benchmarks",
+      "title": "A deposit on a lower-priced home",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-08",
+      "observations": 560,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "acc-earners-levy-cap",
+      "title": "ACC earnings cap",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-04",
+      "observations": 15,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "house-price-vs-wage-growth",
+      "title": "Are house prices rising faster than wages?",
+      "agencies": [
+        "stats",
+        "mcert"
+      ],
+      "observed": "2026-06",
+      "observations": 131,
+      "source_released": null,
+      "source_dates": "partial",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "wage-income-mean",
+      "title": "Average annual wages and salaries per recipient",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-03",
+      "observations": 26,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "kiwisaver-first-home-mean",
+      "title": "Average KiwiSaver first-home withdrawal",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-10",
+      "observations": 123,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "kiwisaver-hardship-mean",
+      "title": "Average KiwiSaver hardship withdrawal",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-10",
+      "observations": 123,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "taxable-income-mean",
+      "title": "Average taxable income per individual",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2025-03",
+      "observations": 25,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "working-for-families-income-support",
+      "title": "Average Working for Families payment",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2025-03",
+      "observations": 2,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "kainga-ora-first-home-loan-regional",
+      "title": "First Home Loans by council area",
+      "agencies": [
+        "ko"
+      ],
+      "observed": "2026-06",
+      "observations": 5,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "25e1b6808aa3783b72798f293d4c3f1163e634cf3868d89d36c410388920608b"
+    },
+    {
+      "ticker": "real-house-price-growth",
+      "title": "House price growth after inflation",
+      "agencies": [
+        "stats",
+        "mcert"
+      ],
+      "observed": "2026-06",
+      "observations": 182,
+      "source_released": null,
+      "source_dates": "partial",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "real-house-price-index",
+      "title": "House prices after inflation",
+      "agencies": [
+        "stats",
+        "mcert"
+      ],
+      "observed": "2026-06",
+      "observations": 186,
+      "source_released": null,
+      "source_dates": "partial",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "tla-council-house-price-benchmarks",
+      "title": "House prices by council",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-08",
+      "observations": 553,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "median-price-to-household-income",
+      "title": "House prices compared with household income",
+      "agencies": [
+        "stats",
+        "mcert"
+      ],
+      "observed": "2025-06",
+      "observations": 19,
+      "source_released": null,
+      "source_dates": "partial",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "wage-adjusted-house-price-index",
+      "title": "House prices compared with wage rates",
+      "agencies": [
+        "stats",
+        "mcert"
+      ],
+      "observed": "2026-06",
+      "observations": 135,
+      "source_released": null,
+      "source_dates": "partial",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "repayment-vs-new-rent",
+      "title": "How do example mortgage payments compare with new rents?",
+      "agencies": [
+        "mbie",
+        "rbnz",
+        "mcert"
+      ],
+      "observed": "2026-08",
+      "observations": 65,
+      "source_released": null,
+      "source_dates": "partial",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "f14b7ab3dbb8054a9f383890ca5b685d709e8b4fd5f313e20774ae1442f313d8"
+    },
+    {
+      "ticker": "upper-lower-quartile-price-ratio",
+      "title": "How far apart are lower and higher house prices?",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-08",
+      "observations": 560,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "nz-deposit-affordability-change",
+      "title": "How has deposit affordability changed in New Zealand?",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-06",
+      "observations": 98,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "wellington-deposit-affordability-change",
+      "title": "How has deposit affordability changed in the Wellington region?",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-06",
+      "observations": 98,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "nz-mortgage-affordability-change",
+      "title": "How has mortgage serviceability changed in New Zealand?",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-06",
+      "observations": 98,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "wellington-mortgage-affordability-change",
+      "title": "How has mortgage serviceability changed in the Wellington region?",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-06",
+      "observations": 98,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "nz-rent-affordability-change",
+      "title": "How has rental affordability changed in New Zealand?",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-06",
+      "observations": 71,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "wellington-rent-affordability-change",
+      "title": "How has rental affordability changed in the Wellington region?",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-06",
+      "observations": 71,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "msd-housing-register",
+      "title": "How many applicants are on the Housing Register?",
+      "agencies": [
+        "msd"
+      ],
+      "observed": "2026-09",
+      "observations": 50,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4"
+    },
+    {
+      "ticker": "kainga-ora-underwritten-loan-book",
+      "title": "How many First Home Loans settled over the past year?",
+      "agencies": [
+        "ko"
+      ],
+      "observed": "2026-06",
+      "observations": 45,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "25e1b6808aa3783b72798f293d4c3f1163e634cf3868d89d36c410388920608b"
+    },
+    {
+      "ticker": "kainga-ora-first-home-loan-approvals",
+      "title": "How many First Home Loans were approved?",
+      "agencies": [
+        "ko"
+      ],
+      "observed": "2026-06",
+      "observations": 48,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "25e1b6808aa3783b72798f293d4c3f1163e634cf3868d89d36c410388920608b"
+    },
+    {
+      "ticker": "nz-monthly-property-sales-volume",
+      "title": "How many homes sold in New Zealand?",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-08",
+      "observations": 560,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "kiwisaver-member-demographics-age-income",
+      "title": "How many people are KiwiSaver members?",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-06",
+      "observations": 15,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "ird-paye-wage-vs-self-employed-income",
+      "title": "How many people earn wages or salaries?",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-03",
+      "observations": 26,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "taxable-income-over-100k",
+      "title": "How many people have taxable income above $100,000?",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2025-03",
+      "observations": 25,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "regional-deposit-weeks-of-household-income",
+      "title": "How many weeks of household income equal a Wellington region deposit?",
+      "agencies": [
+        "stats",
+        "mcert"
+      ],
+      "observed": "2026-06",
+      "observations": 29,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4"
+    },
+    {
+      "ticker": "lower-quartile-deposit-weeks-of-pay",
+      "title": "How many weeks of pay equal a lower-priced home deposit?",
+      "agencies": [
+        "stats",
+        "mcert"
+      ],
+      "observed": "2026-06",
+      "observations": 29,
+      "source_released": null,
+      "source_dates": "partial",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "f14b7ab3dbb8054a9f383890ca5b685d709e8b4fd5f313e20774ae1442f313d8"
+    },
+    {
+      "ticker": "nz-deposit-benchmarks",
+      "title": "How much is a 20% deposit in New Zealand?",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-08",
+      "observations": 560,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "ird-overdue-tax-debt-stress",
+      "title": "How much overdue tax is owed?",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-06",
+      "observations": 24,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "ird-individual-taxable-income-percentiles",
+      "title": "How much taxable income does the middle person have?",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2025-03",
+      "observations": 25,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "mcert-house-price-index-yoy",
+      "title": "How New Zealand house prices are changing",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-08",
+      "observations": 548,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "kainga-ora-second-chance-kiwisaver-approvals",
+      "title": "KiwiSaver approvals for previous homeowners",
+      "agencies": [
+        "ko"
+      ],
+      "observed": "2026-06",
+      "observations": 46,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4"
+    },
+    {
+      "ticker": "kiwisaver-first-home-quarterly-trend",
+      "title": "KiwiSaver first-home withdrawals by quarter",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-09",
+      "observations": 40,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "kiwisaver-hardship-by-region",
+      "title": "KiwiSaver hardship withdrawals by region",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-06",
+      "observations": 1,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "kiwisaver-default-vs-active",
+      "title": "KiwiSaver members allocated to a scheme",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-06",
+      "observations": 15,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "kiwisaver-contribution-rate-mix",
+      "title": "KiwiSaver payroll contribution rates",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-06",
+      "observations": 3,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "kiwisaver-savings-suspensions",
+      "title": "KiwiSaver savings suspensions",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-10",
+      "observations": 13,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "kiwisaver-hardship-withdrawals",
+      "title": "KiwiSaver used for financial hardship",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-10",
+      "observations": 123,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "kiwisaver-first-home",
+      "title": "KiwiSaver used for first homes",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-10",
+      "observations": 123,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "fhb-regional-kiwisaver",
+      "title": "KiwiSaver withdrawals for a first home by region",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-06",
+      "observations": 1,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "hpi-low-vs-high-value-tiers",
+      "title": "Lower-value and higher-value house price growth",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-08",
+      "observations": 548,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "kiwisaver-contributions-10yr",
+      "title": "Money going into KiwiSaver",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-06",
+      "observations": 19,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "natural-hazard-claims",
+      "title": "Natural hazards cover and the annual levy",
+      "agencies": [
+        "nhc"
+      ],
+      "observed": "2024-07",
+      "observations": 3,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4"
+    },
+    {
+      "ticker": "gross-rental-yield-by-council",
+      "title": "Rent compared with sale prices by council",
+      "agencies": [
+        "mbie",
+        "mcert"
+      ],
+      "observed": "2026-08",
+      "observations": 403,
+      "source_released": null,
+      "source_dates": "partial",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a"
+    },
+    {
+      "ticker": "trust-residential-rental-income",
+      "title": "Rental income reported by trusts and estates",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2025-03",
+      "observations": 6,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "kiwisaver-switches",
+      "title": "Switching KiwiSaver providers",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-06",
+      "observations": 15,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "median-lower-quartile-price-gap",
+      "title": "The gap between lower-priced and mid-priced homes",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-08",
+      "observations": 560,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "wage-income-p90-band",
+      "title": "The top 10% of wage and salary earners",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-03",
+      "observations": 26,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "ird-family-trusts-rental-income",
+      "title": "Trust and estate tax returns",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2025-03",
+      "observations": 25,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "wage-income-median-band",
+      "title": "Typical annual wages and salaries",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-03",
+      "observations": 26,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "regional-median-house-prices",
+      "title": "Typical house price in the Wellington region",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-08",
+      "observations": 554,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "nz-median-house-price-quartiles",
+      "title": "Typical house sale price in New Zealand",
+      "agencies": [
+        "mcert"
+      ],
+      "observed": "2026-08",
+      "observations": 560,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "student-loan-servicing",
+      "title": "Typical student loan balance",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-06",
+      "observations": 2,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "taxable-income-by-age",
+      "title": "Typical taxable income by age",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2025-03",
+      "observations": 1,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "taxable-income-p90-band",
+      "title": "What income puts someone in the top 10%?",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2025-03",
+      "observations": 25,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "real-median-house-price",
+      "title": "What past house prices are worth today",
+      "agencies": [
+        "stats",
+        "mcert"
+      ],
+      "observed": "2026-06",
+      "observations": 186,
+      "source_released": null,
+      "source_dates": "partial",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    },
+    {
+      "ticker": "hlf-average-1-year-rate",
+      "title": "What’s the average advertised 1-year fixed mortgage rate?",
+      "agencies": [
+        "hlf"
+      ],
+      "observed": "2026-12",
+      "observations": 4,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "hlf-average-18-month-rate",
+      "title": "What’s the average advertised 18-month fixed mortgage rate?",
+      "agencies": [
+        "hlf"
+      ],
+      "observed": "2026-12",
+      "observations": 4,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "hlf-average-2-year-rate",
+      "title": "What’s the average advertised 2-year fixed mortgage rate?",
+      "agencies": [
+        "hlf"
+      ],
+      "observed": "2026-12",
+      "observations": 4,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "hlf-average-3-year-rate",
+      "title": "What’s the average advertised 3-year fixed mortgage rate?",
+      "agencies": [
+        "hlf"
+      ],
+      "observed": "2026-12",
+      "observations": 4,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "hlf-average-4-year-rate",
+      "title": "What’s the average advertised 4-year fixed mortgage rate?",
+      "agencies": [
+        "hlf"
+      ],
+      "observed": "2026-12",
+      "observations": 4,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "hlf-average-5-year-rate",
+      "title": "What’s the average advertised 5-year fixed mortgage rate?",
+      "agencies": [
+        "hlf"
+      ],
+      "observed": "2026-12",
+      "observations": 4,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "hlf-average-6-month-rate",
+      "title": "What’s the average advertised 6-month fixed mortgage rate?",
+      "agencies": [
+        "hlf"
+      ],
+      "observed": "2026-12",
+      "observations": 4,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "hlf-average-floating-rate",
+      "title": "What’s the average advertised floating mortgage rate?",
+      "agencies": [
+        "hlf"
+      ],
+      "observed": "2026-12",
+      "observations": 4,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120"
+    },
+    {
+      "ticker": "lower-quartile-deposit-history-rank",
+      "title": "Where does a lower-priced deposit sit in its history?",
+      "agencies": [
+        "stats",
+        "mcert"
+      ],
+      "observed": "2026-06",
+      "observations": 28,
+      "source_released": null,
+      "source_dates": "partial",
+      "pulse_changed": "2026-12-13",
+      "action": "Added",
+      "change_release": "ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4"
+    },
+    {
+      "ticker": "wage-income-over-100k",
+      "title": "Who earns more than $100,000 in wages?",
+      "agencies": [
+        "ird"
+      ],
+      "observed": "2026-03",
+      "observations": 26,
+      "source_released": null,
+      "source_dates": "unknown",
+      "pulse_changed": null,
+      "action": null,
+      "change_release": null
+    }
+  ]
+}

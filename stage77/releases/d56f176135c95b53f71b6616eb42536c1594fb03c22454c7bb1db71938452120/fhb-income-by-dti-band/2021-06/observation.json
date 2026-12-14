@@ -1,0 +1,39 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-income-by-dti-band/2021-06/index.html",
+  "period": "2021-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "DTINI.MPI.BB",
+    "DTINI.MPI.CB",
+    "DTINI.MPI.DB",
+    "DTINI.MPI.EB",
+    "DTINI.MPI.W1B",
+    "DTINI.MPA.BB",
+    "DTINI.MPA.CB",
+    "DTINI.MPA.DB",
+    "DTINI.MPA.EB",
+    "DTINI.MPA.W1B"
+  ],
+  "source_file": "hc41.xlsx",
+  "source_sha256": "b6f86c12c6d2bf5e15482ae439cf6fa40ec08952ab5a6c5f45f58cf0d48837e9",
+  "sources": [
+    {
+      "file": "hc41.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "b6f86c12c6d2bf5e15482ae439cf6fa40ec08952ab5a6c5f45f58cf0d48837e9",
+      "url": "https://www.rbnz.govt.nz/statistics/series/lending-and-monetary/residential-mortgage-borrower-gross-income-bgi"
+    }
+  ],
+  "statement": "Estimated overall first-home buyer gross income; reported band means supplied separately: Approximately $131,000 (June 2021).",
+  "status": "primary_metric_only",
+  "ticker": "fhb-income-by-dti-band",
+  "unit": "NZD",
+  "value": {
+    "estimate": 130508.63524382685,
+    "lower": 128392.1608315195,
+    "upper": 132657.79257479848
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "methodology_note": "Excludes child support, student loans and Small Business Cashflow Scheme loans. Coverage changed in the 2025 financial year.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/ird-overdue-tax-debt-stress/2022-06/index.html",
+  "period": "2022-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Debt by product / Total tax and entitlements debt",
+    "Debt by product / Customers with tax and entitlements debt (thousands)",
+    "Debt by age of debt / Tax and entitlements debt over 2 years"
+  ],
+  "source_file": "source-intake/evidence/590f91244e73c0cb/tax-debt-2026-d0cc6d1c03bb.xlsx",
+  "source_sha256": "d0cc6d1c03bbe002fc3fc8851ad2278c77079b7cf9b387361faa140fa73571bb",
+  "sources": [
+    {
+      "file": "source-intake/evidence/590f91244e73c0cb/tax-debt-2026-d0cc6d1c03bb.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:57.531824+00:00",
+      "sha256": "d0cc6d1c03bbe002fc3fc8851ad2278c77079b7cf9b387361faa140fa73571bb",
+      "url": "https://www.ird.govt.nz/-/media/project/ir/home/documents/about-us/tax-statistics---current/tax-debt/tax-debt-statistics/tax-debt-2026.xlsx?modified=20261029183302"
+    }
+  ],
+  "statement": "Tax and entitlements debt: $4.841 billion (June 2022).",
+  "status": "primary_metric_only",
+  "ticker": "ird-overdue-tax-debt-stress",
+  "unit": "NZD million",
+  "value": 4841.3
+}

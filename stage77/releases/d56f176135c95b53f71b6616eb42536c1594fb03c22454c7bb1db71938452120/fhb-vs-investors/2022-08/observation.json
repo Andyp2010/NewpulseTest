@@ -1,0 +1,27 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-vs-investors/2022-08/index.html",
+  "period": "2022-08",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "LVRN.MMB1.AC1",
+    "LVRN.MMB1.AN"
+  ],
+  "source_file": "hc31 (1).xlsx",
+  "source_sha256": "c96f9565161624d92f3ea80f5b7d0f99dadf1e8148d014669f7ef8513fdfd8f0",
+  "sources": [
+    {
+      "file": "hc31 (1).xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "c96f9565161624d92f3ea80f5b7d0f99dadf1e8148d014669f7ef8513fdfd8f0",
+      "url": "https://www.rbnz.govt.nz/statistics/series/lending-and-monetary/new-residential-mortgage-lending-by-borrower-type"
+    }
+  ],
+  "statement": "First-home buyer minus investor commitment value: $219.0 million (August 2022).",
+  "status": "primary_metric_only",
+  "ticker": "fhb-vs-investors",
+  "unit": "NZD million",
+  "value": 219.0
+}

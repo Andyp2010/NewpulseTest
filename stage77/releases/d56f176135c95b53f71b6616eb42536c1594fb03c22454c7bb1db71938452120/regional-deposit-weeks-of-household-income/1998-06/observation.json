@@ -1,0 +1,37 @@
+{
+  "methodology_note": "We divide 20% of each region’s June median sale price by Stats NZ’s median weekly household income in the June quarter. The survey covers households with at least one person aged 18 to 64. Income includes wages, self-employment and government transfers before tax.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/regional-deposit-weeks-of-household-income/1998-06/index.html",
+  "period": "1998-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "residential_sales",
+    "lower_quartile_sale_price",
+    "median_sale_price",
+    "upper_quartile_sale_price",
+    "INC_INC_011, HHTYPE=98, MED_INC_ALL_SOUR"
+  ],
+  "source_file": "source-intake/evidence/81653a07c1b31423/Property-and-Sales-data-download-August-2026-f01ed25fd036.xlsx",
+  "source_sha256": "f01ed25fd036ea91b940203be9502f13e8e31fcadc5eeb76645e78552924af81",
+  "sources": [
+    {
+      "file": "source-intake/evidence/81653a07c1b31423/Property-and-Sales-data-download-August-2026-f01ed25fd036.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:55.802756+00:00",
+      "sha256": "f01ed25fd036ea91b940203be9502f13e8e31fcadc5eeb76645e78552924af81",
+      "url": "https://www.hud.govt.nz/assets/Property-and-Sales-data-download-August-2026.xlsx?m=ee5f328a82e7f3685c7529df3ece6b42bf93d462"
+    },
+    {
+      "file": "statsnz-inc-011.csv",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "9b6c7afe1eeb3a035881d3e7ee06a4453936bd01f25b396f91c9b66f87c5aaee",
+      "url": "https://explore.data.stats.govt.nz/vis?df[ds]=ds-nsiws-disseminate&df[id]=INC_INC_011&df[ag]=STATSNZ&df[vs]=1.0"
+    }
+  ],
+  "statement": "Wellington region example with ten comparable regional histories: 32.5 weeks (June 1998).",
+  "status": "primary_metric_only",
+  "ticker": "regional-deposit-weeks-of-household-income",
+  "unit": "weeks",
+  "value": 32.527472527472526
+}

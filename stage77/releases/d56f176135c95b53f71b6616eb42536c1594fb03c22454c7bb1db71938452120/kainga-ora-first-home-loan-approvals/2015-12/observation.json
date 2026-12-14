@@ -1,0 +1,26 @@
+{
+  "methodology_note": "Approvals and settlements are separate events and may involve different applications. Includes Welcome Home Loans before the name change in October 2019. Eligibility and programme rules changed over time. HLF transcribed quarterly charts and tables. Where charts overlap, the most recent available chart takes precedence. The fingerprint identifies the data extract, not the PDFs.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kainga-ora-first-home-loan-approvals/2015-12/index.html",
+  "period": "2015-12",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "First Home Loans / Approvals"
+  ],
+  "source_file": "kainga-reports.json",
+  "source_sha256": "c20f8b68d800158e7b23a08a9b6768ef0d9132b3c4ff63379948a7065c3715f2",
+  "sources": [
+    {
+      "file": "kainga-reports.json",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "c20f8b68d800158e7b23a08a9b6768ef0d9132b3c4ff63379948a7065c3715f2",
+      "url": "https://www.kaingaora.govt.nz/en_NZ/publications/home-ownership-publications/home-ownership-products-report/"
+    }
+  ],
+  "statement": "First Home Loan approvals in the quarter: 475 (December 2015).",
+  "status": "primary_metric_only",
+  "ticker": "kainga-ora-first-home-loan-approvals",
+  "unit": "count",
+  "value": 475
+}

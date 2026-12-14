@@ -1,0 +1,27 @@
+{
+  "methodology_note": "Fixed panel of 15 local bank rows in the RBNZ Dashboard. We use Heartland NZ throughout, exclude Heartland and every Group row, and include Bank of Baroda, Bank of India and Rabobank. The denominator covers those rows only. Balances can change through repayments and transfers as well as new loans.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/bank-mortgage-market-share-timeline/2019-06/index.html",
+  "period": "2019-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "DBB.QIC20.P1",
+    "DBB.QIC20"
+  ],
+  "source_file": "Bank-Financial-Strength-Dashboard-Data.xlsx",
+  "source_sha256": "b826d9eb4839714d061388a8f7f7158d70958fe3470af173f9defaf099a51606",
+  "sources": [
+    {
+      "file": "Bank-Financial-Strength-Dashboard-Data.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "b826d9eb4839714d061388a8f7f7158d70958fe3470af173f9defaf099a51606",
+      "url": "https://bankdashboard.rbnz.govt.nz/summary"
+    }
+  ],
+  "statement": "ANZ share of housing lending at 15 banks: 30.67% (June 2019).",
+  "status": "primary_metric_only",
+  "ticker": "bank-mortgage-market-share-timeline",
+  "unit": "percent",
+  "value": 30.673912009585457
+}

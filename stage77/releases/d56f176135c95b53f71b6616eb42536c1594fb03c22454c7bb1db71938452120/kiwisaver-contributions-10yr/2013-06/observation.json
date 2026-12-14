@@ -1,0 +1,26 @@
+{
+  "methodology_note": "Includes voluntary payments and Crown payments including interest; not net of refunds.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-contributions-10yr/2013-06/index.html",
+  "period": "2013-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Payments to providers 1 / Total payments to providers"
+  ],
+  "source_file": "source-intake/evidence/9ba842b659d80c1b/annual-kiwisaver-stats-d0ba33a9908b.xlsx",
+  "source_sha256": "d0ba33a9908be7fdf1af4f7109a2862fc522de69676ae147db640677f7b16695",
+  "sources": [
+    {
+      "file": "source-intake/evidence/9ba842b659d80c1b/annual-kiwisaver-stats-d0ba33a9908b.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:57.940217+00:00",
+      "sha256": "d0ba33a9908be7fdf1af4f7109a2862fc522de69676ae147db640677f7b16695",
+      "url": "https://www.ird.govt.nz/-/media/project/ir/home/documents/about-us/tax-statistics---current/kiwisaver-statistics/annual-kiwisaver-statistics/annual-kiwisaver-stats.xlsx?modified=20260929221522"
+    }
+  ],
+  "statement": "Gross KiwiSaver payments to scheme providers: $3.070 billion (June 2013).",
+  "status": "primary_metric_only",
+  "ticker": "kiwisaver-contributions-10yr",
+  "unit": "NZD million",
+  "value": 3069.9
+}

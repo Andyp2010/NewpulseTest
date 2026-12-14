@@ -1,0 +1,1762 @@
+{
+  "notice": "All bubble HTML intentionally empty; not production compatible.",
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "tickers": {
+    "acc-earners-levy-cap": {
+      "as_of": "",
+      "canonical_url": "acc-earners-levy-cap/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "all-groups-cpi-inflation": {
+      "as_of": "",
+      "canonical_url": "all-groups-cpi-inflation/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "back-book-vs-new-settled-mortgage-rate": {
+      "as_of": "",
+      "canonical_url": "back-book-vs-new-settled-mortgage-rate/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "bank-mortgage-market-share-timeline": {
+      "as_of": "",
+      "canonical_url": "bank-mortgage-market-share-timeline/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "bank-mortgage-share-of-total-lending": {
+      "as_of": "",
+      "canonical_url": "bank-mortgage-share-of-total-lending/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "borrower-income": {
+      "as_of": "",
+      "canonical_url": "borrower-income/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "bridging-and-other-purpose-lending": {
+      "as_of": "",
+      "canonical_url": "bridging-and-other-purpose-lending/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "build-cost-by-type": {
+      "alias_of": "new-build-consent-cost-by-type",
+      "as_of": "",
+      "canonical_url": "new-build-consent-cost-by-type/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "build-cost-inflation": {
+      "as_of": "",
+      "canonical_url": "build-cost-inflation/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "building-consents-annual": {
+      "alias_of": "new-builds-annual",
+      "as_of": "",
+      "canonical_url": "new-builds-annual/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "building-insurance-inflation": {
+      "as_of": "",
+      "canonical_url": "building-insurance-inflation/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "business-backed-residential-mortgages": {
+      "as_of": "",
+      "canonical_url": "business-backed-residential-mortgages/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "consent-value-per-square-metre": {
+      "as_of": "",
+      "canonical_url": "consent-value-per-square-metre/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "consented-floor-area-per-dwelling": {
+      "as_of": "",
+      "canonical_url": "consented-floor-area-per-dwelling/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "consumer-loan-stress-npl": {
+      "as_of": "",
+      "canonical_url": "consumer-loan-stress-npl/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "consumer-personal-lending-stock": {
+      "as_of": "",
+      "canonical_url": "consumer-personal-lending-stock/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "contents-insurance-inflation": {
+      "as_of": "",
+      "canonical_url": "contents-insurance-inflation/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "council-deposit-benchmarks": {
+      "as_of": "",
+      "canonical_url": "council-deposit-benchmarks/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "credit-card-balances-interest-share": {
+      "as_of": "",
+      "canonical_url": "credit-card-balances-interest-share/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "credit-card-limits-servicing-impact": {
+      "as_of": "",
+      "canonical_url": "credit-card-limits-servicing-impact/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "deposit-to-household-income": {
+      "as_of": "",
+      "canonical_url": "deposit-to-household-income/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "dti-headroom": {
+      "as_of": "",
+      "canonical_url": "dti-headroom/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "equity-topup-demand": {
+      "as_of": "",
+      "canonical_url": "equity-topup-demand/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "equivalised-household-income-family-size": {
+      "as_of": "",
+      "canonical_url": "equivalised-household-income-family-size/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "existing-mortgage-stock-lvr-refix": {
+      "as_of": "",
+      "canonical_url": "existing-mortgage-stock-lvr-refix/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-20-deposit-club": {
+      "as_of": "",
+      "canonical_url": "fhb-20-deposit-club/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-annual-milestone": {
+      "as_of": "",
+      "canonical_url": "fhb-annual-milestone/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-average-loan-size": {
+      "as_of": "",
+      "canonical_url": "fhb-average-loan-size/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-bank-lvr-priority": {
+      "as_of": "",
+      "canonical_url": "fhb-bank-lvr-priority/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-borrower-income": {
+      "alias_of": "borrower-income",
+      "as_of": "",
+      "canonical_url": "borrower-income/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-dti-above-6x": {
+      "alias_of": "dti-headroom",
+      "as_of": "",
+      "canonical_url": "dti-headroom/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-dti-headroom": {
+      "alias_of": "dti-headroom",
+      "as_of": "",
+      "canonical_url": "dti-headroom/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-income-akl-vs-nz": {
+      "alias_of": "fhb-income-by-dti-band",
+      "as_of": "",
+      "canonical_url": "fhb-income-by-dti-band/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "review_required"
+    },
+    "fhb-income-by-dti-band": {
+      "as_of": "",
+      "canonical_url": "fhb-income-by-dti-band/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-lending-share": {
+      "alias_of": "fhb-share",
+      "as_of": "",
+      "canonical_url": "fhb-share/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-loan-size-gap": {
+      "as_of": "",
+      "canonical_url": "fhb-loan-size-gap/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-low-deposit": {
+      "as_of": "",
+      "canonical_url": "fhb-low-deposit/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-low-deposit-share": {
+      "alias_of": "fhb-low-deposit",
+      "as_of": "",
+      "canonical_url": "fhb-low-deposit/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-monthly-lending-volume": {
+      "as_of": "",
+      "canonical_url": "fhb-monthly-lending-volume/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-monthly-volume": {
+      "alias_of": "fhb-monthly-lending-volume",
+      "as_of": "",
+      "canonical_url": "fhb-monthly-lending-volume/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-regional-kiwisaver": {
+      "as_of": "",
+      "canonical_url": "fhb-regional-kiwisaver/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-share": {
+      "as_of": "",
+      "canonical_url": "fhb-share/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-typical-dti": {
+      "as_of": "",
+      "canonical_url": "fhb-typical-dti/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-typical-income": {
+      "as_of": "",
+      "canonical_url": "fhb-typical-income/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-typical-loan-size": {
+      "alias_of": "fhb-average-loan-size",
+      "as_of": "",
+      "canonical_url": "fhb-average-loan-size/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fhb-vs-investors": {
+      "as_of": "",
+      "canonical_url": "fhb-vs-investors/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "fixed-vs-floating-rate-mix": {
+      "as_of": "",
+      "canonical_url": "fixed-vs-floating-rate-mix/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "gross-rental-yield-by-council": {
+      "as_of": "",
+      "canonical_url": "gross-rental-yield-by-council/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "health-insurance-inflation": {
+      "as_of": "",
+      "canonical_url": "health-insurance-inflation/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "hlf-average-1-year-rate": {
+      "as_of": "",
+      "canonical_url": "hlf-average-1-year-rate/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "hlf-average-18-month-rate": {
+      "as_of": "",
+      "canonical_url": "hlf-average-18-month-rate/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "hlf-average-2-year-rate": {
+      "as_of": "",
+      "canonical_url": "hlf-average-2-year-rate/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "hlf-average-3-year-rate": {
+      "as_of": "",
+      "canonical_url": "hlf-average-3-year-rate/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "hlf-average-4-year-rate": {
+      "as_of": "",
+      "canonical_url": "hlf-average-4-year-rate/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "hlf-average-5-year-rate": {
+      "as_of": "",
+      "canonical_url": "hlf-average-5-year-rate/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "hlf-average-6-month-rate": {
+      "as_of": "",
+      "canonical_url": "hlf-average-6-month-rate/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "hlf-average-floating-rate": {
+      "as_of": "",
+      "canonical_url": "hlf-average-floating-rate/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "hlpi-household-living-costs-interest": {
+      "as_of": "",
+      "canonical_url": "hlpi-household-living-costs-interest/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "house-price-vs-wage-growth": {
+      "as_of": "",
+      "canonical_url": "house-price-vs-wage-growth/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "household-debt-servicing-burden": {
+      "as_of": "",
+      "canonical_url": "household-debt-servicing-burden/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "household-housing-cost-burden": {
+      "as_of": "",
+      "canonical_url": "household-housing-cost-burden/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "household-housing-cost-over-30-percent": {
+      "as_of": "",
+      "canonical_url": "household-housing-cost-over-30-percent/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "household-living-costs-by-income": {
+      "as_of": "",
+      "canonical_url": "household-living-costs-by-income/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "household-median-gross-income": {
+      "as_of": "",
+      "canonical_url": "household-median-gross-income/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "household-net-worth-mean": {
+      "as_of": "",
+      "canonical_url": "household-net-worth-mean/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "household-vs-individual-income-benchmarks": {
+      "alias_of": "individual-income-by-source-benchmarks",
+      "as_of": "",
+      "canonical_url": "individual-income-by-source-benchmarks/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "review_required"
+    },
+    "hpi-low-vs-high-value-tiers": {
+      "as_of": "",
+      "canonical_url": "hpi-low-vs-high-value-tiers/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "individual-income-by-source-benchmarks": {
+      "as_of": "",
+      "canonical_url": "individual-income-by-source-benchmarks/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "insurance-claims-trends": {
+      "as_of": "",
+      "canonical_url": "insurance-claims-trends/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "not_migrated"
+    },
+    "insurer-loss-ratios": {
+      "as_of": "",
+      "canonical_url": "insurer-loss-ratios/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "not_migrated"
+    },
+    "interest-only": {
+      "as_of": "",
+      "canonical_url": "interest-only/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "interest-only-share": {
+      "alias_of": "interest-only",
+      "as_of": "",
+      "canonical_url": "interest-only/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "investor-average-loan-size": {
+      "as_of": "",
+      "canonical_url": "investor-average-loan-size/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "investor-equity-tiers": {
+      "as_of": "",
+      "canonical_url": "investor-equity-tiers/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "investor-high-dti-share": {
+      "as_of": "",
+      "canonical_url": "investor-high-dti-share/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "investor-lending-share": {
+      "alias_of": "investors",
+      "as_of": "",
+      "canonical_url": "investors/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "investor-low-deposit": {
+      "as_of": "",
+      "canonical_url": "investor-low-deposit/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "investor-new-build-lvr": {
+      "as_of": "",
+      "canonical_url": "investor-new-build-lvr/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "investors": {
+      "as_of": "",
+      "canonical_url": "investors/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "ird-family-trusts-rental-income": {
+      "as_of": "",
+      "canonical_url": "ird-family-trusts-rental-income/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "ird-individual-taxable-income-percentiles": {
+      "as_of": "",
+      "canonical_url": "ird-individual-taxable-income-percentiles/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "ird-overdue-tax-debt-stress": {
+      "as_of": "",
+      "canonical_url": "ird-overdue-tax-debt-stress/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "ird-paye-wage-vs-self-employed-income": {
+      "as_of": "",
+      "canonical_url": "ird-paye-wage-vs-self-employed-income/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kainga-ora-first-home-loan-approvals": {
+      "as_of": "",
+      "canonical_url": "kainga-ora-first-home-loan-approvals/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kainga-ora-first-home-loan-regional": {
+      "as_of": "",
+      "canonical_url": "kainga-ora-first-home-loan-regional/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kainga-ora-second-chance-kiwisaver-approvals": {
+      "as_of": "",
+      "canonical_url": "kainga-ora-second-chance-kiwisaver-approvals/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kainga-ora-underwritten-loan-book": {
+      "as_of": "",
+      "canonical_url": "kainga-ora-underwritten-loan-book/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-average-balance": {
+      "alias_of": "kiwisaver-total-fum-balance",
+      "as_of": "",
+      "canonical_url": "kiwisaver-total-fum-balance/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-contribution-rate-mix": {
+      "as_of": "",
+      "canonical_url": "kiwisaver-contribution-rate-mix/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-contributions-10yr": {
+      "as_of": "",
+      "canonical_url": "kiwisaver-contributions-10yr/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-default-vs-active": {
+      "as_of": "",
+      "canonical_url": "kiwisaver-default-vs-active/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-first-home": {
+      "as_of": "",
+      "canonical_url": "kiwisaver-first-home/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-first-home-mean": {
+      "as_of": "",
+      "canonical_url": "kiwisaver-first-home-mean/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-first-home-quarterly-trend": {
+      "as_of": "",
+      "canonical_url": "kiwisaver-first-home-quarterly-trend/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-first-home-withdrawals": {
+      "alias_of": "kiwisaver-first-home",
+      "as_of": "",
+      "canonical_url": "kiwisaver-first-home/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-hardship-by-region": {
+      "as_of": "",
+      "canonical_url": "kiwisaver-hardship-by-region/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-hardship-mean": {
+      "as_of": "",
+      "canonical_url": "kiwisaver-hardship-mean/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-hardship-withdrawals": {
+      "as_of": "",
+      "canonical_url": "kiwisaver-hardship-withdrawals/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-member-demographics-age-income": {
+      "as_of": "",
+      "canonical_url": "kiwisaver-member-demographics-age-income/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-overseas-asset-share": {
+      "as_of": "",
+      "canonical_url": "kiwisaver-overseas-asset-share/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-provider-switches": {
+      "alias_of": "kiwisaver-switches",
+      "as_of": "",
+      "canonical_url": "kiwisaver-switches/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-savings-suspensions": {
+      "as_of": "",
+      "canonical_url": "kiwisaver-savings-suspensions/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-switches": {
+      "as_of": "",
+      "canonical_url": "kiwisaver-switches/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "kiwisaver-total-fum-balance": {
+      "as_of": "",
+      "canonical_url": "kiwisaver-total-fum-balance/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "life-insurance-inflation": {
+      "as_of": "",
+      "canonical_url": "life-insurance-inflation/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "low-equity-margin-penalty-spread": {
+      "as_of": "",
+      "canonical_url": "low-equity-margin-penalty-spread/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "lower-quartile-deposit-benchmarks": {
+      "as_of": "",
+      "canonical_url": "lower-quartile-deposit-benchmarks/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "lower-quartile-deposit-history-rank": {
+      "as_of": "",
+      "canonical_url": "lower-quartile-deposit-history-rank/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "lower-quartile-deposit-weeks-of-pay": {
+      "as_of": "",
+      "canonical_url": "lower-quartile-deposit-weeks-of-pay/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "mcert-house-price-index-yoy": {
+      "as_of": "",
+      "canonical_url": "mcert-house-price-index-yoy/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "median-lower-quartile-price-gap": {
+      "as_of": "",
+      "canonical_url": "median-lower-quartile-price-gap/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "median-price-to-household-income": {
+      "as_of": "",
+      "canonical_url": "median-price-to-household-income/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "median-rent-nz": {
+      "alias_of": "rent-yield-pulse",
+      "as_of": "",
+      "canonical_url": "rent-yield-pulse/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "mortgage-excess-repayments": {
+      "as_of": "",
+      "canonical_url": "mortgage-excess-repayments/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "mortgage-market-share-timeline": {
+      "as_of": "",
+      "canonical_url": "mortgage-market-share-timeline/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "mortgage-non-performing-arrears": {
+      "as_of": "",
+      "canonical_url": "mortgage-non-performing-arrears/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "mortgage-revolving-credit-balances": {
+      "as_of": "",
+      "canonical_url": "mortgage-revolving-credit-balances/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "mover-average-loan-size": {
+      "as_of": "",
+      "canonical_url": "mover-average-loan-size/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "mover-low-equity": {
+      "as_of": "",
+      "canonical_url": "mover-low-equity/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "msd-housing-register": {
+      "as_of": "",
+      "canonical_url": "msd-housing-register/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "multi-unit-consent-share": {
+      "as_of": "",
+      "canonical_url": "multi-unit-consent-share/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "natural-hazard-claims": {
+      "as_of": "",
+      "canonical_url": "natural-hazard-claims/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "net-worth-by-age-and-tenure": {
+      "as_of": "",
+      "canonical_url": "net-worth-by-age-and-tenure/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "new-build-consent-cost-by-type": {
+      "as_of": "",
+      "canonical_url": "new-build-consent-cost-by-type/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "new-build-lvr-exemption-flow": {
+      "as_of": "",
+      "canonical_url": "new-build-lvr-exemption-flow/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "new-builds-annual": {
+      "as_of": "",
+      "canonical_url": "new-builds-annual/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "new-dwelling-consent-value": {
+      "as_of": "",
+      "canonical_url": "new-dwelling-consent-value/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "new-dwelling-consents-monthly": {
+      "as_of": "",
+      "canonical_url": "new-dwelling-consents-monthly/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "new-rent-to-weekly-pay": {
+      "as_of": "",
+      "canonical_url": "new-rent-to-weekly-pay/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "nz-deposit-affordability-change": {
+      "as_of": "",
+      "canonical_url": "nz-deposit-affordability-change/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "nz-deposit-benchmarks": {
+      "as_of": "",
+      "canonical_url": "nz-deposit-benchmarks/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "nz-employed-people": {
+      "as_of": "",
+      "canonical_url": "nz-employed-people/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "nz-employment-and-wage-growth": {
+      "as_of": "",
+      "canonical_url": "nz-employment-and-wage-growth/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "nz-median-house-price-quartiles": {
+      "as_of": "",
+      "canonical_url": "nz-median-house-price-quartiles/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "nz-monthly-property-sales-volume": {
+      "as_of": "",
+      "canonical_url": "nz-monthly-property-sales-volume/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "nz-mortgage-affordability-change": {
+      "as_of": "",
+      "canonical_url": "nz-mortgage-affordability-change/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "nz-owned-vs-big4-mortgage-share": {
+      "as_of": "",
+      "canonical_url": "nz-owned-vs-big4-mortgage-share/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "nz-rent-affordability-change": {
+      "as_of": "",
+      "canonical_url": "nz-rent-affordability-change/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "nz-rental-bonds-lodged": {
+      "as_of": "",
+      "canonical_url": "nz-rental-bonds-lodged/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "nz-underutilisation-rate": {
+      "as_of": "",
+      "canonical_url": "nz-underutilisation-rate/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "nz-unemployment-rate": {
+      "as_of": "",
+      "canonical_url": "nz-unemployment-rate/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "owner-equity-buffer": {
+      "as_of": "",
+      "canonical_url": "owner-equity-buffer/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "property-purchase-share-of-lending": {
+      "as_of": "",
+      "canonical_url": "property-purchase-share-of-lending/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "property-rates-and-services-inflation": {
+      "as_of": "",
+      "canonical_url": "property-rates-and-services-inflation/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "real-gross-household-income": {
+      "as_of": "",
+      "canonical_url": "real-gross-household-income/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "real-house-price-growth": {
+      "as_of": "",
+      "canonical_url": "real-house-price-growth/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "real-house-price-index": {
+      "as_of": "",
+      "canonical_url": "real-house-price-index/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "real-household-net-worth": {
+      "as_of": "",
+      "canonical_url": "real-household-net-worth/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "real-median-house-price": {
+      "as_of": "",
+      "canonical_url": "real-median-house-price/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "real-wage-rate-growth": {
+      "as_of": "",
+      "canonical_url": "real-wage-rate-growth/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "refinance": {
+      "as_of": "",
+      "canonical_url": "refinance/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "refinance-share": {
+      "alias_of": "refinance",
+      "as_of": "",
+      "canonical_url": "refinance/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "refixing-rate-sensitivity": {
+      "as_of": "",
+      "canonical_url": "refixing-rate-sensitivity/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "regional-building-consents": {
+      "as_of": "",
+      "canonical_url": "regional-building-consents/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "regional-deposit-benchmarks": {
+      "as_of": "",
+      "canonical_url": "regional-deposit-benchmarks/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "regional-deposit-weeks-of-household-income": {
+      "as_of": "",
+      "canonical_url": "regional-deposit-weeks-of-household-income/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "regional-household-net-worth": {
+      "as_of": "",
+      "canonical_url": "regional-household-net-worth/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "regional-median-house-prices": {
+      "as_of": "",
+      "canonical_url": "regional-median-house-prices/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "regional-net-worth-benchmarks": {
+      "as_of": "",
+      "canonical_url": "regional-net-worth-benchmarks/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "not_migrated"
+    },
+    "rent-long-term-growth": {
+      "as_of": "",
+      "canonical_url": "rent-long-term-growth/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "rent-quartile-spread": {
+      "as_of": "",
+      "canonical_url": "rent-quartile-spread/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "rent-vs-mortgage-interest-outgoings": {
+      "as_of": "",
+      "canonical_url": "rent-vs-mortgage-interest-outgoings/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "rent-yield-pulse": {
+      "as_of": "",
+      "canonical_url": "rent-yield-pulse/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "rental-bonds-supply": {
+      "as_of": "",
+      "canonical_url": "rental-bonds-supply/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "rental-turnover-net-stock": {
+      "as_of": "",
+      "canonical_url": "rental-turnover-net-stock/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "repayment-vs-new-rent": {
+      "as_of": "",
+      "canonical_url": "repayment-vs-new-rent/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "sales-composition-by-value-quartile": {
+      "as_of": "",
+      "canonical_url": "sales-composition-by-value-quartile/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "not_migrated"
+    },
+    "settled-rates": {
+      "as_of": "",
+      "canonical_url": "settled-rates/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "standalone-vs-retirement-apartments": {
+      "as_of": "",
+      "canonical_url": "standalone-vs-retirement-apartments/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "student-loan-servicing": {
+      "as_of": "",
+      "canonical_url": "student-loan-servicing/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "taxable-income-by-age": {
+      "as_of": "",
+      "canonical_url": "taxable-income-by-age/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "taxable-income-mean": {
+      "as_of": "",
+      "canonical_url": "taxable-income-mean/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "taxable-income-over-100k": {
+      "as_of": "",
+      "canonical_url": "taxable-income-over-100k/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "taxable-income-p90-band": {
+      "as_of": "",
+      "canonical_url": "taxable-income-p90-band/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "tla-council-house-price-benchmarks": {
+      "as_of": "",
+      "canonical_url": "tla-council-house-price-benchmarks/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "tla-council-rent-benchmarks": {
+      "as_of": "",
+      "canonical_url": "tla-council-rent-benchmarks/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "top-up-share": {
+      "alias_of": "top-ups",
+      "as_of": "",
+      "canonical_url": "top-ups/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "top-ups": {
+      "as_of": "",
+      "canonical_url": "top-ups/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "total-housing-debt-stock": {
+      "as_of": "",
+      "canonical_url": "total-housing-debt-stock/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "townhouse-share": {
+      "as_of": "",
+      "canonical_url": "townhouse-share/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "trust-residential-rental-income": {
+      "as_of": "",
+      "canonical_url": "trust-residential-rental-income/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "upper-lower-quartile-price-ratio": {
+      "as_of": "",
+      "canonical_url": "upper-lower-quartile-price-ratio/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "vehicle-insurance-inflation": {
+      "as_of": "",
+      "canonical_url": "vehicle-insurance-inflation/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "wage-adjusted-house-price-index": {
+      "as_of": "",
+      "canonical_url": "wage-adjusted-house-price-index/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "wage-income-mean": {
+      "as_of": "",
+      "canonical_url": "wage-income-mean/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "wage-income-median-band": {
+      "as_of": "",
+      "canonical_url": "wage-income-median-band/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "wage-income-over-100k": {
+      "as_of": "",
+      "canonical_url": "wage-income-over-100k/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "wage-income-p90-band": {
+      "as_of": "",
+      "canonical_url": "wage-income-p90-band/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "wellington-deposit-affordability-change": {
+      "as_of": "",
+      "canonical_url": "wellington-deposit-affordability-change/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "wellington-mortgage-affordability-change": {
+      "as_of": "",
+      "canonical_url": "wellington-mortgage-affordability-change/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "wellington-rent-affordability-change": {
+      "as_of": "",
+      "canonical_url": "wellington-rent-affordability-change/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "wellington-rental-bonds-lodged": {
+      "as_of": "",
+      "canonical_url": "wellington-rental-bonds-lodged/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    },
+    "working-for-families-income-support": {
+      "as_of": "",
+      "canonical_url": "working-for-families-income-support/",
+      "chip": "Preview only",
+      "html": "",
+      "max_age_days": 0,
+      "source_html": "",
+      "status": "primary_metric_only"
+    }
+  }
+}

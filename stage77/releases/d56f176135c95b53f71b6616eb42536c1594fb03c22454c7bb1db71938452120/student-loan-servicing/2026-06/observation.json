@@ -1,0 +1,26 @@
+{
+  "methodology_note": "Two June observations in IRD’s commentary. Includes unpaid principal, penalties, interest and fees. Not a repayment amount or a balance at graduation.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/student-loan-servicing/2026-06/index.html",
+  "period": "2026-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Median student loan balance / all borrowers"
+  ],
+  "source_file": "source-intake/evidence/43dac0302d8c8877/statistics-on-student-loan-balances-69f57c310eb4.html",
+  "source_sha256": "69f57c310eb445b7d7b9840b5aa38882726f89f3f15c72db2c01fdec2daecaa6",
+  "sources": [
+    {
+      "file": "source-intake/evidence/43dac0302d8c8877/statistics-on-student-loan-balances-69f57c310eb4.html",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:59.482267+00:00",
+      "sha256": "69f57c310eb445b7d7b9840b5aa38882726f89f3f15c72db2c01fdec2daecaa6",
+      "url": "https://www.ird.govt.nz/about-us/tax-statistics/statistics-on-the-student-loan-scheme/statistics-on-student-loan-balances"
+    }
+  ],
+  "statement": "Median outstanding student loan balance for all borrowers: $18,301 (June 2026).",
+  "status": "primary_metric_only",
+  "ticker": "student-loan-servicing",
+  "unit": "NZD",
+  "value": 18301
+}

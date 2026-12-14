@@ -1,0 +1,34 @@
+{
+  "methodology_note": "Nominal amount multiplied by the reference quarter all-groups CPI divided by CPI in the observation quarter. No interpolation. June survey figures use June-quarter CPI as a proxy. Survey estimates are subject to sampling error.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/real-gross-household-income/2018-06/index.html",
+  "period": "2018-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Table 3 / Household gross income(2) / Median annual household income",
+    "CPIQ.SE9A"
+  ],
+  "source_file": "pulse-source-evidence-v2.zip",
+  "source_sha256": "7f4b5f6079b8c3faae5de850658a5fa738794858964d5cd771d49ad9b9d66936",
+  "sources": [
+    {
+      "file": "8b1f51e08e1002f6168e89f0d3e21f00d802cf3a6e492a8c16d1c8884eb08365.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T04:12:26.827229+00:00",
+      "sha256": "8b1f51e08e1002f6168e89f0d3e21f00d802cf3a6e492a8c16d1c8884eb08365",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Household-income-and-housing-cost-statistics/Household-income-and-housing-cost-statistics-Year-ended-June-2025/Download-data/household-income-and-housing-cost-statistics-year-ended-june-2025-corrected.xlsx"
+    },
+    {
+      "file": "source-intake/evidence/d315774dfa4c636d/consumers-price-index-september-2026-quarter-index-numbers-89d272e1139e.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:55.099144+00:00",
+      "sha256": "89d272e1139e66f0626e6016806aaa76b10359330a36d2ac409b9954a7c1c5cf",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Consumers-price-index/Consumers-price-index-September-2026-quarter/Download-data/consumers-price-index-september-2026-quarter-index-numbers.csv"
+    }
+  ],
+  "statement": "Median gross household income in 2026-09 quarter dollars: $106,961 (June 2018).",
+  "status": "primary_metric_only",
+  "ticker": "real-gross-household-income",
+  "unit": "NZD",
+  "value": 106961.42660098521
+}

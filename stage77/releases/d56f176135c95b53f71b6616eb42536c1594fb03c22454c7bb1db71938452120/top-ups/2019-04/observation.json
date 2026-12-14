@@ -1,0 +1,27 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/top-ups/2019-04/index.html",
+  "period": "2019-04",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "LVRN.MMB2.AZB",
+    "LVRN.MMB2.AZA"
+  ],
+  "source_file": "hc33.xlsx",
+  "source_sha256": "cf5f8ca79f7c855934c3d0a7de6d69c300acf563021afe3c0d3dd7fb8244612a",
+  "sources": [
+    {
+      "file": "hc33.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "cf5f8ca79f7c855934c3d0a7de6d69c300acf563021afe3c0d3dd7fb8244612a",
+      "url": "https://www.rbnz.govt.nz/statistics/series/lending-and-monetary/new-residential-mortgage-lending-by-purpose"
+    }
+  ],
+  "statement": "Top-up share of reported purpose counts: 54.36% (April 2019).",
+  "status": "primary_metric_only",
+  "ticker": "top-ups",
+  "unit": "percent",
+  "value": 54.356413166855845
+}

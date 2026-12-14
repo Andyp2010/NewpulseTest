@@ -1,0 +1,34 @@
+{
+  "methodology_note": "Before 2016-12 the RBNZ long-run series is used. Fixed divided by total fully secured lending.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fixed-vs-floating-rate-mix/2016-10/index.html",
+  "period": "2016-10",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "BSRA.MAM1A4.MY",
+    "BSRA.MAM1A4.A"
+  ],
+  "source_file": "hs33.xlsx",
+  "source_sha256": "ab51f9ed28efcf9e677f233dda6ac62540a652a6c0fce8d4d2ed25777d77dd0d",
+  "sources": [
+    {
+      "file": "hs33.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "ab51f9ed28efcf9e677f233dda6ac62540a652a6c0fce8d4d2ed25777d77dd0d",
+      "url": "https://www.rbnz.govt.nz/statistics/series/registered-banks/banks-assets-loans-fully-secured-by-residential-mortgage"
+    },
+    {
+      "file": "hs33-long-run.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "2b789209cfea76240f509131f3ff39454bd01da19505d6cc3f4bbd10fbd52f96",
+      "url": "https://www.rbnz.govt.nz/statistics/series/registered-banks/banks-assets-loans-fully-secured-by-residential-mortgage"
+    }
+  ],
+  "statement": "Fixed share of residentially secured registered-bank lending: 76.87% (October 2016).",
+  "status": "primary_metric_only",
+  "ticker": "fixed-vs-floating-rate-mix",
+  "unit": "percent",
+  "value": 76.87170898256703
+}

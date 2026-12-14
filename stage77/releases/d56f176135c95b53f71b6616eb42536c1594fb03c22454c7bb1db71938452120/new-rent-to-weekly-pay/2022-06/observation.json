@@ -1,0 +1,43 @@
+{
+  "methodology_note": "June’s national median weekly rent for new private tenancies is divided by the June quarter’s median weekly earnings before tax for wage and salary earners. We compare two national medians. No household incomes are matched to individual tenancies.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/new-rent-to-weekly-pay/2022-06/index.html",
+  "period": "2022-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Median Rent / ALL",
+    "Median weekly earnings from wages and salaries by sex / Total",
+    "Median weekly income from all sources collected",
+    "Key facts / median weekly income from self-employment"
+  ],
+  "source_file": "tenancy/region.csv",
+  "source_sha256": "0e1c08b199acd4421fa1990584967d6ae8af38060a293581d332d9a4734f9801",
+  "sources": [
+    {
+      "file": "tenancy/region.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T22:08:22.186608+00:00",
+      "sha256": "0e1c08b199acd4421fa1990584967d6ae8af38060a293581d332d9a4734f9801",
+      "url": "https://www.tenancy.govt.nz/about-tenancy-services/data-and-statistics/rental-bond-data/"
+    },
+    {
+      "file": "tenancy/tla.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T22:08:22.182608+00:00",
+      "sha256": "789bb20da1fd3378b5b2cbe68fe8e9cf376c8270d39068f3fba12dfb986e843f",
+      "url": "https://www.tenancy.govt.nz/about-tenancy-services/data-and-statistics/rental-bond-data/"
+    },
+    {
+      "file": "source-intake/evidence/d4cb74ff5f5b2abf/labour-market-statistics-income-june-2026-quarter-d7f66345d10d.html",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:56.678015+00:00",
+      "sha256": "d7f66345d10d12bbcc4ae2ca71db19c993d04ba881cd1456a28792337f77d40f",
+      "url": "https://www.stats.govt.nz/information-releases/labour-market-statistics-income-june-2026-quarter/"
+    }
+  ],
+  "statement": "National median weekly rent on new tenancies as a share of one median gross weekly wage: 44.58% (June 2022).",
+  "status": "primary_metric_only",
+  "ticker": "new-rent-to-weekly-pay",
+  "unit": "percent of income",
+  "value": 44.575273338940285
+}

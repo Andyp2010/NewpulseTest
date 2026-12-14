@@ -1,0 +1,34 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/low-equity-margin-penalty-spread/2018-12/index.html",
+  "period": "2018-12",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "MTGE.MBI.T09",
+    "1 year"
+  ],
+  "source_file": "hb20 (1).xlsx",
+  "source_sha256": "16c47ee29361980ba9292c59a3c030b0c4737bfaad3d3b566b1881bec8c35d61",
+  "sources": [
+    {
+      "file": "hb20 (1).xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "16c47ee29361980ba9292c59a3c030b0c4737bfaad3d3b566b1881bec8c35d61",
+      "url": "https://www.rbnz.govt.nz/statistics/series/exchange-and-interest-rates/new-residential-mortgage-standard-interest-rates"
+    },
+    {
+      "file": "New residential mortgage special interest rates - B21.csv",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "910422748b48eab7fee8d40a8d0d9beed651b0afff70c2f2a53fccba181c2281",
+      "url": "https://www.rbnz.govt.nz/statistics/series/exchange-and-interest-rates/new-residential-mortgage-special-interest-rates"
+    }
+  ],
+  "statement": "Advertised one-year standard minus special mortgage rate: 0.66 percentage points (December 2018).",
+  "status": "primary_metric_only",
+  "ticker": "low-equity-margin-penalty-spread",
+  "unit": "percentage points",
+  "value": 0.66
+}

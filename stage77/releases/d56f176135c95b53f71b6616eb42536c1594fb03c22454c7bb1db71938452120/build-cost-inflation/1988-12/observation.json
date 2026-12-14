@@ -1,0 +1,27 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/build-cost-inflation/1988-12/index.html",
+  "period": "1988-12",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "CPIQ.SE904201",
+    "CPIQ.SE9A"
+  ],
+  "source_file": "source-intake/evidence/d315774dfa4c636d/consumers-price-index-september-2026-quarter-index-numbers-89d272e1139e.csv",
+  "source_sha256": "89d272e1139e66f0626e6016806aaa76b10359330a36d2ac409b9954a7c1c5cf",
+  "sources": [
+    {
+      "file": "source-intake/evidence/d315774dfa4c636d/consumers-price-index-september-2026-quarter-index-numbers-89d272e1139e.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:55.099144+00:00",
+      "sha256": "89d272e1139e66f0626e6016806aaa76b10359330a36d2ac409b9954a7c1c5cf",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Consumers-price-index/Consumers-price-index-September-2026-quarter/Download-data/consumers-price-index-september-2026-quarter-index-numbers.csv"
+    }
+  ],
+  "statement": "Purchase of housing CPI annual change: 6.01% (December 1988).",
+  "status": "primary_metric_only",
+  "ticker": "build-cost-inflation",
+  "unit": "annual percent change",
+  "value": 6.005056864679337
+}

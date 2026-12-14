@@ -1,0 +1,27 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/credit-card-balances-interest-share/2004-12/index.html",
+  "period": "2004-12",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "CRCD.MOA21",
+    "CRCD.MOA20"
+  ],
+  "source_file": "hc12-daily-average-balances (1).xlsx",
+  "source_sha256": "d29edcfac5a428822ef74a631f8db06793b1a81ba95978b305d387137d8f1323",
+  "sources": [
+    {
+      "file": "hc12-daily-average-balances (1).xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "d29edcfac5a428822ef74a631f8db06793b1a81ba95978b305d387137d8f1323",
+      "url": "https://www.rbnz.govt.nz/statistics/series/lending-and-monetary/credit-card-balances"
+    }
+  ],
+  "statement": "Interest-bearing share of daily average personal credit card advances: 68.87% (December 2004).",
+  "status": "primary_metric_only",
+  "ticker": "credit-card-balances-interest-share",
+  "unit": "percent",
+  "value": 68.87433895744145
+}

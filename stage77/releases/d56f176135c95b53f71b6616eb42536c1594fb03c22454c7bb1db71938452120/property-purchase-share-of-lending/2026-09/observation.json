@@ -1,0 +1,27 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/property-purchase-share-of-lending/2026-09/index.html",
+  "period": "2026-09",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "LVRN.MMB1.AZC",
+    "LVRN.MMB1.AZA"
+  ],
+  "source_file": "hc33.xlsx",
+  "source_sha256": "cf5f8ca79f7c855934c3d0a7de6d69c300acf563021afe3c0d3dd7fb8244612a",
+  "sources": [
+    {
+      "file": "hc33.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "cf5f8ca79f7c855934c3d0a7de6d69c300acf563021afe3c0d3dd7fb8244612a",
+      "url": "https://www.rbnz.govt.nz/statistics/series/lending-and-monetary/new-residential-mortgage-lending-by-purpose"
+    }
+  ],
+  "statement": "Property-purchase share of commitment value: 59.31% (September 2026).",
+  "status": "primary_metric_only",
+  "ticker": "property-purchase-share-of-lending",
+  "unit": "percent",
+  "value": 59.31235895393602
+}

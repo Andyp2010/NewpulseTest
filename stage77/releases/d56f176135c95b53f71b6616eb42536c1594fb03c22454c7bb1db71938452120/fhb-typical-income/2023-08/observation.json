@@ -1,0 +1,39 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-typical-income/2023-08/index.html",
+  "period": "2023-08",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "DTINI.MPI.BB",
+    "DTINI.MPI.CB",
+    "DTINI.MPI.DB",
+    "DTINI.MPI.EB",
+    "DTINI.MPI.W1B",
+    "DTINI.MPA.BB",
+    "DTINI.MPA.CB",
+    "DTINI.MPA.DB",
+    "DTINI.MPA.EB",
+    "DTINI.MPA.W1B"
+  ],
+  "source_file": "hc41.xlsx",
+  "source_sha256": "b6f86c12c6d2bf5e15482ae439cf6fa40ec08952ab5a6c5f45f58cf0d48837e9",
+  "sources": [
+    {
+      "file": "hc41.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "b6f86c12c6d2bf5e15482ae439cf6fa40ec08952ab5a6c5f45f58cf0d48837e9",
+      "url": "https://www.rbnz.govt.nz/statistics/series/lending-and-monetary/residential-mortgage-borrower-gross-income-bgi"
+    }
+  ],
+  "statement": "Estimated mean first-home buyer gross income from rounded reported bands: Approximately $149,000 (August 2023).",
+  "status": "primary_metric_only",
+  "ticker": "fhb-typical-income",
+  "unit": "NZD",
+  "value": {
+    "estimate": 148746.80027295143,
+    "lower": 146206.1682666984,
+    "upper": 151329.98778802177
+  }
+}

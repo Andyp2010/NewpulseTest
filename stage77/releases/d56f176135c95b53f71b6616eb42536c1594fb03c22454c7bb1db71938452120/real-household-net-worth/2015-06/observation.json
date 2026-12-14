@@ -1,0 +1,35 @@
+{
+  "methodology_note": "Nominal amount multiplied by the reference quarter all-groups CPI divided by CPI in the observation quarter. No interpolation. June survey figures use June-quarter CPI as a proxy. Survey estimates are subject to sampling error.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/real-household-net-worth/2015-06/index.html",
+  "period": "2015-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Table 5.01 / Total(11) / Median ($000s)",
+    "Table 5.01 / Tenure of household / Median ($000s)",
+    "CPIQ.SE9A"
+  ],
+  "source_file": "pulse-source-evidence-v2.zip",
+  "source_sha256": "7f4b5f6079b8c3faae5de850658a5fa738794858964d5cd771d49ad9b9d66936",
+  "sources": [
+    {
+      "file": "2fb942322e5131824a15007e7b0742c4f8220822c7e8f9adee83bae154913f9e.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T04:12:37.656663+00:00",
+      "sha256": "2fb942322e5131824a15007e7b0742c4f8220822c7e8f9adee83bae154913f9e",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Household-net-worth-statistics/Household-net-worth-statistics-Year-ended-June-2024/Download-data/household-net-worth-statistics-year-ended-june-2024.xlsx"
+    },
+    {
+      "file": "source-intake/evidence/d315774dfa4c636d/consumers-price-index-september-2026-quarter-index-numbers-89d272e1139e.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:55.099144+00:00",
+      "sha256": "89d272e1139e66f0626e6016806aaa76b10359330a36d2ac409b9954a7c1c5cf",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Consumers-price-index/Consumers-price-index-September-2026-quarter/Download-data/consumers-price-index-september-2026-quarter-index-numbers.csv"
+    }
+  ],
+  "statement": "Median household net worth in 2026-09 quarter dollars: $399,725 (June 2015).",
+  "status": "primary_metric_only",
+  "ticker": "real-household-net-worth",
+  "unit": "NZD",
+  "value": 399725.03999999986
+}

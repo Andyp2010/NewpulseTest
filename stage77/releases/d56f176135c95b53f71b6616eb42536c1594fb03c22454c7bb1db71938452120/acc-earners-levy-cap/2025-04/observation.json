@@ -1,0 +1,27 @@
+{
+  "methodology_note": "April marks the start of the levy year. Rates and maximum levies are as published, with up to one cent difference from multiplication. Future schedules are separate. Excludes employer levies.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/acc-earners-levy-cap/2025-04/index.html",
+  "period": "2025-04",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "IRD / Earners levy / Maximum earnings",
+    "IRD / Levy rate and maximum levy payable"
+  ],
+  "source_file": "ird-levy.csv",
+  "source_sha256": "c5505a47a0341661d9c6fa20069b5ec8149ffc3318ef6d6f08763857dea39603",
+  "sources": [
+    {
+      "file": "ird-levy.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-12",
+      "sha256": "c5505a47a0341661d9c6fa20069b5ec8149ffc3318ef6d6f08763857dea39603",
+      "url": "https://www.ird.govt.nz/%20income-tax/%20income-tax-for-individuals/acc-clients-and-carers/acc-earners-levy-rates"
+    }
+  ],
+  "statement": "Maximum earnings subject to the ACC earners’ levy from April: $152,790 (April 2025).",
+  "status": "primary_metric_only",
+  "ticker": "acc-earners-levy-cap",
+  "unit": "NZD",
+  "value": 152790
+}

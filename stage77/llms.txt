@@ -1,0 +1,196 @@
+# Home Loan Factory | HLF Pulse
+
+> Development preview of New Zealand housing statistics. Check publication status and cite the original agency and exact release.
+
+- [About Pulse](https://pulse-data.homeloanfactory.co.nz/about/)
+- [How Pulse works](https://pulse-data.homeloanfactory.co.nz/methodology/)
+- [Editorial standards](https://pulse-data.homeloanfactory.co.nz/editorial-standards/)
+- [Source directory](https://pulse-data.homeloanfactory.co.nz/sources/)
+- [Release calendar](https://pulse-data.homeloanfactory.co.nz/release-calendar/)
+- [Changes and corrections](https://pulse-data.homeloanfactory.co.nz/revisions/)
+- [Attribution and reuse](https://pulse-data.homeloanfactory.co.nz/licensing/)
+- [Data access](https://pulse-data.homeloanfactory.co.nz/developers/)
+- [Questions and answers](https://pulse-data.homeloanfactory.co.nz/questions/)
+- [Pulse for journalists](https://pulse-data.homeloanfactory.co.nz/media/)
+- [Regional comparisons](https://pulse-data.homeloanfactory.co.nz/regions/)
+- [HLF research](https://pulse-data.homeloanfactory.co.nz/research/)
+
+## Research
+- [First-home buyer affordability monitor](https://pulse-data.homeloanfactory.co.nz/research/first-home-affordability/)
+- [First-home deposit tracker](https://pulse-data.homeloanfactory.co.nz/research/deposit-tracker/)
+- [Mortgage refixing monitor](https://pulse-data.homeloanfactory.co.nz/research/mortgage-refixing/)
+- [Household financial pressure monitor](https://pulse-data.homeloanfactory.co.nz/research/household-pressure/)
+- [KiwiSaver first-home withdrawal monitor](https://pulse-data.homeloanfactory.co.nz/research/kiwisaver-first-home/)
+- [New build monitor](https://pulse-data.homeloanfactory.co.nz/research/new-builds/)
+
+## Data
+- [ACC earnings cap](https://pulse-data.homeloanfactory.co.nz/acc-earners-levy-cap/) · 2026-04
+- [How much have prices risen in New Zealand?](https://pulse-data.homeloanfactory.co.nz/all-groups-cpi-inflation/) · 2026-09
+- [Existing mortgage yields and new one-year rates](https://pulse-data.homeloanfactory.co.nz/back-book-vs-new-settled-mortgage-rate/) · 2026-10
+- [Mortgage market share by bank](https://pulse-data.homeloanfactory.co.nz/bank-mortgage-market-share-timeline/) · 2026-09
+- [How much bank lending is for housing?](https://pulse-data.homeloanfactory.co.nz/bank-mortgage-share-of-total-lending/) · 2026-09
+- [Typical first-home buyer income](https://pulse-data.homeloanfactory.co.nz/borrower-income/) · 2026-10
+- [Mortgages for other purposes](https://pulse-data.homeloanfactory.co.nz/bridging-and-other-purpose-lending/) · 2026-10
+- [How much have new home prices changed?](https://pulse-data.homeloanfactory.co.nz/build-cost-inflation/) · 2026-09
+- [House insurance costs](https://pulse-data.homeloanfactory.co.nz/building-insurance-inflation/) · 2026-09
+- [Home loans used for business](https://pulse-data.homeloanfactory.co.nz/business-backed-residential-mortgages/) · 2026-10
+- [New home consent value per square metre](https://pulse-data.homeloanfactory.co.nz/consent-value-per-square-metre/) · 2026-10
+- [Average size of a new home](https://pulse-data.homeloanfactory.co.nz/consented-floor-area-per-dwelling/) · 2026-10
+- [Personal loans in financial difficulty](https://pulse-data.homeloanfactory.co.nz/consumer-loan-stress-npl/) · 2026-10
+- [How much personal debt do New Zealanders have?](https://pulse-data.homeloanfactory.co.nz/consumer-personal-lending-stock/) · 2026-10
+- [Contents insurance costs](https://pulse-data.homeloanfactory.co.nz/contents-insurance-inflation/) · 2026-09
+- [A 20% deposit in Wellington City](https://pulse-data.homeloanfactory.co.nz/council-deposit-benchmarks/) · 2026-08
+- [How much personal credit card debt attracts interest?](https://pulse-data.homeloanfactory.co.nz/credit-card-balances-interest-share/) · 2026-09
+- [Credit card limits and unused credit](https://pulse-data.homeloanfactory.co.nz/credit-card-limits-servicing-impact/) · 2026-10
+- [A deposit compared with a year’s income](https://pulse-data.homeloanfactory.co.nz/deposit-to-household-income/) · 2025-06
+- [First-home buyers borrowing above six times income](https://pulse-data.homeloanfactory.co.nz/dti-headroom/) · 2026-10
+- [How much are homeowners topping up?](https://pulse-data.homeloanfactory.co.nz/equity-topup-demand/) · 2026-10
+- [Household income before and after housing costs](https://pulse-data.homeloanfactory.co.nz/equivalised-household-income-family-size/) · 2025-06
+- [How much fixed mortgage debt is due to reprice?](https://pulse-data.homeloanfactory.co.nz/existing-mortgage-stock-lvr-refix/) · 2026-10
+- [First-home buyers with at least 20% equity](https://pulse-data.homeloanfactory.co.nz/fhb-20-deposit-club/) · 2026-10
+- [First-home buyer loans over the past year](https://pulse-data.homeloanfactory.co.nz/fhb-annual-milestone/) · 2026-10
+- [Average first-home buyer loan](https://pulse-data.homeloanfactory.co.nz/fhb-average-loan-size/) · 2026-10
+- [Who gets low-equity mortgages?](https://pulse-data.homeloanfactory.co.nz/fhb-bank-lvr-priority/) · 2026-10
+- [First-home buyer income by debt level](https://pulse-data.homeloanfactory.co.nz/fhb-income-by-dti-band/) · 2026-10
+- [How loan sizes differ by deposit](https://pulse-data.homeloanfactory.co.nz/fhb-loan-size-gap/) · 2026-10
+- [How many first-home buyers have less than a 20% deposit?](https://pulse-data.homeloanfactory.co.nz/fhb-low-deposit/) · 2026-10
+- [How much are first-home buyers borrowing?](https://pulse-data.homeloanfactory.co.nz/fhb-monthly-lending-volume/) · 2026-10
+- [KiwiSaver withdrawals for a first home by region](https://pulse-data.homeloanfactory.co.nz/fhb-regional-kiwisaver/) · 2026-06
+- [First-home buyers’ share of new lending](https://pulse-data.homeloanfactory.co.nz/fhb-share/) · 2026-10
+- [First-home buyer loans compared with income](https://pulse-data.homeloanfactory.co.nz/fhb-typical-dti/) · 2026-10
+- [Average income banks count for first-home buyers](https://pulse-data.homeloanfactory.co.nz/fhb-typical-income/) · 2026-10
+- [First-home buyers compared with investors](https://pulse-data.homeloanfactory.co.nz/fhb-vs-investors/) · 2026-10
+- [How much mortgage debt is fixed?](https://pulse-data.homeloanfactory.co.nz/fixed-vs-floating-rate-mix/) · 2026-10
+- [Rent compared with sale prices by council](https://pulse-data.homeloanfactory.co.nz/gross-rental-yield-by-council/) · 2026-08
+- [Health insurance costs](https://pulse-data.homeloanfactory.co.nz/health-insurance-inflation/) · 2026-09
+- [What’s the average advertised 1-year fixed mortgage rate?](https://pulse-data.homeloanfactory.co.nz/hlf-average-1-year-rate/) · 2026-12
+- [What’s the average advertised 18-month fixed mortgage rate?](https://pulse-data.homeloanfactory.co.nz/hlf-average-18-month-rate/) · 2026-12
+- [What’s the average advertised 2-year fixed mortgage rate?](https://pulse-data.homeloanfactory.co.nz/hlf-average-2-year-rate/) · 2026-12
+- [What’s the average advertised 3-year fixed mortgage rate?](https://pulse-data.homeloanfactory.co.nz/hlf-average-3-year-rate/) · 2026-12
+- [What’s the average advertised 4-year fixed mortgage rate?](https://pulse-data.homeloanfactory.co.nz/hlf-average-4-year-rate/) · 2026-12
+- [What’s the average advertised 5-year fixed mortgage rate?](https://pulse-data.homeloanfactory.co.nz/hlf-average-5-year-rate/) · 2026-12
+- [What’s the average advertised 6-month fixed mortgage rate?](https://pulse-data.homeloanfactory.co.nz/hlf-average-6-month-rate/) · 2026-12
+- [What’s the average advertised floating mortgage rate?](https://pulse-data.homeloanfactory.co.nz/hlf-average-floating-rate/) · 2026-12
+- [Living costs and household interest payments](https://pulse-data.homeloanfactory.co.nz/hlpi-household-living-costs-interest/) · 2026-09
+- [Are house prices rising faster than wages?](https://pulse-data.homeloanfactory.co.nz/house-price-vs-wage-growth/) · 2026-06
+- [How much mortgage interest are borrowers paying?](https://pulse-data.homeloanfactory.co.nz/household-debt-servicing-burden/) · 2026-09
+- [How much household income goes on housing?](https://pulse-data.homeloanfactory.co.nz/household-housing-cost-burden/) · 2025-06
+- [Households spending at least 30% on housing](https://pulse-data.homeloanfactory.co.nz/household-housing-cost-over-30-percent/) · 2025-06
+- [Living costs by income group](https://pulse-data.homeloanfactory.co.nz/household-living-costs-by-income/) · 2026-09
+- [Typical household income before tax](https://pulse-data.homeloanfactory.co.nz/household-median-gross-income/) · 2025-06
+- [Average household wealth](https://pulse-data.homeloanfactory.co.nz/household-net-worth-mean/) · 2024-06
+- [Lower-value and higher-value house price growth](https://pulse-data.homeloanfactory.co.nz/hpi-low-vs-high-value-tiers/) · 2026-08
+- [Typical weekly earnings](https://pulse-data.homeloanfactory.co.nz/individual-income-by-source-benchmarks/) · 2026-06
+- [Interest-only loans for investors](https://pulse-data.homeloanfactory.co.nz/interest-only/) · 2026-10
+- [Average investment property loan](https://pulse-data.homeloanfactory.co.nz/investor-average-loan-size/) · 2026-10
+- [Investors with at least 40% equity](https://pulse-data.homeloanfactory.co.nz/investor-equity-tiers/) · 2026-10
+- [Investors borrowing above seven times income](https://pulse-data.homeloanfactory.co.nz/investor-high-dti-share/) · 2026-10
+- [Investor mortgages above 80% LVR](https://pulse-data.homeloanfactory.co.nz/investor-low-deposit/) · 2026-10
+- [Investor mortgages above 70% LVR](https://pulse-data.homeloanfactory.co.nz/investor-new-build-lvr/) · 2026-10
+- [Investors’ share of new lending](https://pulse-data.homeloanfactory.co.nz/investors/) · 2026-10
+- [Trust and estate tax returns](https://pulse-data.homeloanfactory.co.nz/ird-family-trusts-rental-income/) · 2025-03
+- [How much taxable income does the middle person have?](https://pulse-data.homeloanfactory.co.nz/ird-individual-taxable-income-percentiles/) · 2025-03
+- [How much overdue tax is owed?](https://pulse-data.homeloanfactory.co.nz/ird-overdue-tax-debt-stress/) · 2026-06
+- [How many people earn wages or salaries?](https://pulse-data.homeloanfactory.co.nz/ird-paye-wage-vs-self-employed-income/) · 2026-03
+- [How many First Home Loans were approved?](https://pulse-data.homeloanfactory.co.nz/kainga-ora-first-home-loan-approvals/) · 2026-06
+- [First Home Loans by council area](https://pulse-data.homeloanfactory.co.nz/kainga-ora-first-home-loan-regional/) · 2026-06
+- [KiwiSaver approvals for previous homeowners](https://pulse-data.homeloanfactory.co.nz/kainga-ora-second-chance-kiwisaver-approvals/) · 2026-06
+- [How many First Home Loans settled over the past year?](https://pulse-data.homeloanfactory.co.nz/kainga-ora-underwritten-loan-book/) · 2026-06
+- [KiwiSaver payroll contribution rates](https://pulse-data.homeloanfactory.co.nz/kiwisaver-contribution-rate-mix/) · 2026-06
+- [Money going into KiwiSaver](https://pulse-data.homeloanfactory.co.nz/kiwisaver-contributions-10yr/) · 2026-06
+- [KiwiSaver members allocated to a scheme](https://pulse-data.homeloanfactory.co.nz/kiwisaver-default-vs-active/) · 2026-06
+- [KiwiSaver used for first homes](https://pulse-data.homeloanfactory.co.nz/kiwisaver-first-home/) · 2026-10
+- [Average KiwiSaver first-home withdrawal](https://pulse-data.homeloanfactory.co.nz/kiwisaver-first-home-mean/) · 2026-10
+- [KiwiSaver first-home withdrawals by quarter](https://pulse-data.homeloanfactory.co.nz/kiwisaver-first-home-quarterly-trend/) · 2026-09
+- [KiwiSaver hardship withdrawals by region](https://pulse-data.homeloanfactory.co.nz/kiwisaver-hardship-by-region/) · 2026-06
+- [Average KiwiSaver hardship withdrawal](https://pulse-data.homeloanfactory.co.nz/kiwisaver-hardship-mean/) · 2026-10
+- [KiwiSaver used for financial hardship](https://pulse-data.homeloanfactory.co.nz/kiwisaver-hardship-withdrawals/) · 2026-10
+- [How many people are KiwiSaver members?](https://pulse-data.homeloanfactory.co.nz/kiwisaver-member-demographics-age-income/) · 2026-06
+- [How much KiwiSaver is invested overseas?](https://pulse-data.homeloanfactory.co.nz/kiwisaver-overseas-asset-share/) · 2026-09
+- [KiwiSaver savings suspensions](https://pulse-data.homeloanfactory.co.nz/kiwisaver-savings-suspensions/) · 2026-10
+- [Switching KiwiSaver providers](https://pulse-data.homeloanfactory.co.nz/kiwisaver-switches/) · 2026-06
+- [How much is invested in KiwiSaver?](https://pulse-data.homeloanfactory.co.nz/kiwisaver-total-fum-balance/) · 2026-09
+- [Life insurance costs](https://pulse-data.homeloanfactory.co.nz/life-insurance-inflation/) · 2026-09
+- [Standard and special mortgage rates](https://pulse-data.homeloanfactory.co.nz/low-equity-margin-penalty-spread/) · 2026-11
+- [A deposit on a lower-priced home](https://pulse-data.homeloanfactory.co.nz/lower-quartile-deposit-benchmarks/) · 2026-08
+- [Where does a lower-priced deposit sit in its history?](https://pulse-data.homeloanfactory.co.nz/lower-quartile-deposit-history-rank/) · 2026-06
+- [How many weeks of pay equal a lower-priced home deposit?](https://pulse-data.homeloanfactory.co.nz/lower-quartile-deposit-weeks-of-pay/) · 2026-06
+- [How New Zealand house prices are changing](https://pulse-data.homeloanfactory.co.nz/mcert-house-price-index-yoy/) · 2026-08
+- [The gap between lower-priced and mid-priced homes](https://pulse-data.homeloanfactory.co.nz/median-lower-quartile-price-gap/) · 2026-08
+- [House prices compared with household income](https://pulse-data.homeloanfactory.co.nz/median-price-to-household-income/) · 2025-06
+- [Extra mortgage repayments](https://pulse-data.homeloanfactory.co.nz/mortgage-excess-repayments/) · 2026-09
+- [Who borrowed and what was the mortgage for?](https://pulse-data.homeloanfactory.co.nz/mortgage-market-share-timeline/) · 2026-10
+- [Mortgages in financial difficulty](https://pulse-data.homeloanfactory.co.nz/mortgage-non-performing-arrears/) · 2026-10
+- [Revolving credit in use](https://pulse-data.homeloanfactory.co.nz/mortgage-revolving-credit-balances/) · 2026-10
+- [Average loan for existing homeowners](https://pulse-data.homeloanfactory.co.nz/mover-average-loan-size/) · 2026-10
+- [Low-equity loans for existing homeowners](https://pulse-data.homeloanfactory.co.nz/mover-low-equity/) · 2026-10
+- [How many applicants are on the Housing Register?](https://pulse-data.homeloanfactory.co.nz/msd-housing-register/) · 2026-09
+- [How many new homes are multi-unit?](https://pulse-data.homeloanfactory.co.nz/multi-unit-consent-share/) · 2026-10
+- [Natural hazards cover and the annual levy](https://pulse-data.homeloanfactory.co.nz/natural-hazard-claims/) · 2024-07
+- [Typical household wealth](https://pulse-data.homeloanfactory.co.nz/net-worth-by-age-and-tenure/) · 2024-06
+- [What does a new house cost to build?](https://pulse-data.homeloanfactory.co.nz/new-build-consent-cost-by-type/) · 2026-10
+- [High-LVR lending to homeowners and investors](https://pulse-data.homeloanfactory.co.nz/new-build-lvr-exemption-flow/) · 2026-10
+- [New homes consented over the past year](https://pulse-data.homeloanfactory.co.nz/new-builds-annual/) · 2026-10
+- [Value of new homes consented](https://pulse-data.homeloanfactory.co.nz/new-dwelling-consent-value/) · 2026-10
+- [New homes consented this month](https://pulse-data.homeloanfactory.co.nz/new-dwelling-consents-monthly/) · 2026-10
+- [How does a new tenancy’s rent compare with one weekly pay packet?](https://pulse-data.homeloanfactory.co.nz/new-rent-to-weekly-pay/) · 2026-06
+- [How has deposit affordability changed in New Zealand?](https://pulse-data.homeloanfactory.co.nz/nz-deposit-affordability-change/) · 2026-06
+- [How much is a 20% deposit in New Zealand?](https://pulse-data.homeloanfactory.co.nz/nz-deposit-benchmarks/) · 2026-08
+- [How many people are employed?](https://pulse-data.homeloanfactory.co.nz/nz-employed-people/) · 2026-09
+- [How fast are wages growing?](https://pulse-data.homeloanfactory.co.nz/nz-employment-and-wage-growth/) · 2026-09
+- [Typical house sale price in New Zealand](https://pulse-data.homeloanfactory.co.nz/nz-median-house-price-quartiles/) · 2026-08
+- [How many homes sold in New Zealand?](https://pulse-data.homeloanfactory.co.nz/nz-monthly-property-sales-volume/) · 2026-08
+- [How has mortgage serviceability changed in New Zealand?](https://pulse-data.homeloanfactory.co.nz/nz-mortgage-affordability-change/) · 2026-06
+- [Five smaller banks compared with the four largest](https://pulse-data.homeloanfactory.co.nz/nz-owned-vs-big4-mortgage-share/) · 2026-09
+- [How has rental affordability changed in New Zealand?](https://pulse-data.homeloanfactory.co.nz/nz-rent-affordability-change/) · 2026-06
+- [How many new rental bonds were lodged in New Zealand?](https://pulse-data.homeloanfactory.co.nz/nz-rental-bonds-lodged/) · 2026-10
+- [How many people want more work?](https://pulse-data.homeloanfactory.co.nz/nz-underutilisation-rate/) · 2026-09
+- [New Zealand’s unemployment rate](https://pulse-data.homeloanfactory.co.nz/nz-unemployment-rate/) · 2026-09
+- [Homeowners with at least 20% equity](https://pulse-data.homeloanfactory.co.nz/owner-equity-buffer/) · 2026-10
+- [How much lending goes towards buying property?](https://pulse-data.homeloanfactory.co.nz/property-purchase-share-of-lending/) · 2026-10
+- [How fast are council rates and related charges rising?](https://pulse-data.homeloanfactory.co.nz/property-rates-and-services-inflation/) · 2026-09
+- [Household income after inflation](https://pulse-data.homeloanfactory.co.nz/real-gross-household-income/) · 2025-06
+- [House price growth after inflation](https://pulse-data.homeloanfactory.co.nz/real-house-price-growth/) · 2026-06
+- [House prices after inflation](https://pulse-data.homeloanfactory.co.nz/real-house-price-index/) · 2026-06
+- [Household wealth after inflation](https://pulse-data.homeloanfactory.co.nz/real-household-net-worth/) · 2024-06
+- [What past house prices are worth today](https://pulse-data.homeloanfactory.co.nz/real-median-house-price/) · 2026-06
+- [Are wages keeping up with inflation?](https://pulse-data.homeloanfactory.co.nz/real-wage-rate-growth/) · 2026-09
+- [How much mortgage lending is refinancing?](https://pulse-data.homeloanfactory.co.nz/refinance/) · 2026-10
+- [What would a change in rates mean for mortgages due to refix?](https://pulse-data.homeloanfactory.co.nz/refixing-rate-sensitivity/) · 2026-10
+- [New homes consented in the Wellington region](https://pulse-data.homeloanfactory.co.nz/regional-building-consents/) · 2026-10
+- [A 20% deposit in the Wellington region](https://pulse-data.homeloanfactory.co.nz/regional-deposit-benchmarks/) · 2026-08
+- [How many weeks of household income equal a Wellington region deposit?](https://pulse-data.homeloanfactory.co.nz/regional-deposit-weeks-of-household-income/) · 2026-06
+- [Typical household wealth in the Wellington region](https://pulse-data.homeloanfactory.co.nz/regional-household-net-worth/) · 2024-06
+- [Typical house price in the Wellington region](https://pulse-data.homeloanfactory.co.nz/regional-median-house-prices/) · 2026-08
+- [How has the median rent changed over a decade?](https://pulse-data.homeloanfactory.co.nz/rent-long-term-growth/) · 2026-10
+- [How far apart are lower and upper rents?](https://pulse-data.homeloanfactory.co.nz/rent-quartile-spread/) · 2026-10
+- [Weekly mortgage payments and rent](https://pulse-data.homeloanfactory.co.nz/rent-vs-mortgage-interest-outgoings/) · 2025-06
+- [Median weekly rent in New Zealand](https://pulse-data.homeloanfactory.co.nz/rent-yield-pulse/) · 2026-10
+- [How many private rental bonds are active?](https://pulse-data.homeloanfactory.co.nz/rental-bonds-supply/) · 2026-10
+- [Annual change in active rental bonds](https://pulse-data.homeloanfactory.co.nz/rental-turnover-net-stock/) · 2026-10
+- [How do example mortgage payments compare with new rents?](https://pulse-data.homeloanfactory.co.nz/repayment-vs-new-rent/) · 2026-08
+- [One-year rates on new mortgages](https://pulse-data.homeloanfactory.co.nz/settled-rates/) · 2026-10
+- [Stand-alone houses and other new homes](https://pulse-data.homeloanfactory.co.nz/standalone-vs-retirement-apartments/) · 2026-10
+- [Typical student loan balance](https://pulse-data.homeloanfactory.co.nz/student-loan-servicing/) · 2026-06
+- [Typical taxable income by age](https://pulse-data.homeloanfactory.co.nz/taxable-income-by-age/) · 2025-03
+- [Average taxable income per individual](https://pulse-data.homeloanfactory.co.nz/taxable-income-mean/) · 2025-03
+- [How many people have taxable income above $100,000?](https://pulse-data.homeloanfactory.co.nz/taxable-income-over-100k/) · 2025-03
+- [What income puts someone in the top 10%?](https://pulse-data.homeloanfactory.co.nz/taxable-income-p90-band/) · 2025-03
+- [House prices by council](https://pulse-data.homeloanfactory.co.nz/tla-council-house-price-benchmarks/) · 2026-08
+- [Weekly rents by council](https://pulse-data.homeloanfactory.co.nz/tla-council-rent-benchmarks/) · 2026-10
+- [How common are mortgage top-ups?](https://pulse-data.homeloanfactory.co.nz/top-ups/) · 2026-10
+- [How much housing debt is outstanding?](https://pulse-data.homeloanfactory.co.nz/total-housing-debt-stock/) · 2026-10
+- [Townhouses, flats and units as a share of new homes](https://pulse-data.homeloanfactory.co.nz/townhouse-share/) · 2026-10
+- [Rental income reported by trusts and estates](https://pulse-data.homeloanfactory.co.nz/trust-residential-rental-income/) · 2025-03
+- [How far apart are lower and higher house prices?](https://pulse-data.homeloanfactory.co.nz/upper-lower-quartile-price-ratio/) · 2026-08
+- [Vehicle insurance costs](https://pulse-data.homeloanfactory.co.nz/vehicle-insurance-inflation/) · 2026-09
+- [House prices compared with wage rates](https://pulse-data.homeloanfactory.co.nz/wage-adjusted-house-price-index/) · 2026-06
+- [Average annual wages and salaries per recipient](https://pulse-data.homeloanfactory.co.nz/wage-income-mean/) · 2026-03
+- [Typical annual wages and salaries](https://pulse-data.homeloanfactory.co.nz/wage-income-median-band/) · 2026-03
+- [Who earns more than $100,000 in wages?](https://pulse-data.homeloanfactory.co.nz/wage-income-over-100k/) · 2026-03
+- [The top 10% of wage and salary earners](https://pulse-data.homeloanfactory.co.nz/wage-income-p90-band/) · 2026-03
+- [How has deposit affordability changed in the Wellington region?](https://pulse-data.homeloanfactory.co.nz/wellington-deposit-affordability-change/) · 2026-06
+- [How has mortgage serviceability changed in the Wellington region?](https://pulse-data.homeloanfactory.co.nz/wellington-mortgage-affordability-change/) · 2026-06
+- [How has rental affordability changed in the Wellington region?](https://pulse-data.homeloanfactory.co.nz/wellington-rent-affordability-change/) · 2026-06
+- [How many new rental bonds were lodged in the Wellington region?](https://pulse-data.homeloanfactory.co.nz/wellington-rental-bonds-lodged/) · 2026-10
+- [Average Working for Families payment](https://pulse-data.homeloanfactory.co.nz/working-for-families-income-support/) · 2025-03

@@ -1,0 +1,27 @@
+{
+  "methodology_note": "Tax year ended March. Published counts rounded; threshold share uses reported total and whole bands. Recipients are not necessarily full-time workers.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/wage-income-over-100k/2005-03/index.html",
+  "period": "2005-03",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Tables - wage and salary / income bands above $100,000",
+    "Tables - wage and salary / Total / Number of individuals"
+  ],
+  "source_file": "pulse-source-evidence-v2.zip",
+  "source_sha256": "7f4b5f6079b8c3faae5de850658a5fa738794858964d5cd771d49ad9b9d66936",
+  "sources": [
+    {
+      "file": "d0526b2092f9fa2bec44e11984c0ef17fda788a742c1c7054d416f6a0cd9e750.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T04:12:48.530867+00:00",
+      "sha256": "d0526b2092f9fa2bec44e11984c0ef17fda788a742c1c7054d416f6a0cd9e750",
+      "url": "https://www.ird.govt.nz/-/media/project/ir/home/documents/about-us/tax-statistics---current/revenue-and-refunds/wage-and-salary/wage-and-salary-statistics/wage-and-salary-distributions-for-individuals.xlsx?modified=20260825224541"
+    }
+  ],
+  "statement": "Share of wage or salary recipients above $100,000: 2.31% (March 2005).",
+  "status": "primary_metric_only",
+  "ticker": "wage-income-over-100k",
+  "unit": "percent",
+  "value": 2.3107053159369304
+}

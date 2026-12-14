@@ -1,0 +1,28 @@
+{
+  "methodology_note": "Includes provisional members through 2019; active members only from April 2020.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-default-vs-active/2012-06/index.html",
+  "period": "2012-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Scheme entry / Default allocated",
+    "Scheme entry / Employer nominated",
+    "Scheme entry / Total"
+  ],
+  "source_file": "source-intake/evidence/9ba842b659d80c1b/annual-kiwisaver-stats-d0ba33a9908b.xlsx",
+  "source_sha256": "d0ba33a9908be7fdf1af4f7109a2862fc522de69676ae147db640677f7b16695",
+  "sources": [
+    {
+      "file": "source-intake/evidence/9ba842b659d80c1b/annual-kiwisaver-stats-d0ba33a9908b.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:57.940217+00:00",
+      "sha256": "d0ba33a9908be7fdf1af4f7109a2862fc522de69676ae147db640677f7b16695",
+      "url": "https://www.ird.govt.nz/-/media/project/ir/home/documents/about-us/tax-statistics---current/kiwisaver-statistics/annual-kiwisaver-statistics/annual-kiwisaver-stats.xlsx?modified=20260929221522"
+    }
+  ],
+  "statement": "Default allocated or employer nominated share of reported KiwiSaver members: 34.93% (June 2012).",
+  "status": "primary_metric_only",
+  "ticker": "kiwisaver-default-vs-active",
+  "unit": "percent",
+  "value": 34.93193805671557
+}

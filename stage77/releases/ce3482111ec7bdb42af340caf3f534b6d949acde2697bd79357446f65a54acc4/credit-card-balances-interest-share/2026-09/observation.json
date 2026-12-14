@@ -1,0 +1,27 @@
+{
+  "methodology_note": "",
+  "path": "releases/ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4/credit-card-balances-interest-share/2026-09/index.html",
+  "period": "2026-09",
+  "publication_date": null,
+  "release_id": "ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4",
+  "series_ids": [
+    "CRCD.MOA21",
+    "CRCD.MOA20"
+  ],
+  "source_file": "hc12-daily-average-balances (1).xlsx",
+  "source_sha256": "d29edcfac5a428822ef74a631f8db06793b1a81ba95978b305d387137d8f1323",
+  "sources": [
+    {
+      "file": "hc12-daily-average-balances (1).xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "d29edcfac5a428822ef74a631f8db06793b1a81ba95978b305d387137d8f1323",
+      "url": "https://www.rbnz.govt.nz/statistics/series/lending-and-monetary/credit-card-balances"
+    }
+  ],
+  "statement": "Interest-bearing share of daily average personal credit card advances: 51.17% (September 2026).",
+  "status": "primary_metric_only",
+  "ticker": "credit-card-balances-interest-share",
+  "unit": "percent",
+  "value": 51.165371809101
+}

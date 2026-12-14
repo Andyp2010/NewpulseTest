@@ -1,0 +1,41 @@
+{
+  "methodology_note": "For each council and month, multiply the weekly median rent on new private tenancies by 52, then divide by the median sale price and multiply by 100. The two groups of properties can differ. This gross comparison excludes vacancy and all expenses. Unavailable medians leave gaps.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/gross-rental-yield-by-council/2012-08/index.html",
+  "period": "2012-08",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Median Rent / Auckland",
+    "median_sale_price / Auckland City"
+  ],
+  "source_file": "tenancy/tla.csv",
+  "source_sha256": "789bb20da1fd3378b5b2cbe68fe8e9cf376c8270d39068f3fba12dfb986e843f",
+  "sources": [
+    {
+      "file": "tenancy/tla.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T22:08:22.182608+00:00",
+      "sha256": "789bb20da1fd3378b5b2cbe68fe8e9cf376c8270d39068f3fba12dfb986e843f",
+      "url": "https://www.tenancy.govt.nz/about-tenancy-services/data-and-statistics/rental-bond-data/"
+    },
+    {
+      "file": "tenancy/region.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T22:08:22.186608+00:00",
+      "sha256": "0e1c08b199acd4421fa1990584967d6ae8af38060a293581d332d9a4734f9801",
+      "url": "https://www.tenancy.govt.nz/about-tenancy-services/data-and-statistics/rental-bond-data/"
+    },
+    {
+      "file": "source-intake/evidence/81653a07c1b31423/Property-and-Sales-data-download-August-2026-f01ed25fd036.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:55.802756+00:00",
+      "sha256": "f01ed25fd036ea91b940203be9502f13e8e31fcadc5eeb76645e78552924af81",
+      "url": "https://www.hud.govt.nz/assets/Property-and-Sales-data-download-August-2026.xlsx?m=ee5f328a82e7f3685c7529df3ece6b42bf93d462"
+    }
+  ],
+  "statement": "Illustrative gross rental yield at Auckland medians: 4.25% (August 2012).",
+  "status": "primary_metric_only",
+  "ticker": "gross-rental-yield-by-council",
+  "unit": "percent",
+  "value": 4.253578732106339
+}

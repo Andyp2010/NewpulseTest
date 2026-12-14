@@ -1,0 +1,32 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/dti-headroom/2021-10/index.html",
+  "period": "2021-10",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "DTIN.MPV.BB",
+    "DTIN.MPV.CB",
+    "DTIN.MPV.DB",
+    "DTIN.MPV.EB",
+    "DTIN.MPV.FB",
+    "DTIN.MPV.W3B",
+    "DTIN.MPV.UB"
+  ],
+  "source_file": "hc40.xlsx",
+  "source_sha256": "23e51678105070c6985d40394b245b61b650578e0166f2673523ddd4fc580967",
+  "sources": [
+    {
+      "file": "hc40.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "23e51678105070c6985d40394b245b61b650578e0166f2673523ddd4fc580967",
+      "url": "https://www.rbnz.govt.nz/statistics/series/lending-and-monetary/residential-mortgage-lending-by-debt-to-income-dti-purpose-use"
+    }
+  ],
+  "statement": "Known first-home buyer lending above six times income as a share of reported band totals including unknowns: 26.84% (October 2021).",
+  "status": "primary_metric_only",
+  "ticker": "dti-headroom",
+  "unit": "percent",
+  "value": 26.84426229508197
+}

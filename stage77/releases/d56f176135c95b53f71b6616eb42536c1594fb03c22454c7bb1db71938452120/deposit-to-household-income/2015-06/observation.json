@@ -1,0 +1,36 @@
+{
+  "methodology_note": "June national median sale price divided by median annual gross household income for the year ended June. Different populations. This does not measure saving time or borrowing capacity.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/deposit-to-household-income/2015-06/index.html",
+  "period": "2015-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "lower_quartile_sale_price",
+    "median_sale_price",
+    "upper_quartile_sale_price",
+    "Table 3 / Household gross income(2) / Median annual household income"
+  ],
+  "source_file": "source-intake/evidence/81653a07c1b31423/Property-and-Sales-data-download-August-2026-f01ed25fd036.xlsx",
+  "source_sha256": "f01ed25fd036ea91b940203be9502f13e8e31fcadc5eeb76645e78552924af81",
+  "sources": [
+    {
+      "file": "source-intake/evidence/81653a07c1b31423/Property-and-Sales-data-download-August-2026-f01ed25fd036.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:55.802756+00:00",
+      "sha256": "f01ed25fd036ea91b940203be9502f13e8e31fcadc5eeb76645e78552924af81",
+      "url": "https://www.hud.govt.nz/assets/Property-and-Sales-data-download-August-2026.xlsx?m=ee5f328a82e7f3685c7529df3ece6b42bf93d462"
+    },
+    {
+      "file": "8b1f51e08e1002f6168e89f0d3e21f00d802cf3a6e492a8c16d1c8884eb08365.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T04:12:26.827229+00:00",
+      "sha256": "8b1f51e08e1002f6168e89f0d3e21f00d802cf3a6e492a8c16d1c8884eb08365",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Household-income-and-housing-cost-statistics/Household-income-and-housing-cost-statistics-Year-ended-June-2025/Download-data/household-income-and-housing-cost-statistics-year-ended-june-2025-corrected.xlsx"
+    }
+  ],
+  "statement": "Illustrative 20% deposit as a percentage of annual gross household income: 128.61% (June 2015).",
+  "status": "primary_metric_only",
+  "ticker": "deposit-to-household-income",
+  "unit": "percent of income",
+  "value": 128.60618700034757
+}

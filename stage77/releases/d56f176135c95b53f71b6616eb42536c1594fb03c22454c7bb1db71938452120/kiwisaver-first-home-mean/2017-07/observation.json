@@ -1,0 +1,27 @@
+{
+  "methodology_note": "Approximate mean from reported amounts and rounded monthly member counts. Members can make more than one withdrawal.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-first-home-mean/2017-07/index.html",
+  "period": "2017-07",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Amount Withdrawn / First Home",
+    "Number of Withdrawals / First Home"
+  ],
+  "source_file": "source-intake/evidence/9ba842b659d80c1b/monthly-kiwisaver-data-6d931cccc84d.xlsx",
+  "source_sha256": "6d931cccc84d0f6f9fce367021b5410fe6e9e4075aaac6c9ea97e7540c350538",
+  "sources": [
+    {
+      "file": "source-intake/evidence/9ba842b659d80c1b/monthly-kiwisaver-data-6d931cccc84d.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:58.146798+00:00",
+      "sha256": "6d931cccc84d0f6f9fce367021b5410fe6e9e4075aaac6c9ea97e7540c350538",
+      "url": "https://www.ird.govt.nz/-/media/project/ir/home/documents/about-us/tax-statistics---current/kiwisaver-statistics/monthly-kiwisaver-data/monthly-kiwisaver-data.xlsx?modified=20261122190757"
+    }
+  ],
+  "statement": "Monthly first-home KiwiSaver withdrawals per reported member: $20,298 (July 2017).",
+  "status": "primary_metric_only",
+  "ticker": "kiwisaver-first-home-mean",
+  "unit": "NZD",
+  "value": 20297.53976377953
+}

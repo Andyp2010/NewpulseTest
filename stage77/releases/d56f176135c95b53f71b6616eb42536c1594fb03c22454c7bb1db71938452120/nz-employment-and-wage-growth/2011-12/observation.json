@@ -1,0 +1,26 @@
+{
+  "methodology_note": "Calculated from published all-industry LCI index levels. Rounding may differ from published percentage changes. Tracks wage rates, not individual earnings.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/nz-employment-and-wage-growth/2011-12/index.html",
+  "period": "2011-12",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "LCIQ.SG51Z9"
+  ],
+  "source_file": "pulse-source-evidence-v2.zip",
+  "source_sha256": "7f4b5f6079b8c3faae5de850658a5fa738794858964d5cd771d49ad9b9d66936",
+  "sources": [
+    {
+      "file": "97abb87d829a463fc3cc04dc5f7a001d690cd4564430c816fa52fa3e1b73cb6b.zip",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T04:12:44.011714+00:00",
+      "sha256": "97abb87d829a463fc3cc04dc5f7a001d690cd4564430c816fa52fa3e1b73cb6b",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Labour-market-statistics/Labour-market-statistics-September-2026-quarter/Download-data/labour-market-statistics-september-2026-quarter.zip"
+    }
+  ],
+  "statement": "Annual salary and ordinary time wage rate growth: 2.05% (December 2011).",
+  "status": "primary_metric_only",
+  "ticker": "nz-employment-and-wage-growth",
+  "unit": "annual percent change",
+  "value": 2.0467836257309857
+}

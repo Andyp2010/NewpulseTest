@@ -1,0 +1,36 @@
+{
+  "methodology_note": "Nominal amount multiplied by the reference quarter all-groups CPI divided by CPI in the observation quarter. No interpolation. June survey figures use June-quarter CPI as a proxy. Only the last month of each quarter is used. Sale mix varies.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/real-median-house-price/1991-03/index.html",
+  "period": "1991-03",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "lower_quartile_sale_price",
+    "median_sale_price",
+    "upper_quartile_sale_price",
+    "CPIQ.SE9A"
+  ],
+  "source_file": "source-intake/evidence/81653a07c1b31423/Property-and-Sales-data-download-August-2026-f01ed25fd036.xlsx",
+  "source_sha256": "f01ed25fd036ea91b940203be9502f13e8e31fcadc5eeb76645e78552924af81",
+  "sources": [
+    {
+      "file": "source-intake/evidence/81653a07c1b31423/Property-and-Sales-data-download-August-2026-f01ed25fd036.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:55.802756+00:00",
+      "sha256": "f01ed25fd036ea91b940203be9502f13e8e31fcadc5eeb76645e78552924af81",
+      "url": "https://www.hud.govt.nz/assets/Property-and-Sales-data-download-August-2026.xlsx?m=ee5f328a82e7f3685c7529df3ece6b42bf93d462"
+    },
+    {
+      "file": "source-intake/evidence/d315774dfa4c636d/consumers-price-index-september-2026-quarter-index-numbers-89d272e1139e.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:55.099144+00:00",
+      "sha256": "89d272e1139e66f0626e6016806aaa76b10359330a36d2ac409b9954a7c1c5cf",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Consumers-price-index/Consumers-price-index-September-2026-quarter/Download-data/consumers-price-index-september-2026-quarter-index-numbers.csv"
+    }
+  ],
+  "statement": "Quarter-end month median sale price in 2026-09 quarter dollars: $218,874 (March 1991).",
+  "status": "primary_metric_only",
+  "ticker": "real-median-house-price",
+  "unit": "NZD",
+  "value": 218874.33592732626
+}

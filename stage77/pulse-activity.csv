@@ -1,0 +1,171 @@
+﻿ticker,title,agencies,observed,observations,source_released,source_dates,pulse_changed,action,change_release
+rental-turnover-net-stock,Annual change in active rental bonds,MBIE · Tenancy Services,2026-10,393,2026-12-08,complete,2026-12-13,Added,09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a
+new-rent-to-weekly-pay,How does a new tenancy’s rent compare with one weekly pay packet?,"MBIE · Tenancy Services, Stats NZ",2026-06,29,2026-12-08,complete,2026-12-13,Added,f14b7ab3dbb8054a9f383890ca5b685d709e8b4fd5f313e20774ae1442f313d8
+rent-quartile-spread,How far apart are lower and upper rents?,MBIE · Tenancy Services,2026-10,405,2026-12-08,complete,2026-12-13,Added,09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a
+rent-long-term-growth,How has the median rent changed over a decade?,MBIE · Tenancy Services,2026-10,285,2026-12-08,complete,2026-12-13,Added,09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a
+nz-rental-bonds-lodged,How many new rental bonds were lodged in New Zealand?,MBIE · Tenancy Services,2026-10,405,2026-12-08,complete,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+wellington-rental-bonds-lodged,How many new rental bonds were lodged in the Wellington region?,MBIE · Tenancy Services,2026-10,405,2026-12-08,complete,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+rental-bonds-supply,How many private rental bonds are active?,MBIE · Tenancy Services,2026-10,405,2026-12-08,complete,2026-12-13,Added,09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a
+rent-yield-pulse,Median weekly rent in New Zealand,MBIE · Tenancy Services,2026-10,405,2026-12-08,complete,2026-12-13,Added,09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a
+tla-council-rent-benchmarks,Weekly rents by council,MBIE · Tenancy Services,2026-10,405,2026-12-08,complete,2026-12-13,Added,09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a
+back-book-vs-new-settled-mortgage-rate,Existing mortgage yields and new one-year rates,RBNZ,2026-10,67,2026-12-07,complete,,,
+low-equity-margin-penalty-spread,Standard and special mortgage rates,RBNZ,2026-11,119,2026-12-07,complete,,,
+settled-rates,One-year rates on new mortgages,RBNZ,2026-10,67,2026-12-04,complete,,,
+refixing-rate-sensitivity,What would a change in rates mean for mortgages due to refix?,RBNZ,2026-10,55,2026-12-04,complete,2026-12-13,Added,ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4
+consented-floor-area-per-dwelling,Average size of a new home,Stats NZ,2026-10,643,2026-12-02,complete,,,
+multi-unit-consent-share,How many new homes are multi-unit?,Stats NZ,2026-10,439,2026-12-02,complete,,,
+consent-value-per-square-metre,New home consent value per square metre,Stats NZ,2026-10,643,2026-12-02,complete,,,
+regional-building-consents,New homes consented in the Wellington region,Stats NZ,2026-10,428,2026-12-02,complete,,,
+new-builds-annual,New homes consented over the past year,Stats NZ,2026-10,728,2026-12-02,complete,,,
+new-dwelling-consents-monthly,New homes consented this month,Stats NZ,2026-10,739,2026-12-02,complete,,,
+standalone-vs-retirement-apartments,Stand-alone houses and other new homes,Stats NZ,2026-10,439,2026-12-02,complete,,,
+townhouse-share,"Townhouses, flats and units as a share of new homes",Stats NZ,2026-10,439,2026-12-02,complete,,,
+new-dwelling-consent-value,Value of new homes consented,Stats NZ,2026-10,645,2026-12-02,complete,,,
+new-build-consent-cost-by-type,What does a new house cost to build?,Stats NZ,2026-10,439,2026-12-02,complete,,,
+existing-mortgage-stock-lvr-refix,How much fixed mortgage debt is due to reprice?,RBNZ,2026-10,119,2026-11-30,complete,,,
+total-housing-debt-stock,How much housing debt is outstanding?,RBNZ,2026-10,341,2026-11-30,complete,,,
+fixed-vs-floating-rate-mix,How much mortgage debt is fixed?,RBNZ,2026-10,263,2026-11-30,complete,,,
+consumer-personal-lending-stock,How much personal debt do New Zealanders have?,RBNZ,2026-10,341,2026-11-30,complete,,,
+mortgage-non-performing-arrears,Mortgages in financial difficulty,RBNZ,2026-10,215,2026-11-30,complete,,,
+consumer-loan-stress-npl,Personal loans in financial difficulty,RBNZ,2026-10,215,2026-11-30,complete,,,
+mortgage-revolving-credit-balances,Revolving credit in use,RBNZ,2026-10,119,2026-11-30,complete,,,
+nz-owned-vs-big4-mortgage-share,Five smaller banks compared with the four largest,RBNZ,2026-09,35,2026-11-26,complete,2026-12-13,Added,09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a
+bank-mortgage-share-of-total-lending,How much bank lending is for housing?,RBNZ,2026-09,35,2026-11-26,complete,2026-12-13,Coverage changed,09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a
+kiwisaver-total-fum-balance,How much is invested in KiwiSaver?,RBNZ,2026-09,75,2026-11-26,complete,,,
+kiwisaver-overseas-asset-share,How much KiwiSaver is invested overseas?,RBNZ,2026-09,75,2026-11-26,complete,,,
+bank-mortgage-market-share-timeline,Mortgage market share by bank,RBNZ,2026-09,35,2026-11-26,complete,2026-12-13,Added,09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a
+fhb-average-loan-size,Average first-home buyer loan,RBNZ,2026-10,147,2026-11-25,complete,,,
+fhb-typical-income,Average income banks count for first-home buyers,RBNZ,2026-10,113,2026-11-25,complete,,,
+investor-average-loan-size,Average investment property loan,RBNZ,2026-10,147,2026-11-25,complete,,,
+mover-average-loan-size,Average loan for existing homeowners,RBNZ,2026-10,147,2026-11-25,complete,,,
+fhb-income-by-dti-band,First-home buyer income by debt level,RBNZ,2026-10,113,2026-11-25,complete,,,
+fhb-typical-dti,First-home buyer loans compared with income,RBNZ,2026-10,113,2026-11-25,complete,,,
+fhb-annual-milestone,First-home buyer loans over the past year,RBNZ,2026-10,136,2026-11-25,complete,,,
+dti-headroom,First-home buyers borrowing above six times income,RBNZ,2026-10,97,2026-11-25,complete,,,
+fhb-vs-investors,First-home buyers compared with investors,RBNZ,2026-10,147,2026-11-25,complete,,,
+fhb-20-deposit-club,First-home buyers with at least 20% equity,RBNZ,2026-10,147,2026-11-25,complete,,,
+fhb-share,First-home buyers’ share of new lending,RBNZ,2026-10,147,2026-11-25,complete,,,
+new-build-lvr-exemption-flow,High-LVR lending to homeowners and investors,RBNZ,2026-10,147,2026-11-25,complete,,,
+business-backed-residential-mortgages,Home loans used for business,RBNZ,2026-10,147,2026-11-25,complete,,,
+owner-equity-buffer,Homeowners with at least 20% equity,RBNZ,2026-10,147,2026-11-25,complete,,,
+top-ups,How common are mortgage top-ups?,RBNZ,2026-10,118,2026-11-25,complete,,,
+fhb-loan-size-gap,How loan sizes differ by deposit,RBNZ,2026-10,147,2026-11-25,complete,,,
+fhb-low-deposit,How many first-home buyers have less than a 20% deposit?,RBNZ,2026-10,147,2026-11-25,complete,,,
+fhb-monthly-lending-volume,How much are first-home buyers borrowing?,RBNZ,2026-10,147,2026-11-25,complete,,,
+equity-topup-demand,How much are homeowners topping up?,RBNZ,2026-10,118,2026-11-25,complete,,,
+property-purchase-share-of-lending,How much lending goes towards buying property?,RBNZ,2026-10,118,2026-11-25,complete,,,
+refinance,How much mortgage lending is refinancing?,RBNZ,2026-10,118,2026-11-25,complete,,,
+interest-only,Interest-only loans for investors,RBNZ,2026-10,136,2026-11-25,complete,,,
+investor-new-build-lvr,Investor mortgages above 70% LVR,RBNZ,2026-10,147,2026-11-25,complete,,,
+investor-low-deposit,Investor mortgages above 80% LVR,RBNZ,2026-10,147,2026-11-25,complete,,,
+investor-high-dti-share,Investors borrowing above seven times income,RBNZ,2026-10,97,2026-11-25,complete,,,
+investor-equity-tiers,Investors with at least 40% equity,RBNZ,2026-10,147,2026-11-25,complete,,,
+investors,Investors’ share of new lending,RBNZ,2026-10,147,2026-11-25,complete,,,
+mover-low-equity,Low-equity loans for existing homeowners,RBNZ,2026-10,147,2026-11-25,complete,,,
+bridging-and-other-purpose-lending,Mortgages for other purposes,RBNZ,2026-10,118,2026-11-25,complete,,,
+borrower-income,Typical first-home buyer income,RBNZ,2026-10,113,2026-11-25,complete,,,
+mortgage-market-share-timeline,Who borrowed and what was the mortgage for?,RBNZ,2026-10,147,2026-11-25,complete,2026-12-13,Added,09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a
+fhb-bank-lvr-priority,Who gets low-equity mortgages?,RBNZ,2026-10,147,2026-11-25,complete,,,
+credit-card-limits-servicing-impact,Credit card limits and unused credit,RBNZ,2026-10,427,2026-11-20,complete,,,
+credit-card-balances-interest-share,How much personal credit card debt attracts interest?,RBNZ,2026-09,315,2026-11-20,complete,,,
+real-wage-rate-growth,Are wages keeping up with inflation?,Stats NZ,2026-09,132,2026-11-04,complete,,,
+nz-employment-and-wage-growth,How fast are wages growing?,Stats NZ,2026-09,132,2026-11-04,complete,,,
+nz-employed-people,How many people are employed?,Stats NZ,2026-09,163,2026-11-04,complete,,,
+nz-underutilisation-rate,How many people want more work?,Stats NZ,2026-09,91,2026-11-04,complete,,,
+nz-unemployment-rate,New Zealand’s unemployment rate,Stats NZ,2026-09,163,2026-11-04,complete,,,
+hlpi-household-living-costs-interest,Living costs and household interest payments,Stats NZ,2026-09,70,2026-10-30,complete,,,
+household-living-costs-by-income,Living costs by income group,Stats NZ,2026-09,70,2026-10-30,complete,,,
+mortgage-excess-repayments,Extra mortgage repayments,RBNZ,2026-09,49,2026-10-27,complete,,,
+household-debt-servicing-burden,How much mortgage interest are borrowers paying?,RBNZ,2026-09,49,2026-10-27,complete,,,
+contents-insurance-inflation,Contents insurance costs,Stats NZ,2026-09,179,2026-10-22,complete,,,
+health-insurance-inflation,Health insurance costs,Stats NZ,2026-09,179,2026-10-22,complete,,,
+building-insurance-inflation,House insurance costs,Stats NZ,2026-09,179,2026-10-22,complete,,,
+real-gross-household-income,Household income after inflation,Stats NZ,2025-06,19,2026-10-22,complete,,,
+real-household-net-worth,Household wealth after inflation,Stats NZ,2024-06,4,2026-10-22,complete,,,
+property-rates-and-services-inflation,How fast are council rates and related charges rising?,Stats NZ,2026-09,106,2026-10-22,complete,2026-12-13,Added,ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4
+build-cost-inflation,How much have new home prices changed?,Stats NZ,2026-09,166,2026-10-22,complete,,,
+all-groups-cpi-inflation,How much have prices risen in New Zealand?,Stats NZ,2026-09,418,2026-10-22,complete,,,
+life-insurance-inflation,Life insurance costs,Stats NZ,2026-09,179,2026-10-22,complete,,,
+vehicle-insurance-inflation,Vehicle insurance costs,Stats NZ,2026-09,179,2026-10-22,complete,,,
+individual-income-by-source-benchmarks,Typical weekly earnings,Stats NZ,2026-06,29,2026-08-26,complete,,,
+equivalised-household-income-family-size,Household income before and after housing costs,Stats NZ,2025-06,19,2026-02-26,complete,,,
+household-housing-cost-over-30-percent,Households spending at least 30% on housing,Stats NZ,2025-06,7,2026-02-26,complete,,,
+household-housing-cost-burden,How much household income goes on housing?,Stats NZ,2025-06,7,2026-02-26,complete,,,
+household-median-gross-income,Typical household income before tax,Stats NZ,2025-06,19,2026-02-26,complete,,,
+rent-vs-mortgage-interest-outgoings,Weekly mortgage payments and rent,Stats NZ,2025-06,19,2026-02-26,complete,2026-12-13,Added,b40a57587e343d9f074933a11ccb4436357efbf5336b69808cbffb93da3c6ce9
+household-net-worth-mean,Average household wealth,Stats NZ,2024-06,4,2025-09-26,complete,,,
+net-worth-by-age-and-tenure,Typical household wealth,Stats NZ,2024-06,4,2025-09-26,complete,,,
+regional-household-net-worth,Typical household wealth in the Wellington region,Stats NZ,2024-06,4,2025-09-26,complete,,,
+regional-deposit-benchmarks,A 20% deposit in the Wellington region,MCERT,2026-08,554,,unknown,,,
+council-deposit-benchmarks,A 20% deposit in Wellington City,MCERT,2026-08,553,,unknown,,,
+deposit-to-household-income,A deposit compared with a year’s income,"Stats NZ, MCERT",2025-06,19,,partial,,,
+lower-quartile-deposit-benchmarks,A deposit on a lower-priced home,MCERT,2026-08,560,,unknown,,,
+acc-earners-levy-cap,ACC earnings cap,Inland Revenue,2026-04,15,,unknown,,,
+house-price-vs-wage-growth,Are house prices rising faster than wages?,"Stats NZ, MCERT",2026-06,131,,partial,,,
+wage-income-mean,Average annual wages and salaries per recipient,Inland Revenue,2026-03,26,,unknown,,,
+kiwisaver-first-home-mean,Average KiwiSaver first-home withdrawal,Inland Revenue,2026-10,123,,unknown,,,
+kiwisaver-hardship-mean,Average KiwiSaver hardship withdrawal,Inland Revenue,2026-10,123,,unknown,,,
+taxable-income-mean,Average taxable income per individual,Inland Revenue,2025-03,25,,unknown,,,
+working-for-families-income-support,Average Working for Families payment,Inland Revenue,2025-03,2,,unknown,,,
+kainga-ora-first-home-loan-regional,First Home Loans by council area,Kāinga Ora,2026-06,5,,unknown,2026-12-13,Added,25e1b6808aa3783b72798f293d4c3f1163e634cf3868d89d36c410388920608b
+real-house-price-growth,House price growth after inflation,"Stats NZ, MCERT",2026-06,182,,partial,,,
+real-house-price-index,House prices after inflation,"Stats NZ, MCERT",2026-06,186,,partial,,,
+tla-council-house-price-benchmarks,House prices by council,MCERT,2026-08,553,,unknown,,,
+median-price-to-household-income,House prices compared with household income,"Stats NZ, MCERT",2025-06,19,,partial,,,
+wage-adjusted-house-price-index,House prices compared with wage rates,"Stats NZ, MCERT",2026-06,135,,partial,,,
+repayment-vs-new-rent,How do example mortgage payments compare with new rents?,"MBIE · Tenancy Services, RBNZ, MCERT",2026-08,65,,partial,2026-12-13,Added,f14b7ab3dbb8054a9f383890ca5b685d709e8b4fd5f313e20774ae1442f313d8
+upper-lower-quartile-price-ratio,How far apart are lower and higher house prices?,MCERT,2026-08,560,,unknown,,,
+nz-deposit-affordability-change,How has deposit affordability changed in New Zealand?,MCERT,2026-06,98,,unknown,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+wellington-deposit-affordability-change,How has deposit affordability changed in the Wellington region?,MCERT,2026-06,98,,unknown,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+nz-mortgage-affordability-change,How has mortgage serviceability changed in New Zealand?,MCERT,2026-06,98,,unknown,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+wellington-mortgage-affordability-change,How has mortgage serviceability changed in the Wellington region?,MCERT,2026-06,98,,unknown,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+nz-rent-affordability-change,How has rental affordability changed in New Zealand?,MCERT,2026-06,71,,unknown,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+wellington-rent-affordability-change,How has rental affordability changed in the Wellington region?,MCERT,2026-06,71,,unknown,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+msd-housing-register,How many applicants are on the Housing Register?,MSD,2026-09,50,,unknown,2026-12-13,Added,ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4
+kainga-ora-underwritten-loan-book,How many First Home Loans settled over the past year?,Kāinga Ora,2026-06,45,,unknown,2026-12-13,Added,25e1b6808aa3783b72798f293d4c3f1163e634cf3868d89d36c410388920608b
+kainga-ora-first-home-loan-approvals,How many First Home Loans were approved?,Kāinga Ora,2026-06,48,,unknown,2026-12-13,Added,25e1b6808aa3783b72798f293d4c3f1163e634cf3868d89d36c410388920608b
+nz-monthly-property-sales-volume,How many homes sold in New Zealand?,MCERT,2026-08,560,,unknown,,,
+kiwisaver-member-demographics-age-income,How many people are KiwiSaver members?,Inland Revenue,2026-06,15,,unknown,,,
+ird-paye-wage-vs-self-employed-income,How many people earn wages or salaries?,Inland Revenue,2026-03,26,,unknown,,,
+taxable-income-over-100k,"How many people have taxable income above $100,000?",Inland Revenue,2025-03,25,,unknown,,,
+regional-deposit-weeks-of-household-income,How many weeks of household income equal a Wellington region deposit?,"Stats NZ, MCERT",2026-06,29,,unknown,2026-12-13,Added,ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4
+lower-quartile-deposit-weeks-of-pay,How many weeks of pay equal a lower-priced home deposit?,"Stats NZ, MCERT",2026-06,29,,partial,2026-12-13,Added,f14b7ab3dbb8054a9f383890ca5b685d709e8b4fd5f313e20774ae1442f313d8
+nz-deposit-benchmarks,How much is a 20% deposit in New Zealand?,MCERT,2026-08,560,,unknown,,,
+ird-overdue-tax-debt-stress,How much overdue tax is owed?,Inland Revenue,2026-06,24,,unknown,,,
+ird-individual-taxable-income-percentiles,How much taxable income does the middle person have?,Inland Revenue,2025-03,25,,unknown,,,
+mcert-house-price-index-yoy,How New Zealand house prices are changing,MCERT,2026-08,548,,unknown,,,
+kainga-ora-second-chance-kiwisaver-approvals,KiwiSaver approvals for previous homeowners,Kāinga Ora,2026-06,46,,unknown,2026-12-13,Added,ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4
+kiwisaver-first-home-quarterly-trend,KiwiSaver first-home withdrawals by quarter,Inland Revenue,2026-09,40,,unknown,,,
+kiwisaver-hardship-by-region,KiwiSaver hardship withdrawals by region,Inland Revenue,2026-06,1,,unknown,,,
+kiwisaver-default-vs-active,KiwiSaver members allocated to a scheme,Inland Revenue,2026-06,15,,unknown,,,
+kiwisaver-contribution-rate-mix,KiwiSaver payroll contribution rates,Inland Revenue,2026-06,3,,unknown,,,
+kiwisaver-savings-suspensions,KiwiSaver savings suspensions,Inland Revenue,2026-10,13,,unknown,,,
+kiwisaver-hardship-withdrawals,KiwiSaver used for financial hardship,Inland Revenue,2026-10,123,,unknown,,,
+kiwisaver-first-home,KiwiSaver used for first homes,Inland Revenue,2026-10,123,,unknown,,,
+fhb-regional-kiwisaver,KiwiSaver withdrawals for a first home by region,Inland Revenue,2026-06,1,,unknown,,,
+hpi-low-vs-high-value-tiers,Lower-value and higher-value house price growth,MCERT,2026-08,548,,unknown,,,
+kiwisaver-contributions-10yr,Money going into KiwiSaver,Inland Revenue,2026-06,19,,unknown,,,
+natural-hazard-claims,Natural hazards cover and the annual levy,Natural Hazards Commission,2024-07,3,,unknown,2026-12-13,Added,ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4
+gross-rental-yield-by-council,Rent compared with sale prices by council,"MBIE · Tenancy Services, MCERT",2026-08,403,,partial,2026-12-13,Added,09d3c2d82ea6b0549c9fd415f89ebd0e32b963cba40d7a3c2a2c07ae2203617a
+trust-residential-rental-income,Rental income reported by trusts and estates,Inland Revenue,2025-03,6,,unknown,,,
+kiwisaver-switches,Switching KiwiSaver providers,Inland Revenue,2026-06,15,,unknown,,,
+median-lower-quartile-price-gap,The gap between lower-priced and mid-priced homes,MCERT,2026-08,560,,unknown,,,
+wage-income-p90-band,The top 10% of wage and salary earners,Inland Revenue,2026-03,26,,unknown,,,
+ird-family-trusts-rental-income,Trust and estate tax returns,Inland Revenue,2025-03,25,,unknown,,,
+wage-income-median-band,Typical annual wages and salaries,Inland Revenue,2026-03,26,,unknown,,,
+regional-median-house-prices,Typical house price in the Wellington region,MCERT,2026-08,554,,unknown,,,
+nz-median-house-price-quartiles,Typical house sale price in New Zealand,MCERT,2026-08,560,,unknown,,,
+student-loan-servicing,Typical student loan balance,Inland Revenue,2026-06,2,,unknown,,,
+taxable-income-by-age,Typical taxable income by age,Inland Revenue,2025-03,1,,unknown,,,
+taxable-income-p90-band,What income puts someone in the top 10%?,Inland Revenue,2025-03,25,,unknown,,,
+real-median-house-price,What past house prices are worth today,"Stats NZ, MCERT",2026-06,186,,partial,,,
+hlf-average-1-year-rate,What’s the average advertised 1-year fixed mortgage rate?,HLF rate tracker,2026-12,4,,unknown,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+hlf-average-18-month-rate,What’s the average advertised 18-month fixed mortgage rate?,HLF rate tracker,2026-12,4,,unknown,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+hlf-average-2-year-rate,What’s the average advertised 2-year fixed mortgage rate?,HLF rate tracker,2026-12,4,,unknown,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+hlf-average-3-year-rate,What’s the average advertised 3-year fixed mortgage rate?,HLF rate tracker,2026-12,4,,unknown,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+hlf-average-4-year-rate,What’s the average advertised 4-year fixed mortgage rate?,HLF rate tracker,2026-12,4,,unknown,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+hlf-average-5-year-rate,What’s the average advertised 5-year fixed mortgage rate?,HLF rate tracker,2026-12,4,,unknown,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+hlf-average-6-month-rate,What’s the average advertised 6-month fixed mortgage rate?,HLF rate tracker,2026-12,4,,unknown,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+hlf-average-floating-rate,What’s the average advertised floating mortgage rate?,HLF rate tracker,2026-12,4,,unknown,2026-12-13,Added,d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120
+lower-quartile-deposit-history-rank,Where does a lower-priced deposit sit in its history?,"Stats NZ, MCERT",2026-06,28,,partial,2026-12-13,Added,ce3482111ec7bdb42af340caf3f534b6d949acde2697bd79357446f65a54acc4
+wage-income-over-100k,"Who earns more than $100,000 in wages?",Inland Revenue,2026-03,26,,unknown,,,

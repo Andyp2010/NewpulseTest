@@ -1,0 +1,31 @@
+{
+  "methodology_note": "Published annual change in the household living-costs price index. Interest payments include household borrowing beyond mortgages. Household groups can experience different price changes.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/household-living-costs-by-income/2016-09/index.html",
+  "period": "2016-09",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "HPIQ.SALLA",
+    "HPIQ.SIQ1A",
+    "HPIQ.SIQ2A",
+    "HPIQ.SIQ3A",
+    "HPIQ.SIQ4A",
+    "HPIQ.SIQ5A"
+  ],
+  "source_file": "pulse-source-evidence-v2.zip",
+  "source_sha256": "7f4b5f6079b8c3faae5de850658a5fa738794858964d5cd771d49ad9b9d66936",
+  "sources": [
+    {
+      "file": "2ebd311fff0a7b49d06920bc5f20513fca187cc9b479c66fd7e70cb53828c69b.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T04:12:29.906428+00:00",
+      "sha256": "2ebd311fff0a7b49d06920bc5f20513fca187cc9b479c66fd7e70cb53828c69b",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Household-living-costs-price-indexes/Household-living-costs-price-indexes-September-2026-quarter/Download-data/household-living-costs-price-indexes-september-2026-quarter-time-series-indexes.csv"
+    }
+  ],
+  "statement": "Annual living cost inflation for all households: 0.10% (September 2016).",
+  "status": "primary_metric_only",
+  "ticker": "household-living-costs-by-income",
+  "unit": "annual percent change",
+  "value": 0.1
+}

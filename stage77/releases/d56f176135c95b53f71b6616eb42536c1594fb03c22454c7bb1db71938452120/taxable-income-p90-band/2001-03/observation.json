@@ -1,0 +1,26 @@
+{
+  "methodology_note": "Tax year ended March. Chart shows the upper edge of the band containing the percentile, not an exact income. Counts are rounded independently. No interpolation. Includes part-year recipients and, for taxable income, nil amounts. Band definitions can change.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/taxable-income-p90-band/2001-03/index.html",
+  "period": "2001-03",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Table Individual Income / Number of individuals by income band"
+  ],
+  "source_file": "pulse-source-evidence-v2.zip",
+  "source_sha256": "7f4b5f6079b8c3faae5de850658a5fa738794858964d5cd771d49ad9b9d66936",
+  "sources": [
+    {
+      "file": "3cc7a7e66d6432ac70f24370a078fb52e3f46e55c2fdfda13a7fffa09de655f3.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T04:12:47.911435+00:00",
+      "sha256": "3cc7a7e66d6432ac70f24370a078fb52e3f46e55c2fdfda13a7fffa09de655f3",
+      "url": "https://www.ird.govt.nz/-/media/project/ir/home/documents/about-us/tax-statistics---current/revenue-and-refunds/tax-on-taxable-income/tax-on-taxable-income/taxable-income-distribution-of-individuals-2026.xlsx"
+    }
+  ],
+  "statement": "Individual taxable income at the 90th percentile, band ceiling: $52,000 (March 2001).",
+  "status": "primary_metric_only",
+  "ticker": "taxable-income-p90-band",
+  "unit": "NZD",
+  "value": 52000.0
+}

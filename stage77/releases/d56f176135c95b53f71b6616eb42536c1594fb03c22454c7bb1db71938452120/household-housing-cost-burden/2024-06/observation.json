@@ -1,0 +1,26 @@
+{
+  "methodology_note": "Ratio of averages over all households, not average individual household ratio.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/household-housing-cost-burden/2024-06/index.html",
+  "period": "2024-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Table 11 / All regions / Ratio of housing costs to household disposable income"
+  ],
+  "source_file": "pulse-source-evidence-v2.zip",
+  "source_sha256": "7f4b5f6079b8c3faae5de850658a5fa738794858964d5cd771d49ad9b9d66936",
+  "sources": [
+    {
+      "file": "8b1f51e08e1002f6168e89f0d3e21f00d802cf3a6e492a8c16d1c8884eb08365.xlsx",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T04:12:26.827229+00:00",
+      "sha256": "8b1f51e08e1002f6168e89f0d3e21f00d802cf3a6e492a8c16d1c8884eb08365",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Household-income-and-housing-cost-statistics/Household-income-and-housing-cost-statistics-Year-ended-June-2025/Download-data/household-income-and-housing-cost-statistics-year-ended-june-2025-corrected.xlsx"
+    }
+  ],
+  "statement": "Ratio of average housing costs to average household disposable income: 22.50% (June 2024).",
+  "status": "primary_metric_only",
+  "ticker": "household-housing-cost-burden",
+  "unit": "percent",
+  "value": 22.5
+}

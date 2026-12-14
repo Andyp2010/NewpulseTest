@@ -1,0 +1,27 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/interest-only/2022-12/index.html",
+  "period": "2022-12",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "LVRN.MMM1.AN",
+    "LVRN.MMB1.AN"
+  ],
+  "source_file": "hc32.xlsx",
+  "source_sha256": "5c5c951cd6df9f66c1ebb360ea0f9a4f578f1c2ed547db84e2dd38b3d75b740c",
+  "sources": [
+    {
+      "file": "hc32.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "5c5c951cd6df9f66c1ebb360ea0f9a4f578f1c2ed547db84e2dd38b3d75b740c",
+      "url": "https://www.rbnz.govt.nz/statistics/series/lending-and-monetary/new-and-existing-residential-mortgage-lending-by-payment-type"
+    }
+  ],
+  "statement": "Investor interest-only share of new commitment value: 35.82% (December 2022).",
+  "status": "primary_metric_only",
+  "ticker": "interest-only",
+  "unit": "percent",
+  "value": 35.815991237677984
+}

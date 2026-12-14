@@ -1,0 +1,34 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/back-book-vs-new-settled-mortgage-rate/2025-08/index.html",
+  "period": "2025-08",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "INRY.MAA145",
+    "NCFA.MAM1PR.D1"
+  ],
+  "source_file": "hb6.xlsx",
+  "source_sha256": "4829c8285fe4bffba89531130f3299ac8c85a23d298ef285921e20e4d557bf65",
+  "sources": [
+    {
+      "file": "hb6.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "4829c8285fe4bffba89531130f3299ac8c85a23d298ef285921e20e4d557bf65",
+      "url": "https://www.rbnz.govt.nz/statistics/series/exchange-and-interest-rates/yields-on-loans"
+    },
+    {
+      "file": "hb30 (1).xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "f239b0a0df44adaeb992e1d34ee94e9e4c1f5751a247833b971bc9ae9de9b1be",
+      "url": "https://www.rbnz.govt.nz/statistics/series/exchange-and-interest-rates/new-residential-mortgage-weighted-average-interest-rates"
+    }
+  ],
+  "statement": "Yield on outstanding residential mortgages minus the new one-year residential mortgage rate: 0.62 percentage points (August 2025).",
+  "status": "primary_metric_only",
+  "ticker": "back-book-vs-new-settled-mortgage-rate",
+  "unit": "percentage points",
+  "value": 0.62
+}

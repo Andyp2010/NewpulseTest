@@ -1,0 +1,27 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/contents-insurance-inflation/1997-06/index.html",
+  "period": "1997-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "CPIQ.SE911403",
+    "CPIQ.SE9A"
+  ],
+  "source_file": "source-intake/evidence/d315774dfa4c636d/consumers-price-index-september-2026-quarter-index-numbers-89d272e1139e.csv",
+  "source_sha256": "89d272e1139e66f0626e6016806aaa76b10359330a36d2ac409b9954a7c1c5cf",
+  "sources": [
+    {
+      "file": "source-intake/evidence/d315774dfa4c636d/consumers-price-index-september-2026-quarter-index-numbers-89d272e1139e.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:55.099144+00:00",
+      "sha256": "89d272e1139e66f0626e6016806aaa76b10359330a36d2ac409b9954a7c1c5cf",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Consumers-price-index/Consumers-price-index-September-2026-quarter/Download-data/consumers-price-index-september-2026-quarter-index-numbers.csv"
+    }
+  ],
+  "statement": "Contents insurance CPI annual change: 8.21% (June 1997).",
+  "status": "primary_metric_only",
+  "ticker": "contents-insurance-inflation",
+  "unit": "annual percent change",
+  "value": 8.213096567564705
+}

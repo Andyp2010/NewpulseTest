@@ -1,0 +1,39 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/borrower-income/2021-07/index.html",
+  "period": "2021-07",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "DTINI.MPI.BB",
+    "DTINI.MPI.CB",
+    "DTINI.MPI.DB",
+    "DTINI.MPI.EB",
+    "DTINI.MPI.W1B",
+    "DTINI.MPA.BB",
+    "DTINI.MPA.CB",
+    "DTINI.MPA.DB",
+    "DTINI.MPA.EB",
+    "DTINI.MPA.W1B"
+  ],
+  "source_file": "hc41.xlsx",
+  "source_sha256": "b6f86c12c6d2bf5e15482ae439cf6fa40ec08952ab5a6c5f45f58cf0d48837e9",
+  "sources": [
+    {
+      "file": "hc41.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "b6f86c12c6d2bf5e15482ae439cf6fa40ec08952ab5a6c5f45f58cf0d48837e9",
+      "url": "https://www.rbnz.govt.nz/statistics/series/lending-and-monetary/residential-mortgage-borrower-gross-income-bgi"
+    }
+  ],
+  "statement": "Estimated aggregate first-home buyer mean gross income from rounded bands; bounds assume nearest-unit rounding: Approximately $128,000 (July 2021).",
+  "status": "primary_metric_only",
+  "ticker": "borrower-income",
+  "unit": "NZD",
+  "value": {
+    "estimate": 127831.09256628365,
+    "lower": 125665.85104040899,
+    "upper": 130031.446271874
+  }
+}

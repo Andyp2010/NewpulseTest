@@ -1,0 +1,43 @@
+{
+  "methodology_note": "We use the last advertised 4-year fixed rate recorded for each of ASB, BNZ, Kiwibank and Westpac by the comparison date in New Zealand. Each bank counts once. We leave out dates if a rate is missing or over 45 days old. The chart shows each month end and the latest recorded date in the current month.",
+  "observation_date": "2026-10-31",
+  "panel": {
+    "date": "2026-10-31",
+    "mean": 5.685,
+    "rates_bp": {
+      "ASB": 565,
+      "BNZ": 565,
+      "Kiwibank": 579,
+      "Westpac": 565
+    },
+    "recorded": {
+      "ASB": "2026-10-27",
+      "BNZ": "2026-10-27",
+      "Kiwibank": "2026-10-27",
+      "Westpac": "2026-10-27"
+    }
+  },
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/hlf-average-4-year-rate/2026-10/index.html",
+  "period": "2026-10",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Historical_Rates / 4 Year"
+  ],
+  "source_file": "hlf-historical-rates.csv",
+  "source_sha256": "b9737ed088ded57220cdc278c186d0ccd850bb9e95a0ffc6f28123d6e80818aa",
+  "sources": [
+    {
+      "file": "hlf-historical-rates.csv",
+      "mode": "fixture",
+      "retrieved": "2026-12-13T01:03:53.686055+00:00",
+      "sha256": "b9737ed088ded57220cdc278c186d0ccd850bb9e95a0ffc6f28123d6e80818aa",
+      "url": "https://docs.google.com/spreadsheets/d/16u_NXejRn13nY8v7r52Yvtzy4j-AK8z5WtAVI4NdteY/edit?gid=2021537636#gid=2021537636"
+    }
+  ],
+  "statement": "Mean advertised 4-year fixed mortgage rate across 4 banks: 5.69% (31 October 2026).",
+  "status": "primary_metric_only",
+  "ticker": "hlf-average-4-year-rate",
+  "unit": "percent",
+  "value": 5.69
+}

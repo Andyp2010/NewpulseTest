@@ -1,0 +1,41 @@
+<script>
+/* Install once in the parent Webflow page. Existing aside code is independent. */
+(()=>{
+  if(window.__hlfFigures)return;
+  window.__hlfFigures=true;
+  const origin='https://pulse-data.homeloanfactory.co.nz';
+  const frames=new WeakMap();
+  function mount(){
+    document.querySelectorAll('figure[data-hlf-chart]').forEach(el=>{
+      const key=el.dataset.hlfChart;
+      if(!/^(?:research\/)?[a-z0-9]+(?:-[a-z0-9]+)*$/.test(key))return;
+      if(key.startsWith('research/')&&!['first-home-affordability','deposit-tracker','mortgage-refixing','household-pressure','kiwisaver-first-home','new-builds'].includes(key.slice(9)))return;
+      const url=origin+'/'+key+'/';
+      let iframe=el.querySelector('iframe');
+      if(!iframe){
+        iframe=document.createElement('iframe');iframe.title=el.getAttribute('aria-label')||'HLF Pulse · '+key.replaceAll('-',' ');
+        iframe.style.cssText='display:block;width:100%;border:0';
+        iframe.loading='lazy';iframe.height='840';iframe.src=url+'embed.html';el.prepend(iframe);
+      }
+      if(iframe.src!==url+'embed.html')return;
+      if(!el.querySelector('figcaption')){
+        const cap=document.createElement('figcaption'),a=document.createElement('a');
+        a.href=url;a.textContent='HLF Pulse · Full history, method and sources';cap.append(a);el.append(cap);
+      }
+      frames.set(iframe,{key,url});
+      if(iframe.contentWindow)iframe.contentWindow.postMessage({type:'hlf-chart-request'},origin);
+    });
+  }
+  window.addEventListener('message',event=>{
+    const data=event.data;
+    if(event.origin!==origin||!data||data.type!=='hlf-chart-height'||!Number.isInteger(data.height)||data.height<150||data.height>5000)return;
+    for(const el of document.querySelectorAll('figure[data-hlf-chart] iframe')){
+      const row=frames.get(el);
+      if(row&&event.source===el.contentWindow&&row.key===data.key&&el.src===row.url+'embed.html')el.style.height=data.height+'px';
+    }
+  });
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();
+  document.addEventListener('hlf:charts',mount);
+})();
+
+</script>

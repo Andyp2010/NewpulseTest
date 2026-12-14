@@ -1,0 +1,33 @@
+{
+  "methodology_note": "We read the quarter labels on Kāinga Ora’s previous-owner charts. The March and June 2026 chart captions still end in September 2025. The axes and repeated values support the dates shown. This reading is provisional.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kainga-ora-second-chance-kiwisaver-approvals/2022-06/index.html",
+  "period": "2022-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Previous Owner Savings Withdrawal Applications"
+  ],
+  "source_file": "ko-owner.json",
+  "source_sha256": "96e8c287c973447c8bf110f184ae26d2292b8cf127a3497d2a9e73e9a9b8f2ee",
+  "sources": [
+    {
+      "file": "ko-owner.json",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "96e8c287c973447c8bf110f184ae26d2292b8cf127a3497d2a9e73e9a9b8f2ee",
+      "url": "https://www.kaingaora.govt.nz/en_NZ/publications/home-ownership-publications/home-ownership-products-report/"
+    },
+    {
+      "file": "kainga-reports.json",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "c20f8b68d800158e7b23a08a9b6768ef0d9132b3c4ff63379948a7065c3715f2",
+      "url": "https://www.kaingaora.govt.nz/en_NZ/publications/home-ownership-publications/home-ownership-products-report/"
+    }
+  ],
+  "statement": "Previous-owner applications approved in the quarter: 726 (June 2022).",
+  "status": "primary_metric_only",
+  "ticker": "kainga-ora-second-chance-kiwisaver-approvals",
+  "unit": "count",
+  "value": 726
+}

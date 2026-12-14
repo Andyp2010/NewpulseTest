@@ -1,0 +1,44 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-typical-dti/2022-09/index.html",
+  "period": "2022-09",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "DTINI.MPI.BB",
+    "DTINI.MPI.CB",
+    "DTINI.MPI.DB",
+    "DTINI.MPI.EB",
+    "DTINI.MPI.W1B",
+    "DTINI.MPA.BB",
+    "DTINI.MPA.CB",
+    "DTINI.MPA.DB",
+    "DTINI.MPA.EB",
+    "DTINI.MPA.W1B",
+    "LVRN.MMB1.AC1",
+    "LVRN.MMB2.AC1"
+  ],
+  "source_file": "hc41.xlsx",
+  "source_sha256": "b6f86c12c6d2bf5e15482ae439cf6fa40ec08952ab5a6c5f45f58cf0d48837e9",
+  "sources": [
+    {
+      "file": "hc41.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "b6f86c12c6d2bf5e15482ae439cf6fa40ec08952ab5a6c5f45f58cf0d48837e9",
+      "url": "https://www.rbnz.govt.nz/statistics/series/lending-and-monetary/residential-mortgage-borrower-gross-income-bgi"
+    },
+    {
+      "file": "hc31 (1).xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "c96f9565161624d92f3ea80f5b7d0f99dadf1e8148d014669f7ef8513fdfd8f0",
+      "url": "https://www.rbnz.govt.nz/statistics/series/lending-and-monetary/new-residential-mortgage-lending-by-borrower-type"
+    }
+  ],
+  "statement": "Ratio of mean first-home buyer mortgage commitment to estimated mean gross income (not mean individual DTI): 3.96 (September 2022).",
+  "status": "primary_metric_only",
+  "ticker": "fhb-typical-dti",
+  "unit": "ratio",
+  "value": 3.9550065750870016
+}

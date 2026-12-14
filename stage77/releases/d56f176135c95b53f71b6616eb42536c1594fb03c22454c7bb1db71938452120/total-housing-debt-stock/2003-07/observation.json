@@ -1,0 +1,26 @@
+{
+  "methodology_note": "",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/total-housing-debt-stock/2003-07/index.html",
+  "period": "2003-07",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "CRDS.MALP1"
+  ],
+  "source_file": "hc5.xlsx",
+  "source_sha256": "0f7a9130f60cb40b13db4cc64f2369e1ebe5dd9c9a2b6d3b2cdea9cb6bd2a118",
+  "sources": [
+    {
+      "file": "hc5.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "0f7a9130f60cb40b13db4cc64f2369e1ebe5dd9c9a2b6d3b2cdea9cb6bd2a118",
+      "url": "https://www.rbnz.govt.nz/statistics/series/lending-and-monetary/sector-lending"
+    }
+  ],
+  "statement": "Housing lending by banks and non-bank lending institutions: $83.039 billion (July 2003).",
+  "status": "primary_metric_only",
+  "ticker": "total-housing-debt-stock",
+  "unit": "NZD million",
+  "value": 83039.0
+}

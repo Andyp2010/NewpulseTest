@@ -1,0 +1,34 @@
+{
+  "methodology_note": "Each point is a statutory milestone for the standard maximum per eligible dwelling, before GST. Changes can apply at different dates as policies renew. The NHI Act took effect in July 2024. The earlier EQC cap is shown for context.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/natural-hazard-claims/2024-07/index.html",
+  "period": "2024-07",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "Building cap",
+    "NHI Regulations 2024, regulation 18"
+  ],
+  "source_file": "nhc-terms.json",
+  "source_sha256": "c9e9ce0b9b29bb97c6c1d01d6f31110d66ee121bdc6107ed3fc1d8ce5fa01c66",
+  "sources": [
+    {
+      "file": "nhc-terms.json",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "c9e9ce0b9b29bb97c6c1d01d6f31110d66ee121bdc6107ed3fc1d8ce5fa01c66",
+      "url": "https://www.legislation.govt.nz/regulation/public/2024/0024/latest/whole.html"
+    },
+    {
+      "file": "nhc-cover.html",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "4e8f4d011c88a1a188a767cdff0a52e274ff3d5ea05633f688da0279b4c0d004",
+      "url": "https://www.naturalhazards.govt.nz/insurance-and-claims/about-nhcover/"
+    }
+  ],
+  "statement": "Maximum residential building cover per dwelling, excluding GST: $300,000 (July 2024).",
+  "status": "primary_metric_only",
+  "ticker": "natural-hazard-claims",
+  "unit": "NZD",
+  "value": 300000
+}

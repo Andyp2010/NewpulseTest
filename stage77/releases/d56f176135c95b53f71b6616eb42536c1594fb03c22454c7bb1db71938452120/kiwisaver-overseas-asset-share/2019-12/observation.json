@@ -1,0 +1,28 @@
+{
+  "methodology_note": "KiwiSaver assets reported in T43. Gross assets can differ from net member balances. Geography does not measure currency exposure.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/kiwisaver-overseas-asset-share/2019-12/index.html",
+  "period": "2019-12",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "FMA.QAAK",
+    "FMA.QAA1KA",
+    "FMA.QAA2KA"
+  ],
+  "source_file": "ht43.xlsx",
+  "source_sha256": "b062be10c7dd6a10ec2617ebe442da92f31781b1680461732c5bf9954b985484",
+  "sources": [
+    {
+      "file": "ht43.xlsx",
+      "mode": "fixture",
+      "retrieved": null,
+      "sha256": "b062be10c7dd6a10ec2617ebe442da92f31781b1680461732c5bf9954b985484",
+      "url": "https://www.rbnz.govt.nz/statistics/series/managed-funds/kiwisaver"
+    }
+  ],
+  "statement": "Overseas share of KiwiSaver assets: 47.85% (December 2019).",
+  "status": "primary_metric_only",
+  "ticker": "kiwisaver-overseas-asset-share",
+  "unit": "percent",
+  "value": 47.84786925309302
+}

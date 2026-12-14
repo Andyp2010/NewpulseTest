@@ -1,0 +1,26 @@
+{
+  "methodology_note": "Year ended June. IRD’s national total includes Other, which covers overseas and unmatched addresses and the Chatham Islands. Amounts rounded to $100 and counts to ten. Ratios are approximate. Provider coverage may be incomplete. Region does not identify the property purchased.",
+  "path": "releases/d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120/fhb-regional-kiwisaver/2026-06/index.html",
+  "period": "2026-06",
+  "publication_date": null,
+  "release_id": "d56f176135c95b53f71b6616eb42536c1594fb03c22454c7bb1db71938452120",
+  "series_ids": [
+    "First home purchase / number and amount by region"
+  ],
+  "source_file": "source-intake/evidence/c36ba1ccaebe8f8d/kiwisaver-fund-withdrawals-by-region-42ac9b8a6bcc.html",
+  "source_sha256": "42ac9b8a6bcc937a367c794d231430cfb8c1b13c45180feda7ee25ea9254a0a8",
+  "sources": [
+    {
+      "file": "source-intake/evidence/c36ba1ccaebe8f8d/kiwisaver-fund-withdrawals-by-region-42ac9b8a6bcc.html",
+      "mode": "fixture",
+      "retrieved": "2026-12-12T03:57:55.743441+00:00",
+      "sha256": "42ac9b8a6bcc937a367c794d231430cfb8c1b13c45180feda7ee25ea9254a0a8",
+      "url": "https://www.ird.govt.nz/about-us/tax-statistics/kiwisaver/withdrawals/kiwisaver-fund-withdrawals-by-region"
+    }
+  ],
+  "statement": "Reported first home purchase KiwiSaver withdrawals including Other: 50,470 (June 2026).",
+  "status": "primary_metric_only",
+  "ticker": "fhb-regional-kiwisaver",
+  "unit": "count",
+  "value": 50470
+}
