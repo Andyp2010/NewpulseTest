@@ -194,3 +194,9 @@
 - [How has rental affordability changed in the Wellington region?](https://pulse-data.homeloanfactory.co.nz/wellington-rent-affordability-change/) · 2026-06
 - [How many new rental bonds were lodged in the Wellington region?](https://pulse-data.homeloanfactory.co.nz/wellington-rental-bonds-lodged/) · 2026-10
 - [Average Working for Families payment](https://pulse-data.homeloanfactory.co.nz/working-for-families-income-support/) · 2025-03
+
+## Mortgage rate history
+
+- [Monthly advertised specials and new lending](https://pulse-data.homeloanfactory.co.nz/mortgage-rate-history/)
+- [Daily bank records](https://pulse-data.homeloanfactory.co.nz/mortgage-rate-history/bank-records/)
+- [Monthly rates and signed gaps](https://pulse-data.homeloanfactory.co.nz/mortgage-rate-history/rates.csv)

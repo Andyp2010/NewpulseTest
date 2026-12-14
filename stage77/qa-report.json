@@ -5,7 +5,7 @@
   "parser_version": "2026.12.2",
   "calculation_version": "2026.12.2",
   "last_checked": "2026-12-13",
-  "generated_utc": "2026-12-13T22:06:00Z",
+  "generated_utc": "2026-12-14T23:35:58Z",
   "overall_status": "WARNING",
   "status_note": "Review build. Passed indicates acceptance by this edition’s checks. No new source extraction was performed by this packaging step. Withheld readings are blank.",
   "expected_dataset_count": 174,

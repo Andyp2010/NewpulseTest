@@ -1681,8 +1681,8 @@
     "held_reason": "",
     "html": "In October 2026, the Reserve Bank reported a one-year rate of <strong>4.86%</strong> for new residential mortgages. That was <strong>0.37 percentage points higher</strong> than the <strong>4.49%</strong> recorded a year earlier.",
     "interpretation": "Settled rates reflect loans that went ahead. Borrowers may have agreed their rates weeks earlier.",
-    "method": "We use the B30 weighted average for the one-year term. Larger loans have more influence on the average than smaller ones.",
-    "source_html": "<strong>How we calculated it</strong> We use the B30 weighted average for the one-year term. Larger loans have more influence on the average than smaller ones. <a href=\"https://www.rbnz.govt.nz/statistics/series/exchange-and-interest-rates/new-residential-mortgage-weighted-average-interest-rates\">RBNZ B30</a> · <a href=\"https://www.rbnz.govt.nz/-/media/project/sites/rbnz/files/statistics/series/b/b30/hb30.xlsx\">Download hb30.xlsx</a> · <a href=\"https://pulse-data.homeloanfactory.co.nz/settled-rates/\">HLF data and history</a> · Source published 4 December 2026",
+    "method": "Each bank weights its new one-year loans by dollar value. The Reserve Bank then gives each reporting bank’s average the same weight in B30.",
+    "source_html": "<strong>How we calculated it</strong> Each bank weights its new one-year loans by dollar value. The Reserve Bank then gives each reporting bank’s average the same weight in B30. <a href=\"https://www.rbnz.govt.nz/statistics/series/exchange-and-interest-rates/new-residential-mortgage-weighted-average-interest-rates\">RBNZ B30</a> · <a href=\"https://www.rbnz.govt.nz/-/media/project/sites/rbnz/files/statistics/series/b/b30/hb30.xlsx\">Download hb30.xlsx</a> · <a href=\"https://pulse-data.homeloanfactory.co.nz/settled-rates/\">HLF data and history</a> · Source published 4 December 2026",
     "text": "In October 2026, the Reserve Bank reported a one-year rate of 4.86% for new residential mortgages. That was 0.37 percentage points higher than the 4.49% recorded a year earlier.",
     "title": "One-year rates on new mortgages"
   },
